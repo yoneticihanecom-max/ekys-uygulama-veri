@@ -1,1 +1,41 @@
-
+[
+  {
+    "id": 101,
+    "deneme_no": 1,
+    "ders": "Eğitim Bilimleri",
+    "soru": "Okul yöneticilerinin öğretimsel liderlik rolü kapsamında aşağıdakilerden hangisi önceliklidir?",
+    "sik_a": "Bina tadilat işlerini yürütmek",
+    "sik_b": "Öğrenme ve öğretme süreçlerini geliştirmek",
+    "sik_c": "Resmi yazışmaları arşivlemek",
+    "sik_d": "Nöbet çizelgelerini hazırlamak",
+    "sik_e": "Bütçe harcamalarını denetlemek",
+    "dogru_cevap": "B",
+    "aciklama": "Öğretimsel liderliğin temel odağı okulda öğrenme ve öğretme kalitesini doğrudan artırmaktır."
+  },
+  {
+    "id": 102,
+    "deneme_no": 1,
+    "ders": "Mevzuat",
+    "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre okul öncesi eğitimin temel amaçlarından biri aşağıdakilerden hangisidir?",
+    "sik_a": "Mesleki beceri kazandırmak",
+    "sik_b": "Çocukları ilköğretime hazırlamak",
+    "sik_c": "Yabancı dil öğretimini tamamlamak",
+    "sik_d": "Akademik uzmanlaşma sağlamak",
+    "sik_e": "Zorunlu eğitimi tamamlamak",
+    "dogru_cevap": "B",
+    "aciklama": "1739 sayılı Kanun'un 20. maddesine göre okul öncesi eğitimin amaçlarından biri çocukları ilköğretime hazırlamaktır."
+  },
+  {
+    "id": 201,
+    "deneme_no": 2,
+    "ders": "Atatürk İlkeleri",
+    "soru": "Aşağıdakilerden hangisi Atatürk'ün Halkçılık ilkesinin doğrudan bir sonucudur?",
+    "sik_a": "Kabine sistemine geçilmesi",
+    "sik_b": "Soyadı Kanunu'nun kabulü",
+    "sik_c": "İzmir İktisat Kongresi'nin toplanması",
+    "sik_d": "Tevhid-i Tedrisat Kanunu",
+    "sik_e": "Saltanatın kaldırılması",
+    "dogru_cevap": "B",
+    "aciklama": "Soyadı Kanunu toplumda ayrıcalık belirten unvanları kaldırarak eşitliği (Halkçılık) sağlamıştır."
+  }
+]
