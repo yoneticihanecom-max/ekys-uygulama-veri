@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "kategori": "Mevzuat",
+    "test_no": 1,
+    "soru": "657 sayılı Devlet Memurları Kanunu'na göre aşağıdakilerden hangisi bu kanunun temel ilkelerinden biridir?",
+    "sik_a": "Yerinden yönetim",
+    "sik_b": "Liyakat",
+    "sik_c": "Gizlilik",
+    "sik_d": "Merkeziyetçilik",
+    "sik_e": "Esneklik",
+    "dogru_cevap": "B",
+    "aciklama": "657 sayılı DMK'nın 3. maddesine göre temel ilkeler; Sınıflandırma, Kariyer ve Liyakat'tir."
+  },
+  {
+    "id": 2,
+    "kategori": "Eğitim ve Öğretimde Etik",
+    "test_no": 1,
+    "soru": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik'e göre kamu görevlilerinin hediye alma yasağı kapsamı dışında kalan durum aşağıdakilerden hangisidir?",
+    "sik_a": "Değeri ne olursa olsun nakit para",
+    "sik_b": "Kurumla iş ilişkisi olan firmadan alınan saat",
+    "sik_c": "Kütüphanelere bağışlanmak üzere kurum adına alınan kitaplar",
+    "sik_d": "Özel indirim kuponları",
+    "sik_e": "Tatil ve seyahat ikramları",
+    "dogru_cevap": "C",
+    "aciklama": "Yönetmeliğe göre kurum kütüphanelerine veya müzelerine bağışlanmak üzere alınan kitap ve belgeler hediye yasağı kapsamı dışındadır."
+  }
+]
