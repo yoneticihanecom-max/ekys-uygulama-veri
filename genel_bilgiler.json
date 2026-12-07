@@ -1,0 +1,15 @@
+{
+  "sinav_adi": "MEB Eğitim Kurumlarına Yönetici Seçme Sınavı (EKYS)",
+  "toplam_soru": 80,
+  "sure_dakika": 120,
+  "yanlis_goturur_mu": false,
+  "genel_bilgi": "EKYS'de yanlış cevaplar doğruyu götürmez. Her soru eşit puan değerindedir.",
+  "dagilim": [
+    { "ders": "Eğitim Bilimleri", "soru_sayisi": 24, "yuzde": "%30" },
+    { "ders": "Genel Kültür", "soru_sayisi": 16, "yuzde": "%20" },
+    { "ders": "Mevzuat", "soru_sayisi": 16, "yuzde": "%20" },
+    { "ders": "Atatürk İlkeleri ve İnkılap Tarihi", "soru_sayisi": 8, "yuzde": "%10" },
+    { "ders": "Değerler Eğitimi", "soru_sayisi": 8, "yuzde": "%10" },
+    { "ders": "Eğitim ve Öğretimde Etik", "soru_sayisi": 8, "yuzde": "%10" }
+  ]
+}
