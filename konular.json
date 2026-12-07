@@ -1,14 +1,20 @@
 [
   {
     "id": 1,
-    "kategori": "Mevzuat",
-    "baslik": "657 Sayılı Devlet Memurları Kanunu - Temel İlkeler",
-    "ozet": "657 sayılı Kanuna göre devlet memurluğunun üç temel ilkesi vardır:\n\n1. Sınıflandırma: Devlet kamu hizmetleri görevlerini ve bu görevlerde çalışan Devlet memurlarını görevlerin gerektirdiği niteliklere ve mesleklere göre sınıflara ayırmaktır.\n2. Kariyer: Devlet memurlarına, yaptıkları hizmetler için lüzumlu bilgilere ve yetişme şartlarına uygun şekilde, sınıfları içinde en yüksek derecelere kadar ilerleme imkanını sağlamaktır.\n3. Liyakat: Devlet kamu hizmetleri görevlerine girmeyi, sınıflar içinde ilerleme ve yükselmeyi, görevin sona erdirilmesini liyakat sistemine dayandırmak ve bu sistemin eşit imkanlarla uygulanmasında Devlet memurlarını güvenliğe sahip kılmaktır."
+    "ders": "Mevzuat",
+    "baslik": "657 Sayılı Devlet Memurları Kanunu",
+    "ozet": "657 sayılı Kanuna göre devlet memurluğunun üç temel ilkesi vardır:\n\n1. Sınıflandırma: Görevlerin gerektirdiği niteliklere ve mesleklere göre sınıflara ayırmaktır.\n2. Kariyer: Memurlara sınıfları içinde en yüksek derecelere kadar ilerleme imkanı sağlamaktır.\n3. Liyakat: Göreve girmeyi ve yükselmeyi liyakat sistemine dayandırmaktır.\n\nDisiplin Cezaları: Uyarma, Kınama, Aylıktan Kesme, Kademe İlerlemesinin Durdurulması ve Devlet Memurluğundan Çıkarma."
   },
   {
     "id": 2,
-    "kategori": "Eğitim Bilimleri",
-    "baslik": "Türkiye Yüzyılı Maarif Modeli Temelleri",
+    "ders": "Mevzuat",
+    "baslik": "1739 Sayılı Millî Eğitim Temel Kanunu",
+    "ozet": "Türk Millî Eğitiminin Genel Amaçları ve Temel İlkelerini düzenler. Temel ilkeler arasında Genellik ve Eşitlik, Ferdin ve Toplumun İhtiyaçları, Yöneltme, Eğitim Hakkı ve Fırsat ve İmkan Eşitliği yer alır."
+  },
+  {
+    "id": 3,
+    "ders": "Eğitim Bilimleri",
+    "baslik": "Türkiye Yüzyılı Maarif Modeli",
     "ozet": "Türkiye Yüzyılı Maarif Modeli, öğrenciyi merkeze alan, beceri temelli ve erdem-değer-eylem çerçevesinde bütüncül bir eğitim yaklaşımını benimser. Akademik bilginin yanında ahlaki olgunluk ve sosyal becerilerin gelişimini hedefler."
   }
 ]
