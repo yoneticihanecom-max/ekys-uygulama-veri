@@ -1,1 +1,29 @@
+[
+  {
+    "id": 202601,
+    "yil": 2026,
+    "ders": "Mevzuat",
+    "soru": "2026 EKYS Analiz Sorusu: 657 sayılı Devlet Memurları Kanunu'na göre memurlara verilen uyarma ve kınama cezalarına karşı itiraz süresi kararın tebliğinden itibaren kaç gündür?",
+    "sik_a": "5 gün",
+    "sik_b": "7 gün",
+    "sik_c": "10 gün",
+    "sik_d": "15 gün",
+    "sik_e": "30 gün",
+    "dogru_cevap": "B",
+    "aciklama": "657 sayılı Kanun'un 135. maddesine göre disiplin amirleri tarafından verilen uyarma, kınama ve aylıktan kesme cezalarına karşı disiplin kuruluna 7 gün içinde itiraz edilebilir."
+  },
+  {
+    "id": 202501,
+    "yil": 2025,
+    "ders": "Eğitim Bilimleri",
+    "soru": "2025 EKYS Analiz Sorusu: Türkiye Yüzyılı Maarif Modeli'nin merkezinde yer alan ve öğrenciyi çok yönlü geliştirmeyi hedefleyen temel yaklaşım hangisidir?",
+    "sik_a": "Ezberci bilgi aktarımı",
+    "sik_b": "Beceri temelli ve erdem-değer-eylem bütünlüğü",
+    "sik_c": "Sadece akademik sınav başarısı",
+    "sik_d": "Öğretmen merkezli anlatım",
+    "sik_e": "Tek tip ölçme değerlendirme",
+    "dogru_cevap": "B",
+    "aciklama": "Türkiye Yüzyılı Maarif Modeli, beceri temelli yaklaşım ile erdem-değer-eylem çerçevesini merkeze alır."
+  }
+]
 
