@@ -41,5 +41,46 @@
     "baslik": "6. Türkiye Ekonomik Coğrafyası: Tarım, Madenler ve Enerji",
     "ozet": "📌 TARIM ÜRÜNLERİ VE BİRİNCİ OLAN İLLER/BÖLGELER\n• Fındık, Çay, Kivi: Karadeniz (Ordu, Rize, Yalova).\n• Zeytin, Üzüm, İncir, Haşhaş, Tütün (Şifre: ZÜHTİ): Ege Bölgesi (Manisa, Aydın, Afyon, Denizli).\n• Buğday, Şeker Pancarı, Arpa, Patates, Elma: İç Anadolu (Konya, Niğde, Isparta).\n• Pamuk, Kırmızı Mercimek, Antep Fıstığı: Güneydoğu Anadolu (Şanlıurfa, Gaziantep).\n• Muz, Turunçgil, Yer Fıstığı, Gül: Akdeniz (Mersin, Adana, Isparta).\n• Kayısı: Malatya (Dünya birincisi).\n\n📌 MADENLERİMİZ VE ÇIKARILDIĞI ÖNEMLİ MERKEZLER\n• Bor Mineralleri: Dünya rezervinin %73'ü bizdedir (Balıkesir-Susurluk/Bigadiç, Eskişehir-Kırka, Kütahya-Emet, Bursa-Mustafakemalpaşa).\n• Demir: Sivas (Divriği), Malatya (Hekimhan-Hasanşelebi).\n• Bakır (Şifre: KaDeM): Kastamonu (Küre), Artvin (Murgul), Elazığ (Maden), Rize (Çayeli).\n• Krom: Elazığ (Guleman), Muğla (Fethiye-Köyceğiz).\n• Boksit (Alüminyum): Konya (Seydişehir), Antalya (Akseki).\n• Taş Kömürü: Zonguldak (1. Jeolojik zaman). Linyit: Kahramanmaraş (Afşin-Elbistan), Manisa (Soma), Kütahya (Tunçbilek)."
   }
+    ,{
+    "id": 7,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "1. Sosyal Düzen Kuralları ve Hukukun Kaynakları",
+    "ozet": "📌 SOSYAL HAYATI DÜZENLEYEN KURALLAR (4 KURAL)\n1. Din Kuralları: Tanrı tarafından konulduğuna inanılan emir ve yasaklardır. Yaptırımı manevidir (günah/sevap).\n2. Ahlak Kuralları: İyiyi ve kötüyü ayırt eden değer yargılarıdır. Sübjektif (kişinin kendi vicdanına karşı) ve Objektif (topluma karşı) olmak üzere ikiye ayrılır. Yaptırımı manevidir (ayıplama, dışlama).\n3. Görgü (Adab-ı Muaşeret) Kuralları: Selamlaşma, yeme-içme ve konuşma adabıdır. Yaptırımı manevidir (görgüsüzlükle suçlanma).\n4. Hukuk Kuralları: Devletin yetkili organları tarafından konulan ve uyulması zorunlu kurallardır. Diğerlerinden ayıran en temel fark yaptırımının MADDİ (devlet gücüyle desteklenen) olmasıdır.\n\n📌 MADDİ YAPTIRIM (MÜEYYİDE) TÜRLERİ (5 TÜR)\n• Ceza: Suç işleyenlere verilen hapis veya adli para cezası.\n• Cebri İcra: Borcunu ödemeyen veya görevini yapmayan kişinin devlet zoruyla (haciz vb.) yükümlülüğünü yerine getirmesi.\n• Tazminat: Haksız fiil veya sözleşmeye aykırılık sonucu verilen maddi/manevi zararın ödetilmesi.\n• İptal: Hukuka aykırı yapılan idari işlemlerin yargı kararıyla ortadan kaldırılması.\n• Hükümsüzlük (Geçersizlik): Hukuki işlemlerin kanuna aykırılığı nedeniyle sonuç doğurmamasıdır (Yokluk, Mutlak Butlan, Nispi Butlan, Tek Taraflı Bağlamazlık)."
+  },
+  {
+    "id": 8,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "2. Hukuk Kurallarının Türleri ve Normlar Hiyerarşisi",
+    "ozet": "📌 HUKUK KURALLARININ NİTELİKLERİNE GÖRE AYRIMI\n• Emredici Hukuk Kuralları: Tarafların aksini kararlaştıramayacağı, kesinlikle uyulması gereken kurallardır (Örn: Ayırt etme gücü olmayanların evlenememesi).\n• Tamamlayıcı Hukuk Kuralları: Tarafların sözleşmede düzenlemeyi unuttukları boşlukları dolduran kurallardır (Örn: Borcun ödeneceği yer belirtilmemişse alacaklının ikametgâhı olması).\n• Yorumlayıcı Hukuk Kuralları: Tarafların kullandığı ancak anlamı net olmayan ifadeleri açıklığa kavuşturan kurallardır (Örn: 'Ay başı' ifadesinin ayın 1. günü sayılması).\n• Tanımlayıcı Hukuk Kuralları: Bir hukuki kavramın ne anlama geldiğini açıklayan kurallardır (Örn: Nişanlanmanın evlenme vaadiyle olması).\n\n📌 NORMLAR HİYERARŞİSİ (HANS KELSEN PİRAMİDİ)\nAlt basamaktaki norm üst basamaktaki norma aykırı olamaz:\n1. Anayasa (En üst norm)\n2. Kanun / Milletlerarası Antlaşmalar / Olağanüstü Hal CBK'ları\n3. Cumhurbaşkanlığı Kararnameleri (Olağan Dönem)\n4. Yönetmelik\n5. Adsız Düzenleyici İşlemler (Genelge, Yönerge, Tebliğ, Tamim)"
+  },
+  {
+    "id": 9,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "3. Hak Kavramı, Hakların Kazanılması ve Korunması",
+    "ozet": "📌 HAKKIN KAZANILMA YOLLARI\n• Aslen Kazanma: Bir hakkın daha önce kimseye ait olmadan doğrudan ilk sahibi tarafından elde edilmesidir (Örn: Denizden balık tutmak, sahipsiz araziyi ihya etmek).\n• Devren Kazanma: Bir hakkın mevcut sahibinden hukuki bir işlemle (satış, bağış, miras) yeni sahibine geçmesidir.\n\n📌 HAKLARIN KULLANILMASINDA VE KAZANILMASINDA İKİ ALTIN İLKE\n1. Dürüstlük Kuralı (Objektif İyi Niyet - MK m.2): Hakların kullanılmasında ve borçların yerine getirilmesinde dürüst, orta zekâlı ve makul bir insan gibi davranmaktır (Hakkın kötüye kullanılmasını yasaklar).\n2. İyi Niyet (Sübjektif İyi Niyet - MK m.3): Bir hakkın kazanılmasına engel olan bir durumu gerekli özeni göstermesine rağmen bilmemektir (Hakların kazanılmasında rol oynar).\n\n📌 HAKKIN BİZZAT SAHİBİ TARAFINDAN KORUNMASI (İSTİSNAİ HALLER)\n1. Meşru Müdafaa (Haklı Savunma): Kişinin kendisine veya başkasına yönelen haksız ve devam etmekte olan saldırıyı o anda orantılı güçle defetmesidir.\n2. Zorda Kalma (Iztırar Hali): Ağır ve derhal gerçekleşecek bir tehlikeden kurtulmak için tehlikeyle ilgisi olmayan üçüncü bir kişinin malına zarar vermektir (Zarar tazmin edilir).\n3. Kuvvet Kullanma: Hakkını devlet gücüyle koruma imkânı olmayan kişinin zor kullanarak hakkını korumasıdır."
+  },
+  {
+    "id": 10,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "4. Kişilik Kavramı, Ehliyetler ve Hısımlık",
+    "ozet": "📌 GERÇEK KİŞİLİK VE SONA ERMESİ\n• Başlangıcı: Çocuğun sağ olarak tamamıyla doğduğu anda başlar (Ana rahmine düştüğü andan itibaren sağ doğmak şartıyla hak ehliyetine sahiptir).\n• Sona Ermesi: Ölüm, Ölüm Karinesi (ölümüne kesin gözle bakılacak durumda kaybolma - kararı mülki amir verir) ve Gaiplik (ölüm tehlikesi içinde kaybolma 1 yıl, uzun süreden beri haber alınamama 5 yıl - kararı sulh hukuk mahkemesi verir).\n\n📌 FİİL EHLİYETİNİN 3 ŞARTI VE EHLİYET GRUPLARI\nŞartları: 1. Ayırt etme gücüne (temyiz kudretine) sahip olmak, 2. Ergin (reşit - 18 yaş) olmak, 3. Kısıtlı (mahcur) olmamak.\n• Erginlik Türleri: Normal erginlik (18 yaş), Evlenme ile erginlik (Olağan 17, olağanüstü 16 yaş), Kazai rüşt / Mahkeme kararıyla erginlik (15 yaşını doldurmak + küçüğün isteği + veli rızası + sulh hukuk mahkemesi kararı).\n• Tam Ehliyetliler: 3 şartın tamamına sahip olanlar.\n• Sınırlı Ehliyetliler: Evliler ve kendisine yasal danışman atananlar.\n• Sınırlı Ehliyetsizler: Ayırt etme gücüne sahip küçükler ve kısıtlılar (Yasal temsilci izni gerekir).\n• Tam Ehliyetsizler: Ayırt etme gücü olmayanlar (Yaptıkları işlemler mutlak butlanla batıldır)."
+  },
+  {
+    "id": 11,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "5. İdare Hukuku: İdari Teşkilat ve İlkeler",
+    "ozet": "📌 İDARE HUKUKUNA HÂKİM ANAYASAL İLKELER\n• Merkezden Yönetim (Merkezi İdare): Başkent teşkilatı (Cumhurbaşkanı, Bakanlıklar, Yardımcı Kuruluşlar: Danıştay, Sayıştay, MGK) ve Taşra teşkilatından (İl Genel İdaresi - Vali, İlçe İdaresi - Kaymakam) oluşur. Kamu tüzel kişilikleri yoktur; devlet tüzel kişiliği içindedirler.\n• Yerinden Yönetim (Mahalli İdareler ve Hizmet Kuruluşları): İl Özel İdaresi, Belediye, Büyükşehir Belediyesi ve Köy (Mahalli idareler) ile Üniversiteler, TRT, YÖK, SGK, Barolar (Hizmet yerinden yönetim). Hepsinin ayrı KAMU TÜZEL KİŞİLİĞİ ve bütçesi vardır.\n\n📌 YETKİ GENİŞLİĞİ, İDARİ VESAYET VE HİYERARŞİ FARKI\n• Yetki Genişliği: Merkeze danışmadan merkezin adına karar alabilme yetkisidir. Anayasaya göre SADECE VALİLERE tanınmıştır (Kaymakamda yoktur!).\n• Hiyerarşi: Aynı tüzel kişilik içindeki ast-üst ilişkisidir (Örn: Millî Eğitim Bakanı -> İl Millî Eğitim Müdürü -> Okul Müdürü). Hem hukukilik hem yerindelik denetimi yapılır.\n• İdari Vesayet: Merkezi idarenin yerinden yönetim kuruluşları üzerindeki denetimidir (Örn: İçişleri Bakanının Belediye Başkanını denetlemesi). İstisnaidir, kanunla düzenlenir."
+  },
+  {
+    "id": 12,
+    "ders": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "6. Devlet Memurluğu ve Kamu Görevlileri Temel İlkeleri",
+    "ozet": "📌 KAMU HİZMETİNE GİRİŞ VE TEMEL İLKELER\n• Serbestlik İlkesi: Her Türk vatandaşı kamu hizmetine girme hakkına sahiptir.\n• Eşitlik (Liyakat) İlkesi: Göreve alınmada görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemez.\n\n📌 İDARİ İŞLEMLERİN ÖZELLİKLERİ\n• Tek Yanlılık: İdare vatandaşın rızasını aramadan tek taraflı iradesiyle işlem tesis eder.\n• Hukuka Uygunluk Karinesi: İdari işlem mahkemece iptal edilinceye kadar hukuka uygun sayılır ve uygulanır.\n• İcrailik (Yürütülebilirlik): İdari kararın doğrudan hukuki sonuç doğurmasıdır.\n• Yargı Denetimine Tabi Olma: İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır (Dava açma süresi Danıştay ve İdare Mahkemelerinde kural olarak 60 gün, Vergi Mahkemelerinde 30 gündür)."
+  }
 ]
-
