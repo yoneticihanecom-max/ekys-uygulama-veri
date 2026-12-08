@@ -83,4 +83,33 @@
     "baslik": "6. Devlet Memurluğu ve Kamu Görevlileri Temel İlkeleri",
     "ozet": "📌 KAMU HİZMETİNE GİRİŞ VE TEMEL İLKELER\n• Serbestlik İlkesi: Her Türk vatandaşı kamu hizmetine girme hakkına sahiptir.\n• Eşitlik (Liyakat) İlkesi: Göreve alınmada görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemez.\n\n📌 İDARİ İŞLEMLERİN ÖZELLİKLERİ\n• Tek Yanlılık: İdare vatandaşın rızasını aramadan tek taraflı iradesiyle işlem tesis eder.\n• Hukuka Uygunluk Karinesi: İdari işlem mahkemece iptal edilinceye kadar hukuka uygun sayılır ve uygulanır.\n• İcrailik (Yürütülebilirlik): İdari kararın doğrudan hukuki sonuç doğurmasıdır.\n• Yargı Denetimine Tabi Olma: İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır (Dava açma süresi Danıştay ve İdare Mahkemelerinde kural olarak 60 gün, Vergi Mahkemelerinde 30 gündür)."
   }
+    ,{
+    "id": 13,
+    "ders": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "1. İslamiyet Öncesi ve İlk Türk-İslam Devletlerinde Eğitim",
+    "ozet": "📌 İSLAMİYET ÖNCESİ TÜRK DEVLETLERİNDE EĞİTİM\n• Göçebe (konargöçer) yaşam tarzı nedeniyle örgün okul yapıları yoktur; eğitim aile ve toplum içinde 'Töre' kurallarına göre uygulamalı (informal) yürütülür.\n• Alp İnsan Tipi: Cesur, binici, okçu, adil ve töreye bağlı insan yetiştirmek temel hedeftir.\n• Uygurlar Dönemi: Yerleşik hayata geçilmesiyle birlikte matbaa, kâğıt ve kütüphanecilik gelişmiş; kâtiplik ve tercümanlık eğitimi veren ilk örgün eğitim kurumlarının temeli atılmıştır.\n\n📌 İLK TÜRK-İSLAM DEVLETLERİNDE EĞİTİM VE MEDRESELER\n• Karahanlılar Dönemi: İlk Türk-İslam medresesi olan 'Semerkant Medresesi' Tabgaç Buğra Han tarafından kurulmuştur. Ayrıca tarihte ilk kez öğrencilere burs (vakıf geliri) verilmiştir.\n• Büyük Selçuklular ve Nizamiye Medreseleri: Sultan Alparslan döneminde Vezir Nizamülmülk tarafından Bağdat başta olmak üzere kurulan Nizamiye Medreseleri, dünyanın ilk üniversiteleri kabul edilir. Amaç; devlet adamı yetiştirmek ve yıkıcı akımlara karşı fikrî mücadele yürütmektir.\n• Atabeylik Kurumu: Selçuklu şehzadelerinin (Meliklerin) sancaklarda devlet yönetimi ve askerlik eğitimi almalarından sorumlu tecrübeli devlet adamlarına 'Atabey' denir.\n• Fütüvvet ve Ahilik Teşkilatı: Esnaf ve sanatkârların hem mesleki (usta-çırak) hem de ahlaki eğitimini sağlayan yaygın eğitim kurumudur (Kurucusu: Ahi Evran)."
+  },
+  {
+    "id": 14,
+    "ders": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "2. Osmanlı Devleti Klasik Dönem Eğitim Kurumları",
+    "ozet": "📌 ÖRGÜN EĞİTİM KURUMLARI\n1. Sıbyan Mektepleri: Mahalle aralarında açılan ilköğretim düzeyindeki okullardır. Okuma-yazma, Kur'an-ı Kerim ve temel dini bilgiler verilir. Okula başlama törenine 'Amin Alayı' denir.\n2. Medreseler: Orta ve yükseköğretim kurumlarıdır. İlk Osmanlı medresesi Orhan Bey döneminde İznik'te açılmıştır (İlk müderris: Davud-ı Kayseri). Fatih Sultan Mehmet döneminde 'Sahn-ı Seman', Kanuni döneminde 'Süleymaniye Medreseleri' en üst düzey bilim merkezleri olmuştur.\n• Medrese Kademeleri: Haşiye-i Tecrid -> Miftah -> Kırklı -> Hariç -> Dahil -> Sahn-ı Seman.\n• Medrese Görevlileri: Müderris (profesör), Muid (asistan), Suhte/Danişmend (öğrenci).\n3. Enderun Mektebi: Topkapı Sarayı içinde yer alan, devşirme kökenli yetenekli çocukların üst düzey devlet adamı ve komutan olarak yetiştirildiği saray okuludur (II. Murat döneminde Edirne'de temeli atılmış, Fatih döneminde geliştirilmiştir).\n\n📌 YAYGIN EĞİTİM KURUMLARI\n• Lonca Teşkilatı (Gedik sistemiyle mesleki eğitim), Camiler, Tekke ve Zaviyeler, Kıraathaneler ve Sahaf çarşıları."
+  },
+  {
+    "id": 15,
+    "ders": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "3. Osmanlı Yenileşme Dönemi Eğitim Hamleleri (18-20. Yüzyıl)",
+    "ozet": "📌 BATI TARZI ASKERÎ OKULLAR (18. YÜZYIL)\n• Hendesehane (1734 - I. Mahmut): Batı tarzında açılan ilk askerî teknik okuldur (Humbaracı Ahmet Paşa).\n• Mühendishane-i Bahr-i Hümayun (Deniz Mühendishanesi) ve Mühendishane-i Berr-i Hümayun (Kara Mühendishanesi - III. Selim).\n\n📌 II. MAHMUT VE TANZİMAT DÖNEMİ GELİŞMELERİ\n• II. Mahmut: İlköğretimi İstanbul'da zorunlu hale getirdi. Rüştiyeleri (ortaokul) açtı. Mekteb-i Tıbbiye, Mekteb-i Harbiye ve Mızıka-i Hümayun'u kurdu.\n• Darülmuallimin (1848): İlk erkek öğretmen okuludur (İlk müdürü: Ahmet Cevdet Paşa).\n• Darülmuallimat (1870): İlk kız öğretmen okuludur.\n• Darüşşafaka (1863): Yetim ve öksüz çocukların eğitimi için kurulan ilk sivil eğitim kurumudur.\n• Maarif-i Umumiye Nizamnamesi (1869): Osmanlı eğitim sistemini ilk kez yasal ve sistematik bir yapıya kavuşturan tüzüktür (Sıbyan, Rüştiye, İdadi, Sultani, Darülfünun kademeleri).\n• Sanayi-i Nefise Mektebi (1882 - Osman Hamdi Bey): İlk güzel sanatlar okuludur."
+  },
+  {
+    "id": 16,
+    "ders": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "4. Millî Mücadele ve Cumhuriyet Dönemi Eğitim İnkılapları",
+    "ozet": "📌 KURTULUŞ SAVAŞI VE ERKEN CUMHURİYET DÖNEMİ\n• Maarif Kongresi (15-21 Temmuz 1921): Kütahya-Eskişehir Savaşları devam ederken Mustafa Kemal Atatürk'ün bizzat katılarak açılış konuşmasını yaptığı ve yeni Türk eğitiminin millî temellerini attığı kongredir.\n• Tevhid-i Tedrisat Kanunu (3 Mart 1924): Öğretimin birleştirilmesi kanunudur. Tüm okullar Millî Eğitim Bakanlığına bağlandı, medreseler kapatıldı, eğitimde laiklik ve çağdaşlık sağlandı.\n• Harf İnkılabı (1 Kasım 1928) ve Millet Mektepleri (1929): Yeni Türk alfabesini halka öğretmek amacıyla açılan yaygın eğitim kurumlarıdır (Atatürk 'Başöğretmen' unvanını almıştır).\n• Halkevleri (1932) ve Köy Enstitüleri (17 Nisan 1940 - Hasan Âli Yücel & İsmail Hakkı Tonguç): Köyün kalkınmasına öncülük edecek uygulamacı öğretmenler yetiştirmek için kurulmuştur.\n\n📌 CUMHURİYET DÖNEMİNDE DAVET EDİLEN YABANCI EĞİTİM UZMANLARI\n• John Dewey (1924): Türk eğitim sisteminin genel yapısı ve öğretmen yetiştirme üzerine rapor hazırladı.\n• Albert Malche (1932): İstanbul Darülfünunu'nun (Üniversite Reformu - 1933) yeniden yapılandırılması raporunu hazırladı.\n• Alfred Kühne (1925) ve Omar Buyse (1927): Mesleki ve teknik eğitimin geliştirilmesi üzerine raporlar sundular."
+  }
 ]
+
