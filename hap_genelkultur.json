@@ -181,6 +181,77 @@
     "baslik": "Merkezi İdarenin Başkent Yardımcı Kuruluşları",
     "bilgi": "Başkent teşkilatına danışmanlık ve denetim desteği sağlayan anayasal yardımcı kuruluşlar: Danıştay, Sayıştay ve Millî Güvenlik Kurulu (MGK)'dur."
   }
+    ,{
+    "id": 227,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "İlk Türk-İslam Medresesi ve Burs Sistemi",
+    "bilgi": "Tarihteki ilk Türk-İslam medresesi Karahanlı hükümdarı Tabgaç Buğra Han tarafından kurulan SEMERKANT MEDRESESİ'dir ve dünyada ilk kez öğrencilere burslu eğitim burada verilmiştir."
+  },
+  {
+    "id": 228,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Osmanlı'da İlk Medrese ve Müderris",
+    "bilgi": "Osmanlı Devleti'nin ilk medresesi Orhan Bey döneminde İznik'te açılan İZNİK ORHANİYE MEDRESESİ'dir; ilk müderrisi (rektörü) ise DAVUD-I KAYSERİ'dir."
+  },
+  {
+    "id": 229,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Enderun Mektebi Nedir?",
+    "bilgi": "Devşirme sistemiyle toplanan yetenekli Hristiyan çocukların Müslümanlaştırılarak üst düzey devlet adamı, vezir ve komutan olarak yetiştirildiği saray okuludur."
+  },
+  {
+    "id": 230,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Darülmuallimin ve Darülmuallimat",
+    "bilgi": "DARÜLMUALLİMİN 1848'de açılan ilk erkek öğretmen okuludur (İlk müdürü Ahmet Cevdet Paşa). DARÜLMUALLİMAT ise 1870'te açılan ilk kız öğretmen okuludur."
+  },
+  {
+    "id": 231,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Maarif-i Umumiye Nizamnamesi (1869)",
+    "bilgi": "Sultan Abdülaziz döneminde Saffet Paşa tarafından hazırlanan bu tüzük, Osmanlı eğitimini ilk kez modern basamaklara (Sıbyan, Rüştiye, İdadi, Sultani, Darülfünun) ayırmıştır."
+  },
+  {
+    "id": 232,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Maarif Kongresi (Temmuz 1921)",
+    "bilgi": "Kütahya-Eskişehir Savaşları sürerken Ankara'da toplanan Maarif Kongresi, Türk eğitim tarihinin savaş ortasında toplanan ilk millî eğitim şûrası niteliğindedir."
+  },
+  {
+    "id": 233,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Tevhid-i Tedrisat Kanunu (3 Mart 1924)",
+    "bilgi": "Ülkedeki tüm eğitim-öğretim kurumlarını Millî Eğitim Bakanlığına bağlayan, medreseleri kapatan ve eğitimde birlik ile laikliği sağlayan temel inkılap kanunudur."
+  },
+  {
+    "id": 234,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Üniversite Reformu ve Albert Malche",
+    "bilgi": "1933 yılında Darülfünun kapatılarak yerine çağdaş İstanbul Üniversitesi kurulmuştur. Bu reformun altyapı raporunu İsviçreli profesör ALBERT MALCHE hazırlamıştır."
+  },
+  {
+    "id": 235,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "Köy Enstitüleri (17 Nisan 1940)",
+    "bilgi": "Dönemin Millî Eğitim Bakanı Hasan Âli Yücel ve İlköğretim Genel Müdürü İsmail Hakkı Tonguç öncülüğünde köy kalkınmasına liderlik edecek öğretmenler yetiştirmek için açılmıştır."
+  },
+  {
+    "id": 236,
+    "kategori": "Genel Kültür",
+    "unite": "Türk Eğitim Tarihi",
+    "baslik": "John Dewey Raporu (1924)",
+    "bilgi": "Cumhuriyetin ilanından hemen sonra Atatürk'ün davetiyle Türkiye'ye gelen ünlü Amerikalı eğitim bilimci JOHN DEWEY, Türk maarif teşkilatı ve öğretmen yetiştirme üzerine rapor hazırlamıştır."
+  }
 ]
+
 
 
