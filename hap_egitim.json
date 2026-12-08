@@ -272,4 +272,54 @@
 "baslik": "Etkileşimci (Transactional) Liderlik",
 "bilgi": "Mevcut düzeni sürdürmeye odaklanan, çalışanların görevlerini yerine getirmesi karşılığında ödül veren, aksaklık durumunda ise müdahale eden (koşullu ödül + istisnalarla yönetim) liderliktir."
 }
+    ,{
+    "id": 140,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Akran Zorbalığının 3 Şartı (Olweus)",
+    "bilgi": "Bir davranışın akran zorbalığı sayılabilmesi için: 1. Kasıtlı zarar verme amacı taşıması, 2. Süreklilik (tekrar) göstermesi, 3. Taraflar arasında güç dengesizliği bulunması şarttır."
+  },
+  {
+    "id": 141,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "İş Kazası Bildirim Süresi (6331 İSG)",
+    "bilgi": "Okulda meydana gelen iş kazaları, okul yöneticisi tarafından kazadan sonraki en geç 3 İŞ GÜNÜ içinde Sosyal Güvenlik Kurumuna (SGK) bildirilmek zorundadır."
+  },
+  {
+    "id": 142,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Okulların Tehlike Sınıfı ve Risk Yenileme",
+    "bilgi": "Genel eğitim veren okullar 6331 sayılı Kanuna göre 'Az Tehlikeli' sınıftadır ve risk değerlendirmesi en geç 6 YILDA BİR yenilenir (Tehlikeli sınıfta 4, çok tehlikelide 2 yıldır)."
+  },
+  {
+    "id": 143,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Kriz Yönetiminin İlk Aşaması",
+    "bilgi": "Kriz yönetiminin en kritik ve ilk aşaması 'Kriz Sinyallerinin Alınması (Erken Uyarı)'dır. Sinyaller zamanında yakalanırsa kriz büyümeden önlenebilir."
+  },
+  {
+    "id": 144,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Acil Durum Tatbikat Sıklığı",
+    "bilgi": "Okullarda yangın, deprem ve tahliye gibi acil durum planları doğrultusunda yılda en az 1 KEZ tüm çalışanların ve öğrencilerin katılımıyla tatbikat yapılır."
+  },
+  {
+    "id": 145,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Güvenli Okulun 4 Boyutu",
+    "bilgi": "Güvenli okul ortamı dört boyutta sağlanır: 1. Fiziksel Güvenlik, 2. Psikolojik (Duygusal) Güvenlik, 3. Sosyal Güvenlik, 4. Dijital (Siber) Güvenlik."
+  },
+  {
+    "id": 146,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "Kriz Sonrası İyileştirme Önceliği",
+    "bilgi": "Kriz kontrol altına alındıktan sonraki 'Normal Duruma Dönüş' aşamasında fiziksel onarımın yanında öğrencilere 'Psikososyal Destek' verilmesi esastır."
+  }
+
 ]
