@@ -146,5 +146,33 @@
     "baslik": "X ve Y Kuramları (McGregor)",
     "bilgi": "X Kuramı çalışanı 'tembel, sorumluluktan kaçan ve zorla çalıştırılması gereken' biri olarak görürken; Y Kuramı 'çalışmayı seven, öz denetimli ve yaratıcı' olarak kabul eder."
   }
+  ,{
+    "id": 122,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "İş Tanımı ve İş Gerekleri Farkı",
+    "bilgi": "İŞ TANIMI doğrudan yapılacak görevi, yetki ve sorumlulukları anlatır (İşi odaklar). İŞ GEREKLERİ ise o işi yapacak kişide bulunması gereken eğitim, beceri ve nitelikleri belirler (İnsanı odaklar)."
+  },
+  {
+    "id": 123,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "360 Derece Performans Değerlendirme",
+    "bilgi": "Çalışanın yalnızca tek bir amir tarafından değil; yöneticileri, zümre arkadaşları, astları, veliler/öğrenciler ve öz değerlendirme yoluyla bizzat kendisi tarafından çok kaynaklı değerlendirilmesidir."
+  },
+  {
+    "id": 124,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "Oryantasyon (İşe Alıştırma) Eğitimi",
+    "bilgi": "Kuruma yeni atanan veya görev yeri değişen öğretmenin okulun fiziksel yapısına, kurallarına, sosyal çevresine ve kurum kültürüne hızlı uyum sağlaması amacıyla yapılan eğitimdir."
+  },
+  {
+    "id": 125,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "Halo (Hale) ve Horn Etkisi",
+    "bilgi": "Performans değerlendirmede yöneticinin, çalışanın tek bir olumlu özelliğine bakarak tüm puanlarını yüksek vermesine 'HALO ETKİSİ'; tek bir olumsuz özelliğine takılarak tüm alanlarda düşük puan vermesine ise 'HORN ETKİSİ' denir."
+  }
 
 ]
