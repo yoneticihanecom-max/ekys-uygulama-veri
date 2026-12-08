@@ -1,9 +1,10 @@
 {
-  "versiyon": 4,
+  "versiyon": 5,
   "uygulama_basligi": "2027 EKYS Hazırlık Rehberi",
   "sinav_tarihi": "2027-03-14",
   "deneme_sayisi": 3,
-  "son_guncelleme": "🆕 Tüm dersler modüler yapıya geçirildi!",
+  "toplam_soru": 15,
+  "son_guncelleme": "🆕 Güncel Bilgiler modülü ve canlı soru sayacı eklendi!",
   "gunun_notu": "EKYS'de yanlış cevaplar doğruyu götürmez; bu nedenle tüm soruları cevaplamak avantaj sağlar.",
-  "liderlik_sozu": "Eğitimdir ki bir milleti ya hür, bağımsız, şanlı, yüksek bir topluluk halinde yaşatır; ya da esaret ve sefalete terk eder."
+  "liderlik_sozu": "Eğitimdir ki bir milleti ya hür, bağımsız, şanlı, yüksek bir topluluk halinde yaşatır; ya da esaret ve sefalete terk eder. — Mustafa Kemal Atatürk"
 }
