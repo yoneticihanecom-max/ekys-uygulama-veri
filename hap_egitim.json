@@ -103,5 +103,48 @@
     "unite": "TYMM",
     "baslik": "Disiplinler Arası ve Disiplinler Üstü Yaklaşım",
     "bilgi": "Maarif Modeli'nde konular birbirinden kopuk işlenmez; yatay ve dikey eksende farklı derslerin öğrenme çıktılarıyla ilişkilendirilerek bütüncül kavrayış sağlanır."
+  } 
+    ,{
+    "id": 116,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "Yönetim Sürecinin Kalbi",
+    "bilgi": "Gregg ve Herbert Simon'a göre yönetim süreçlerinin merkezinde yer alan ve diğer tüm süreçleri tetikleyen en temel aşama 'KARAR VERME'dir."
+  },
+  {
+    "id": 117,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "Hawthorne Araştırmaları (Elton Mayo)",
+    "bilgi": "Neo-Klasik kuramın temelini atan Hawthorne araştırmaları, çalışan verimliliğini asıl belirleyen unsurun fiziksel şartlar değil 'sosyal ilişkiler, moral ve motivasyon' olduğunu kanıtlamıştır."
+  },
+  {
+    "id": 118,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "Açık Sistem ve Entropi",
+    "bilgi": "Okullar çevresiyle enerji ve bilgi alışverişi yapan 'Açık Sistem'lerdir. Bir sistemin bozulmaya ve yok olmaya yüz tutmasına 'Entropi', çevreden enerji alarak bunu durdurmasına 'Negatif Entropi' denir."
+  },
+  {
+    "id": 119,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "Kliniksel Denetimin 5 Aşaması",
+    "bilgi": "Cogan ve Goldhammer tarafından geliştirilen Kliniksel Denetim sırasıyla: 1. Gözlem öncesi görüşme, 2. Sınıf içi gözlem, 3. Analiz ve strateji, 4. Gözlem sonrası görüşme, 5. Değerlendirme."
+  },
+  {
+    "id": 120,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "Durumsallık Yaklaşımı (Fiedler)",
+    "bilgi": "Durumsallık kuramının temel ilkesi: 'Her zaman, her yerde ve her koşulda geçerli tek bir en iyi yönetim ve liderlik tarzı yoktur; en iyi tarz duruma göre değişir.'"
+  },
+  {
+    "id": 121,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "X ve Y Kuramları (McGregor)",
+    "bilgi": "X Kuramı çalışanı 'tembel, sorumluluktan kaçan ve zorla çalıştırılması gereken' biri olarak görürken; Y Kuramı 'çalışmayı seven, öz denetimli ve yaratıcı' olarak kabul eder."
   }
+
 ]
