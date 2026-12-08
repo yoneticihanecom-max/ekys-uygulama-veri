@@ -2,62 +2,106 @@
   {
     "id": 101,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "3 Çatı Değer (Şifre: A-S-S)",
     "bilgi": "Türkiye Yüzyılı Maarif Modeli'nde Erdem-Değer-Eylem çerçevesinin tepesinde yer alan 3 ÇATI DEĞER: Adalet, Saygı ve Sorumluluk'tur. Toplam 19 değer (3 çatı + 16 değer) vardır."
   },
   {
     "id": 102,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "4 Temel Bütünlük İlkesi",
     "bilgi": "Modelin felsefi temeli 4 bütünlüğe dayanır: Ontolojik (ruh-beden), Epistemolojik (bilgi bütünlüğü), Aksiyolojik (değer-ahlak) ve Zamansal (geçmiş-bugün-gelecek) bütünlük."
   },
   {
     "id": 103,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "9 Okuryazarlık Becerisi",
     "bilgi": "Modeldeki 9 okuryazarlık becerisi: Bilgi, Dijital, Finansal, Görsel, Kültür, Vatandaşlık, Veri, Sürdürülebilirlik ve Sanat okuryazarlığıdır."
   },
   {
     "id": 104,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Yetkin ve Erdemli İnsan Profili (10 Özellik)",
     "bilgi": "Öğrenci profilinin 10 özelliği: Ahlaklı, Bilge, Cesaretli, Estetik, İradeli, Merhametli, Sağlıklı, Sorgulayan, Üretken ve Vatansever."
   },
   {
     "id": 105,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Kazanım Yerine Gelen Kavram",
     "bilgi": "Türkiye Yüzyılı Maarif Modeli'nde eski müfredattaki 'Kazanım' kavramının yerini beceri temelli 'ÖĞRENME ÇIKTISI' kavramı almıştır."
   },
   {
     "id": 106,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Farklılaştırılmış Öğretim İkilisi",
     "bilgi": "Farklılaştırılmış öğretimde iki temel uygulama vardır: İleri düzey öğrenciler için 'ZENGİNLEŞTİRME', ek desteğe ihtiyaç duyanlar için 'DESTEKLEME'."
   },
   {
     "id": 107,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Sosyal-Duygusal Öğrenme (3 Alt Boyut)",
     "bilgi": "Sosyal-Duygusal Öğrenme Becerileri (SDÖB) 3 ana başlıkta toplanır: 1. Benlik Becerileri, 2. Sosyal Yaşam Becerileri, 3. Ortak/Birleşik Beceriler."
   },
   {
     "id": 108,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Eğilimler (3 Ana Grup)",
     "bilgi": "Öğrencinin sahip olduğu becerileri kullanma niyeti ve tutumu olan eğilimler 3 gruptur: Benlik Eğilimleri, Sosyal Eğilimler ve Entelektüel Eğilimler."
   },
   {
     "id": 109,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Okul Temelli Planlama (OTP)",
     "bilgi": "Okulun ve çevrenin yerel ihtiyaçlarına göre Zümre Öğretmenler Kurulu kararıyla yapılan esnek öğretim planlamasına 'Okul Temelli Planlama' denir."
   },
   {
     "id": 110,
     "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
     "baslik": "Ölçme ve Değerlendirme Esası",
     "bilgi": "Modelde sonuç odaklı tek tip sınavlar yerine 'Süreç Odaklı, Gelişimsel ve Tamamlayıcı Değerlendirme' (portfolyo, performans görevi, öz/akran değerlendirme) esastır."
+  },
+  {
+    "id": 111,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
+    "baslik": "Kavramsal Becerilerin 3 Türü",
+    "bilgi": "Kavramsal beceriler 3 basamakta ele alınır: 1. Temel Beceriler (sayma, okuma), 2. Bütünleşik Beceriler (çözümleme, yorumlama), 3. Üst Düzey Düşünme Becerileri (problem çözme, eleştirel düşünme)."
+  },
+  {
+    "id": 112,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
+    "baslik": "Erdem - Değer - Eylem Sıralaması",
+    "bilgi": "Modelde değerler teorik kalmaz; önce içselleştirilir (Değer), davranışa dökülür (Eylem) ve sürekli hale gelerek kalıcı kişilik özelliğine (Erdem) dönüşür."
+  },
+  {
+    "id": 113,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
+    "baslik": "Köprü Kurma Basamağı",
+    "bilgi": "Öğrenme-öğretme yaşantılarında öğrencinin mevcut ön bilgileri ile yeni öğreneceği konu ve günlük hayat arasında anlamlı ilişki kurması 'Köprü Kurma'dır."
+  },
+  {
+    "id": 114,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
+    "baslik": "Öğretmen Yansıtmaları",
+    "bilgi": "Programın sonunda yer alan 'Öğretmen Yansıtmaları', öğretmenin ders işleyişini, materyal etkililiğini ve öğrenci tepkilerini öz eleştiriyle değerlendirmesini sağlar."
+  },
+  {
+    "id": 115,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "TYMM",
+    "baslik": "Disiplinler Arası ve Disiplinler Üstü Yaklaşım",
+    "bilgi": "Maarif Modeli'nde konular birbirinden kopuk işlenmez; yatay ve dikey eksende farklı derslerin öğrenme çıktılarıyla ilişkilendirilerek bütüncül kavrayış sağlanır."
   }
 ]
-
