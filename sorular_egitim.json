@@ -208,8 +208,8 @@
     "sik_e": "Destekleme Uygulamaları",
     "dogru_cevap": "C",
     "aciklama": "Öğretmenin kendi öğretim sürecini analiz edip sonraki uygulamalara yönelik çıkarımlarda bulunduğu bölüm 'Öğretmen Yansıtmaları'dır."
-  }
-    ,{
+  },
+  {
     "id": 1016,
     "kategori": "Eğitim Bilimleri",
     "test_no": 3,
@@ -309,4 +309,3 @@
   }
 ]
 
-]
