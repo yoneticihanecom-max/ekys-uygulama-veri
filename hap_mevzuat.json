@@ -97,4 +97,74 @@
     "baslik": "Uyuşmazlık Mahkemesi Başkanı Kimdir?",
     "bilgi": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözen Uyuşmazlık Mahkemesinin başkanını ANAYASA MAHKEMESİ kendi üyeleri arasından seçer."
   }
+    ,{
+    "id": 315,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Mecburi İlköğretim Yaşı ve 72 Ay Kuralı",
+    "bilgi": "222 sayılı Kanuna göre mecburi ilköğretim çağı 6-14 yaş grubunu kapsar. İlkokul 1. sınıfa o yılın 31 ARALIK tarihinde 72 AYINI dolduran çocukların kaydı yapılır."
+  },
+  {
+    "id": 316,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Bir Öğretmene Düşen Maksimum Öğrenci",
+    "bilgi": "222 sayılı Kanun Madde 44'e göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40'TAN FAZLA OLAMAZ."
+  },
+  {
+    "id": 317,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Okul - Kahvehane / Oyun Salonu Mesafesi",
+    "bilgi": "Meyhane, kahvehane, kıraathane, bar ve elektronik oyun merkezleri gibi yerlerin okul binalarından kapıdan kapıya en az 100 METRE uzaklıkta bulunması zorunludur."
+  },
+  {
+    "id": 318,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Muhtarların Künye Çizelgesi Süresi",
+    "bilgi": "Muhtarlar, okul müdürüyle iş birliği yaparak her yıl derslere başlamadan en az 15 GÜN ÖNCE zorunlu öğrenim çağındaki çocukların 3 nüsha künye çizelgesini hazırlar."
+  },
+  {
+    "id": 319,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Öğretmenlerin Yaz Tatili İzin Süresi",
+    "bilgi": "222 sayılı Kanuna göre öğretmenler yaz tatili içinde aralıksız İKİ AY izinli sayılırlar; kalan tatil sürelerinde ise mesleki çalışmalara katılırlar."
+  },
+  {
+    "id": 320,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Köy Okulları Uygulama Bahçesi Sınırı",
+    "bilgi": "Köylerde açılacak okulların uygulama bahçesi için seçilecek arazi 2 DEKARDAN AZ ve 10 DEKARDAN ÇOK olamaz."
+  },
+  {
+    "id": 321,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "İsteğe Bağlı İlköğretim Kurumları",
+    "bilgi": "222 sayılı Kanuna göre 'Okul öncesi eğitim kurumları' ile 'Tamamlayıcı sınıflar ve kurslar' isteğe bağlı ilköğretim kurumlarıdır."
+  },
+  {
+    "id": 322,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Devamsızlık Cezası Yetkili Makamlar",
+    "bilgi": "Çocuğunu okula göndermeyen veliye idari para cezası köylerde MUHTARLIKÇA, diğer yerlerde MÜLKİ AMİRCE verilir ve tebliğinden itibaren 1 AY içinde ödenir."
+  },
+  {
+    "id": 323,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "İlköğretim Çağındaki Çocukların Çalıştırılması",
+    "bilgi": "Mecburi ilköğretim kurumlarına devam etmeyen çocuklar hiçbir yerde çalıştırılamaz; devam ettiğini belgeleyenler ise ancak DERS SAATLERİ DIŞINDA çalıştırılabilir."
+  },
+  {
+    "id": 324,
+    "kategori": "Mevzuat",
+    "unite": "222 Sayılı Kanun",
+    "baslik": "Mesafe Şartının Aranmadığı İstisna",
+    "bilgi": "Turizmin yoğun olduğu yörelerdeki okulların TATİL OLDUĞU DÖNEMLERDE, içkili yerler ve oyun salonları ile okullar arasındaki 100 metrelik mesafe şartı aranmaz."
+  }
 ]
