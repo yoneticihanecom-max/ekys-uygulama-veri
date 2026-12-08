@@ -83,5 +83,104 @@
     "baslik": "Ulaşım Yapılabilen Tek Akarsuyumuz",
     "bilgi": "Türkiye akarsuları eğimli ve engebeli yataklarda aktığı için ulaşıma elverişli değildir; ancak yatak eğiminin çok az olduğu BARTIN ÇAYI'nın ağız kısmında küçük teknelerle ulaşım yapılabilir."
   }
+    ,{
+    "id": 213,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Hukuk Kurallarının Ayırt Edici Özelliği",
+    "bilgi": "Din, ahlak ve görgü kurallarının yaptırımı MANEVİ iken; hukuk kurallarını diğerlerinden ayıran en temel fark yaptırımının MADDİ (devlet gücüyle desteklenen) olmasıdır."
+  },
+  {
+    "id": 214,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Normlar Hiyerarşisi Sıralaması",
+    "bilgi": "Yukarıdan aşağıya: 1. Anayasa -> 2. Kanun / Milletlerarası Antlaşma / OHAL CBK -> 3. Cumhurbaşkanlığı Kararnamesi -> 4. Yönetmelik -> 5. Genelge / Yönerge."
+  },
+  {
+    "id": 215,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Dürüstlük ve İyi Niyet Farkı",
+    "bilgi": "DÜRÜSTLÜK KURALI (Objektif iyi niyet) hakların kullanılmasında ve borçların ifasında geçerlidir. İYİ NİYET (Sübjektif iyi niyet) ise bir hakkın kazanılmasında geçerlidir."
+  },
+  {
+    "id": 216,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Kazai Rüşt (Ergin Kılınma) Şartları",
+    "bilgi": "15 yaşını dolduran bir küçüğün ergin kılınabilmesi için: 15 yaşını bitirmesi, kendi isteği, velisinin rızası ve Sulh Hukuk Mahkemesinin kararı gereklidir."
+  },
+  {
+    "id": 217,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Gaiplik Kararı Süreleri",
+    "bilgi": "Ölüm tehlikesi içinde kaybolmada 1 YIL, uzun süreden beri haber alınamamada 5 YIL geçtikten sonra Sulh Hukuk Mahkemesi tarafından gaiplik kararı verilir."
+  },
+  {
+    "id": 218,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Yetki Genişliği Kime Aittir?",
+    "bilgi": "Anayasaya göre merkezden yönetimin sakıncalarını gidermek amacıyla tanınan 'Yetki Genişliği' ilkesi taşrada SADECE VALİLERE tanınmıştır; kaymakamların yetki genişliği yoktur."
+  },
+  {
+    "id": 219,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Hiyerarşi ve İdari Vesayet Farkı",
+    "bilgi": "HİYERARŞİ tek bir tüzel kişilik içindeki ast-üst ilişkisidir (Bakan - Okul Müdürü). İDARİ VESAYET ise merkezi idarenin ayrı tüzel kişiliği olan mahalli idareler (Belediye, Köy) üzerindeki denetimidir."
+  },
+  {
+    "id": 220,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Mahalli İdareler (4 Kuruluş)",
+    "bilgi": "Anayasada sayılan 4 mahalli idare kuruluşu: 1. İl Özel İdaresi, 2. Belediye, 3. Büyükşehir Belediyesi ve 4. Köy'dür. Tamamının kamu tüzel kişiliği vardır."
+  },
+  {
+    "id": 221,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Ölüm Karinesi ve Yetkili Makam",
+    "bilgi": "Bir kimsenin ölümüne kesin gözle bakılmayı gerektiren durumlar içinde kaybolması (örneğin düşen uçakta cesedinin bulunamaması) 'Ölüm Karinesi'dir ve nüfus kütüğüne kaydını o yerin en büyük MÜLKİ AMİRİ (Vali/Kaymakam) verir."
+  },
+  {
+    "id": 222,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Tam Ehliyetsizlerin Yaptığı İşlemler",
+    "bilgi": "Ayırt etme gücüne (temyiz kudretine) sahip olmayanlar 'Tam Ehliyetsiz'dir. Yaptıkları hukuki işlemler başından itibaren geçersizdir, yani MUTLAK BUTLAN ile batıldır."
+  },
+  {
+    "id": 223,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Meşru Müdafaa ve Iztırar Hali Farkı",
+    "bilgi": "MEŞRU MÜDAFAADA saldırganın kendisine orantılı karşılık verilir ve tazminat ödenmez. IZDIRAR (Zorda Kalma) HALİNDE ise tehlikeyle ilgisi olmayan 3. kişinin malına zarar verilir ve zarar tazmin edilir."
+  },
+  {
+    "id": 224,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Yokluk ve Mutlak Butlan Farkı",
+    "bilgi": "Kurucu unsurları eksik olan işlem YOKTUR (Örn: Resmi memur önünde yapılmayan evlilik). Kurucu unsurları tamam ama emredici hukuk kurallarına aykırı işlem MUTLAK BUTLANDIR (Örn: Akıl hastasının evlenmesi)."
+  },
+  {
+    "id": 225,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "İdari Yargıda Dava Açma Süreleri",
+    "bilgi": "Özel kanunlarda ayrı süre gösterilmeyen hallerde idari işlemlere karşı dava açma süresi Danıştay ve İdare Mahkemelerinde 60 GÜN, Vergi Mahkemelerinde 30 GÜNDÜR."
+  },
+  {
+    "id": 226,
+    "kategori": "Genel Kültür",
+    "unite": "Temel Yurttaşlık",
+    "baslik": "Merkezi İdarenin Başkent Yardımcı Kuruluşları",
+    "bilgi": "Başkent teşkilatına danışmanlık ve denetim desteği sağlayan anayasal yardımcı kuruluşlar: Danıştay, Sayıştay ve Millî Güvenlik Kurulu (MGK)'dur."
+  }
 ]
+
 
