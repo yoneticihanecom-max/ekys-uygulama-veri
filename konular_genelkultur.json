@@ -1,1 +1,45 @@
-[ ]
+[
+  {
+    "id": 1,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "1. Türkiye'nin Coğrafi Konumu ve Sonuçları",
+    "ozet": "📌 MATEMATİK (MUTLAK) KONUM VE SONUÇLARI\nTürkiye; 36° - 42° Kuzey paralelleri ile 26° - 45° Doğu meridyenleri arasında yer alır.\n• Orta Kuşakta Yer Almasının Sonuçları (Şifre: A-B-C-D):\n  - Akdeniz iklim kuşağında yer alır.\n  - Batı rüzgârlarının etkisi altındadır.\n  - Cephe (frontal) yağışları görülür.\n  - Dört mevsim belirgin olarak yaşanır.\n• Kuzey Yarım Kürede Yer Almasının Sonuçları:\n  - Güneyden kuzeye gidildikçe sıcaklık, buharlaşma, tuzluluk ve çizgisel hız azalır; yer çekimi ve gece-gündüz süre farkı artar.\n  - Dağların güney yamaçları (bakı etkisi) her zaman daha sıcaktır.\n  - En uzun gündüz 21 Haziran'da (Sinop), en uzun gece 21 Aralık'ta (Sinop) yaşanır.\n\n📌 ÖZEL (GÖRECELİ) KONUM VE SONUÇLARI\n• Üç tarafının denizlerle çevrili olması, Asya-Avrupa-Afrika kıtalarının kesişim noktasında bulunması.\n• Ortalama yükseltisinin fazla olması (1.132 m) ve yükseltinin batıdan doğuya doğru artması.\n• İstanbul ve Çanakkale boğazlarına sahip olması nedeniyle jeopolitik öneminin yüksek olması."
+  },
+  {
+    "id": 2,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "2. Türkiye'nin Yer Şekilleri: Dağlar, Ovalar ve Platolar",
+    "ozet": "📌 DAĞLARIMIZIN OLUŞUM TÜRLERİ\n1. Kıvrım Dağları (Alp-Himalaya Orojenezi): Kuzey Anadolu Dağları (Küre, Ilgaz, Köroğlu, Kaçkar) ve Toroslar (Bey, Geyik, Bolkar, Aladağlar).\n2. Kırık Dağları (Horst-Graben Sistemi): Ege Bölgesi'nde kuzeyden güneye doğru (Şifre: KaZMa YuTMuŞ BoZ Ayı): Kaz, Madra, Yunt, Bozdağlar, Aydın Dağları ve Menteşe Dağları. Ayrıca Hatay'da Nur (Amanos) Dağları.\n3. Volkanik Dağlar:\n   • Doğu Anadolu: Ağrı (En yüksek: 5.137 m), Tendürek, Süphan, Nemrut.\n   • İç Anadolu: Erciyes, Melendiz, Hasan Dağı, Karacadağ, Karadağ.\n   • Güneydoğu: Karacadağ (Kalkan volkan, yayvan).\n   • Ege: Kula Tepeleri (Türkiye'nin en genç volkanik alanı).\n\n📌 OVALAR VE PLATOLAR\n• Delta Ovaları: Çukurova (Seyhan-Ceyhan), Bafra (Kızılırmak), Çarşamba (Yeşilırmak), Silifke (Göksu), Menemen (Gediz), Balat (B. Menderes).\n• Karstik (Polye) Ovalar (Şifre: TAKKEM): Tefenni, Acıpayam, Korkuteli, Kestel, Elmalı, Muğla.\n• Platolar: Yazılıkaya (Ege), Cihanbeyli-Haymana-Obruk-Bozok-Uzunyayla (İç Anadolu), Taşeli-Teke (Akdeniz - Karstik), Erzurum-Kars-Ardahan (Doğu Anadolu - Lav/Volkanik, en yüksek)."
+  },
+  {
+    "id": 3,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "3. Türkiye'nin İklimi, Rüzgârlar ve Bitki Örtüsü",
+    "ozet": "📌 TÜRKİYE'Yİ ETKİLEYEN YEREL RÜZGÂRLAR (Şifre: KaYıP SaKaL)\n• Soğuk Rüzgârlar (Kuzeyden Esenler): Karayel (KB), Yıldız (K), Poyraz (KD).\n• Sıcak Rüzgârlar (Güneyden Esenler): Samyeli/Keşişleme (GD), Kıble (G), Lodos (GB - Göz yaşartan, soba zehirlenmelerine yol açan).\n• Föhn Rüzgârı: Dağ yamacından aşağı inerken sürtünmeyle ısınan kuru rüzgârdır (Rize'de turunçgil, Iğdır'da pamuk yetişmesini sağlar).\n\n📌 TÜRKİYE'DE GÖRÜLEN İKLİM TİPLERİ VE BİTKİ ÖRTÜSÜ\n1. Karadeniz İklimi: Her mevsim yağışlıdır, en fazla yağış sonbaharda düşer. Doğal bitki örtüsü geniş ve iğne yapraklı ormanlardır.\n2. Akdeniz İklimi: Yazlar sıcak-kurak, kışlar ılık-yağışlıdır. Doğal bitki örtüsü Kızılçam ormanları ve bunların tahribiyle oluşan Maki'dir (zeytin, zakkum, defne, kocayemiş).\n3. Karasal İklim: Yazlar sıcak-kurak, kışlar soğuk-kar yağışlıdır. En fazla yağış ilkbaharda (konveksiyonel/kırkikindi) düşer. Bitki örtüsü Bozkır'dır.\n4. Sert Karasal İklim (Erzurum-Kars): En fazla yağış yazın düşer. Bitki örtüsü Alpin Çayırlar ve altında Çernezyom (kara toprak) bulunur."
+  },
+  {
+    "id": 4,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "4. Türkiye'nin Akarsuları, Gölleri ve Barajları",
+    "ozet": "📌 AKARSULARIMIZIN GENEL ÖZELLİKLERİ\n• Denge profiline ulaşmamışlardır, akış hızları ve hidroelektrik potansiyelleri yüksektir, ulaşıma elverişli değildirler (Bartın Çayı hariç).\n• Dışarıdan Doğup Ülkemize Dökülenler: Asi ve Meriç.\n• Ülkemizden Doğup Dışarıya Dökülenler: Fırat, Dicle, Aras, Kura, Çoruh.\n• En Uzun Akarsular: Kızılırmak (Sınırlarımız içindeki en uzun), Fırat (Toplamda en uzun).\n\n📌 GÖLLERİMİZ (OLUŞUMLARINA GÖRE)\n• Tektonik Göller: Tuz Gölü, Beyşehir (En büyük tatlı su gölü), Eğirdir, İznik, Sapanca, Manyas, Ulubat, Burdur, Hazar.\n• Karstik Göller: Salda, Suğla, Avlan, Kestel, Kızören Obruğu.\n• Volkanik Set (Lav Setti) Gölleri: Van Gölü (Türkiye'nin en büyük gölü, sodalıdır), Erçek, Nazik, Haşlı, Çıldır, Balık.\n• Heyelan Set Gölleri: Tortum, Sera, Abant, Yedigöller, Zinav.\n• Alüvyal Set Gölleri: Mogan, Eymir, Bafa (Çamiçi), Köyceğiz, Marmara.\n\n📌 ÖNEMLİ BARAJLAR\n• Atatürk Barajı (Fırat): Türkiye'nin en büyük barajı.\n• Yusufeli Barajı (Çoruh): Türkiye'nin en yüksek gövdeli barajı (275 m).\n• Deriner (Çoruh), Keban-Karakaya (Fırat), Ilısu/Veysel Eroğlu (Dicle), Hirfanlı-Altınkaya (Kızılırmak)."
+  },
+  {
+    "id": 5,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "5. Türkiye'de Nüfus, Yerleşme ve Göç",
+    "ozet": "📌 NÜFUSUN DAĞILIŞINI ETKİLEYEN FAKTÖRLER\n• Yoğun Nüfuslu Yerler: Çatalca-Kocaeli (Sanayi-ticaret), İzmir-Manisa, Adana-Mersin (Tarım-sanayi), Bursa, Antalya (Turizm), Doğu Karadeniz kıyı şeridi.\n• Seyrek Nüfuslu Yerler: Tuz Gölü çevresi (Kuraklık), Teke ve Taşeli Platoları (Karstik yapı-engebe), Menteşe Yöresi (Dağlık), Hakkâri ve Tunceli (Yükselti-iklim), Yıldız Dağları ve Sinop çevresi (Ulaşım sapa).\n\n📌 YERLEŞME DOKULARI VE KIR YERLEŞMELERİ\n• Dağınık Yerleşme: Su kaynaklarının bol, arazinin engebeli olduğu Karadeniz Bölgesi'nde görülür.\n• Toplu Yerleşme: Su kaynaklarının kısıtlı, arazinin düz olduğu İç Anadolu ve Güneydoğu Anadolu'da görülür.\n• Geçici Köy Altı Yerleşmeleri: Yayla (en yaygın), Kom, Ağıl, Oba, Dam, Dalyan.\n• Kalıcı Köy Altı Yerleşmeleri: Mahalle, Mezra, Divan, Çiftlik."
+  },
+  {
+    "id": 6,
+    "ders": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "6. Türkiye Ekonomik Coğrafyası: Tarım, Madenler ve Enerji",
+    "ozet": "📌 TARIM ÜRÜNLERİ VE BİRİNCİ OLAN İLLER/BÖLGELER\n• Fındık, Çay, Kivi: Karadeniz (Ordu, Rize, Yalova).\n• Zeytin, Üzüm, İncir, Haşhaş, Tütün (Şifre: ZÜHTİ): Ege Bölgesi (Manisa, Aydın, Afyon, Denizli).\n• Buğday, Şeker Pancarı, Arpa, Patates, Elma: İç Anadolu (Konya, Niğde, Isparta).\n• Pamuk, Kırmızı Mercimek, Antep Fıstığı: Güneydoğu Anadolu (Şanlıurfa, Gaziantep).\n• Muz, Turunçgil, Yer Fıstığı, Gül: Akdeniz (Mersin, Adana, Isparta).\n• Kayısı: Malatya (Dünya birincisi).\n\n📌 MADENLERİMİZ VE ÇIKARILDIĞI ÖNEMLİ MERKEZLER\n• Bor Mineralleri: Dünya rezervinin %73'ü bizdedir (Balıkesir-Susurluk/Bigadiç, Eskişehir-Kırka, Kütahya-Emet, Bursa-Mustafakemalpaşa).\n• Demir: Sivas (Divriği), Malatya (Hekimhan-Hasanşelebi).\n• Bakır (Şifre: KaDeM): Kastamonu (Küre), Artvin (Murgul), Elazığ (Maden), Rize (Çayeli).\n• Krom: Elazığ (Guleman), Muğla (Fethiye-Köyceğiz).\n• Boksit (Alüminyum): Konya (Seydişehir), Antalya (Akseki).\n• Taş Kömürü: Zonguldak (1. Jeolojik zaman). Linyit: Kahramanmaraş (Afşin-Elbistan), Manisa (Soma), Kütahya (Tunçbilek)."
+  }
+]
+
