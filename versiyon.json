@@ -1,8 +1,9 @@
 {
-  "versiyon": 3,
+  "versiyon": 4,
   "uygulama_basligi": "2027 EKYS Hazırlık Rehberi",
   "sinav_tarihi": "2027-03-14",
-  "son_guncelleme": "🆕 Deneme Sınavı 1-2 ve Mevzuat konu özetleri yayında!",
+  "deneme_sayisi": 3,
+  "son_guncelleme": "🆕 Tüm dersler modüler yapıya geçirildi!",
   "gunun_notu": "EKYS'de yanlış cevaplar doğruyu götürmez; bu nedenle tüm soruları cevaplamak avantaj sağlar.",
   "liderlik_sozu": "Eğitimdir ki bir milleti ya hür, bağımsız, şanlı, yüksek bir topluluk halinde yaşatır; ya da esaret ve sefalete terk eder. — Mustafa Kemal Atatürk"
 }
