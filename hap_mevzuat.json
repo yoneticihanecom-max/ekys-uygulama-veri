@@ -1,8 +1,100 @@
 [
   {
-    "id": 1,
+    "id": 301,
     "kategori": "Mevzuat",
-    "baslik": "3071 Sayılı Dilekçe Hakkı Kanunu",
-    "bilgi": "Yetkili makamlara verilen dilekçelerin sonucu, dilekçe sahiplerine en geç 30 gün içinde gerekçeli olarak bildirilir."
+    "unite": "T.C. Anayasası",
+    "baslik": "Anayasanın İlk 4 Maddesi",
+    "bilgi": "1. Madde: Devletin şekli Cumhuriyettir. 2. Madde: Cumhuriyetin nitelikleri. 3. Madde: Bütünlük, dil (Türkçe), bayrak, millî marş (İstiklal Marşı), başkent (Ankara). 4. Madde: İlk 3 madde değiştirilemez ve değiştirilmesi teklif edilemez."
+  },
+  {
+    "id": 302,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Eğitim ve Öğrenim Hakkı (Anayasa m.42)",
+    "bilgi": "Eğitim hakkı 'Sosyal ve Ekonomik Haklar' bölümünde yer alır. Kimse eğitim ve öğrenim hakkından yoksun bırakılamaz. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve Devlet okullarında parasızdır."
+  },
+  {
+    "id": 303,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Dilekçe Hakkı ve Yabancılar (Anayasa m.74)",
+    "bilgi": "Vatandaşlar ve KARŞILIKLILIK ESASI gözetilmek kaydıyla Türkiye'de ikamet eden yabancılar dilekçe hakkına sahiptir. Dilekçelerin sonucu gecikmeksizin yazılı olarak bildirilir."
+  },
+  {
+    "id": 304,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "TBMM Toplantı ve Karar Yeter Sayıları",
+    "bilgi": "TBMM 600 milletvekilinden oluşur. Toplantı yeter sayısı en az 1/3 (200 milletvekili); karar yeter sayısı ise hiçbir şekilde üye tam sayısının 1/4'ünün 1 fazlasından (151 milletvekili) az olamaz."
+  },
+  {
+    "id": 305,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "TBMM Genel ve Özel Af İlanı Çoğunluğu",
+    "bilgi": "TBMM'nin genel ve özel af ilanına karar verebilmesi için üye tam sayısının beşte üç (3/5 = 360 milletvekili) çoğunluğunun kararı şarttır."
+  },
+  {
+    "id": 306,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Cumhurbaşkanı Seçilme Şartları",
+    "bilgi": "Cumhurbaşkanı; 40 YAŞINI doldurmuş, YÜKSEKÖĞRENİM yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından doğrudan halk tarafından 5 yıl için seçilir."
+  },
+  {
+    "id": 307,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Cumhurbaşkanlığı Kararnamesi (CBK) Sınırı",
+    "bilgi": "Anayasanın ikinci kısmının birinci ve ikinci bölümlerinde yer alan 'Kişi Hakları ve Ödevleri' ile dördüncü bölümdeki 'Siyasi Haklar ve Ödevler' Cumhurbaşkanlığı Kararnamesiyle DÜZENLENEMEZ (Sosyal haklar düzenlenebilir)."
+  },
+  {
+    "id": 308,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "OHAL İlanı ve Uzatma Süreleri",
+    "bilgi": "Cumhurbaşkanı en fazla 6 AY süreyle OHAL ilan edebilir. TBMM gerekli gördüğünde bu süreyi her defasında 4 AYI geçmemek üzere uzatabilir (Savaş halinde 4 aylık süre aranmaz)."
+  },
+  {
+    "id": 309,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Anayasa Mahkemesi (AYM) Üye Yapısı",
+    "bilgi": "AYM 15 üyeden oluşur: 12 üyeyi Cumhurbaşkanı, 3 üyeyi TBMM seçer. Üyeler 12 yıl görev yapar, tekrar seçilemez ve 65 yaşını doldurunca emekliye ayrılır."
+  },
+  {
+    "id": 310,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Anayasa Mahkemesinde İptal Davası Süreleri",
+    "bilgi": "Kanunların Anayasaya aykırılığı iddiasıyla AYM'de açılacak iptal davalarında süre; ŞEKİL BOZUKLUĞU bakımından 10 GÜN, ESAS bakımından ise 60 GÜNDÜR."
+  },
+  {
+    "id": 311,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "HSK (Hâkimler ve Savcılar Kurulu) Yapısı",
+    "bilgi": "HSK 13 üyeden oluşur: 4 üyeyi Cumhurbaşkanı, 7 üyeyi TBMM seçer. Adalet Bakanı kurulun başkanı, Adalet Bakanlığı ilgili bakan yardımcısı ise tabii üyesidir. Görev süresi 4 yıldır."
+  },
+  {
+    "id": 312,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Anayasa Değişikliği Teklif ve Kabul Sayıları",
+    "bilgi": "Anayasa değişikliği en az 1/3 (200 mv.) ile teklif edilir, gizli oyla 2 kez görüşülür. 360-399 arası oy çıkarsa ZORUNLU referandum; 400 ve üzeri oy çıkarsa İSTEĞE BAĞLI referandum söz konusudur."
+  },
+  {
+    "id": 313,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Sert Çekirdek Haklar (OHAL'de Bile Dokunulamaz)",
+    "bilgi": "Savaş ve OHAL dönemlerinde dahi kişinin yaşama hakkına, maddi-manevi varlığının bütünlüğüne, din-vicdan hürriyetine dokunulamaz; suç ve cezalar geçmişe yürütülemez, masumiyet karinesi ihlal edilemez."
+  },
+  {
+    "id": 314,
+    "kategori": "Mevzuat",
+    "unite": "T.C. Anayasası",
+    "baslik": "Uyuşmazlık Mahkemesi Başkanı Kimdir?",
+    "bilgi": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözen Uyuşmazlık Mahkemesinin başkanını ANAYASA MAHKEMESİ kendi üyeleri arasından seçer."
   }
 ]
