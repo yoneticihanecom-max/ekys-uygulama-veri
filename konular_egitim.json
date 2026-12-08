@@ -48,4 +48,26 @@
     "baslik": "7. Programın Uygulanması ve Öğretmen Yansıtmaları",
     "ozet": "📌 ÖĞRETMENİN YENİ ROLÜ (REHBER VE KOLAYLAŞTIRICI)\nTürkiye Yüzyılı Maarif Modeli'nde öğretmen; bilgiyi doğrudan aktaran tek otorite değil, öğrencinin bilgiyi yapılandırmasına rehberlik eden, öğrenme ortamını tasarlayan ve farklılaştıran liderdir.\n\n📌 DERS İŞLEYİŞ AKIŞI (ÖĞRENME YAŞANTILARI)\n1. Ön Değerlendirme Süreci: Öğrencilerin hazırbulunuşluk düzeylerinin ve kavram yanılgılarının belirlenmesi.\n2. Köprü Kurma: Ön bilgiler ile yeni öğrenme çıktıları ve günlük yaşam arasında bağ kurulması.\n3. Öğrenme-Öğretme Uygulamaları: Becerilerin eyleme dönüştüğü aktif etkinlikler.\n4. Farklılaştırma: Zenginleştirme ve destekleme uygulamalarının hayata geçirilmesi.\n\n📌 ÖĞRETMEN YANSITMALARI\nHer ünite veya tema sonunda öğretmenin; uyguladığı yöntemlerin etkililiğini, öğrenci katılımını, materyal yeterliliğini ve karşılaştığı güçlükleri öz eleştiriyle değerlendirip sonraki derslere ışık tutmasıdır."
   }
+    ,{
+    "id": 8,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "1. Yönetim Kuramları (Klasik, Neo-Klasik, Modern)",
+    "ozet": "📌 1. KLASİK YÖNETİM KURAMLARI (1900-1930)\nİnsanı bir makine parçası gibi gören, verimliliği ve kuralları merkeze alan yaklaşımdır:\n• Bilimsel Yönetim (Frederick Taylor): İşin parçalara bölünmesi, zaman-hareket etütleri ve parça başı ücret.\n• Yönetim Süreci (Henri Fayol): Yönetimin 5 temel işlevi (Planlama, Örgütleme, Emir-Komuta, Koordinasyon, Kontrol) ve 14 yönetim ilkesi.\n• Bürokrasi Yaklaşımı (Max Weber): Katı hiyerarşi, yazılı kurallar, gayrişahsilik ve liyakate dayalı kariyer.\n\n📌 2. NEO-KLASİK (İNSAN İLİŞKİLERİ) KURAMLARI (1930-1950)\n• Hawthorne Araştırmaları (Elton Mayo): Verimliliği asıl artıran şey fiziksel şartlar değil; moral, motivasyon, iletişim ve informal (resmî olmayan) gruplardır.\n• X ve Y Kuramı (Douglas McGregor): X kuramı insanı tembel ve kontrol edilmesi gereken varlık olarak görürken; Y kuramı insanın sorumluluk almaya istekli ve yaratıcı olduğunu savunur.\n\n📌 3. MODERN VE POSTMODERN YAKLAŞIMLAR\n• Sistem Yaklaşımı (Bertalanffy): Okul, çevresiyle sürekli etkileşim halinde olan 'Açık Bir Sistem'dir (Girdi - Süreç - Çıktı - Dönüt).\n• Durumsallık Yaklaşımı (Fiedler): 'Her zaman ve her yerde geçerli tek bir en iyi yönetim biçimi yoktur.' Yönetim koşullara göre değişir.\n• Kaos ve Kuantum Liderliği: Belirsizlik, esneklik ve sürekli değişim."
+  },
+  {
+    "id": 9,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "2. Yönetim Süreçleri (POSDCORB ve Gregg)",
+    "ozet": "📌 YÖNETİM SÜREÇLERİ (LUTHER GULICK - POSDCORB)\n1. Planlama (Planning): Neyin, ne zaman, nasıl ve kim tarafından yapılacağının önceden kararlaştırılmasıdır.\n2. Örgütleme (Organizing): Yapılacak işlerin gruplandırılması, yetki ve sorumlulukların dağıtılmasıdır.\n3. Kadrolama (Staffing): Doğru işe doğru personelin seçilmesi ve yetiştirilmesidir.\n4. Yöneltme / Emir-Komuta (Directing): Çalışanların harekete geçirilmesi ve liderlik edilmesidir.\n5. Eşgüdümleme / Koordinasyon (Coordinating): Birimler arası uyumun ve zamanlamanın sağlanmasıdır.\n6. Raporlama (Reporting): Üstlere ve paydaşlara bilgi verilmesi, kayıt tutulmasıdır.\n7. Bütçeleme (Budgeting): Mali kaynakların planlanması ve denetlenmesidir.\n\n📌 GREGG'İN EĞİTİM YÖNETİMİ SÜREÇLERİ (7 BASAMAK)\n1. Karar Verme (Yönetimin kalbidir)\n2. Planlama\n3. Örgütleme\n4. İletişim\n5. Etkileme (Liderlik)\n6. Eşgüdümleme\n7. Değerlendirme"
+  },
+  {
+    "id": 10,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim Yönetimi ve Denetimi",
+    "baslik": "3. Eğitim Denetimi ve Çağdaş Denetim Yaklaşımları",
+    "ozet": "📌 DENETİMİN AMACI\nEğitim denetiminin temel amacı öğretmen ve yöneticilerin hatasını yakalayıp cezalandırmak değil; öğretim sürecini geliştirmek ve mesleki rehberlik sağlamaktır.\n\n📌 ÇAĞDAŞ DENETİM TÜRLERİ\n1. Kliniksel Denetim (Cogan & Goldhammer): Öğretmenin sınıf içi öğretim davranışlarını doğrudan gözlemleyip yüz yüze geri bildirim vererek geliştirmeye dayalı 5 aşamalı denetimdir (Gözlem öncesi görüşme, Gözlem, Analiz, Gözlem sonrası görüşme, Değerlendirme).\n2. Gelişimsel Denetim (Glickman): Öğretmenlerin mesleki gelişim düzeylerine göre yönlendirici, iş birlikçi veya yönlendirici olmayan yaklaşımların seçilmesidir.\n3. Farklılaştırılmış Denetim (Glatthorn): Öğretmenlere kendi mesleki gelişim yöntemlerini (akran koçluğu, öz değerlendirme, yoğun denetim) seçme hakkı tanır.\n4. Sanatsal Denetim (Eisner): Öğretimi bir sanat eseri gibi gören, nitel gözlem ve sezgilere dayanan denetimdir.\n5. Öğretimsel Denetim: Müfredatın uygulanması ve öğrenci başarısını artırmaya odaklanır."
+  }
+
 ]
