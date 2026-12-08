@@ -125,5 +125,33 @@
     "baslik": "6. Okullarda İletişim Süreci, Engeller ve Karar Verme",
     "ozet": "📌 İLETİŞİM SÜRECİNİN 5 ÖGESİ VE TÜRLERİ\n• Ögeler: Kaynak (Gönderici) -> Mesaj -> Kanal -> Alıcı -> Dönüt (Geri Bildirim). (Dönüt olmadan iletişim tamamlanmaz).\n• Dikey İletişim: Yukarıdan aşağıya (müdürden öğretmene emir ve duyurular) ve aşağıdan yukarıya (öğretmenden müdüre talep ve raporlar).\n• Yatay İletişim: Aynı kademedeki zümre öğretmenleri veya müdür yardımcıları arasındaki iletişimdir.\n• Çapraz İletişim: Farklı birim ve kademeler arasındaki doğrudan iletişimdir.\n\n📌 İLETİŞİM ENGELLERİ\n• Fiziksel Engeller: Gürültü, mesafe, teknik arızalar.\n• Semantik (Anlamsal) Engeller: Aynı kelimenin farklı anlamlarda kullanılması, mesleki jargon, dil farklılıkları.\n• Psikolojik Engeller: Ön yargılar, algıda seçicilik, statü farkı korkusu, savunmacı tutum.\n\n📌 KARAR VERME SÜRECİ VE ÖRGÜTSEL KARAR YAKLAŞIMLARI\n• Karar Verme Basamakları: 1. Sorunu tanımlama, 2. Veri toplama, 3. Seçenekleri belirleme, 4. Seçenekleri değerlendirme, 5. En uygun seçeneği seçme, 6. Uygulama ve değerlendirme.\n• Sınırlı Rasyonellik (Herbert Simon): İnsan zihni tüm seçenekleri ve sonuçları eksiksiz bilemeyeceği için 'en mükemmel' kararı değil, 'yeterince iyi ve tatmin edici' kararı verir."
   }
+  ,{
+    "id": 21,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "1. Okul Güvenliği Boyutları ve Güvenli Okul İklimi",
+    "ozet": "📌 OKUL GÜVENLİĞİNİN 4 TEMEL BOYUTU\nGüvenli okul; öğrenci, öğretmen ve tüm personelin kendilerini fiziksel, psikolojik ve sosyal açıdan huzurlu hissettiği eğitim ortamıdır:\n1. Fiziksel Güvenlik: Okul binasının depreme dayanıklılığı, bahçe duvarları, yangın merdivenleri, elektrik tesisatı, kaymaz zeminler, kamera sistemleri ve servis araçlarının denetimi.\n2. Psikolojik (Duygusal) Güvenlik: Öğrencilerin alay edilme, dışlanma, tehdit ve korku yaşamadan kendilerini özgürce ifade edebilmeleri.\n3. Sosyal Güvenlik: Okul içinde saygı, hoşgörü, kapsayıcılık ve aidiyet duygusunun hâkim olması.\n4. Dijital (Siber) Güvenlik: Öğrencilerin siber zorbalık, zararlı içerikler ve kişisel veri ihlallerine karşı korunması.\n\n📌 GÜVENLİ OKUL OLUŞTURMA STRATEJİLERİ\n• Okul-veli-mahalle ve kolluk kuvvetleri (güvenli eğitim koordinasyon görevlileri) iş birliği.\n• Nöbetçi öğretmenlik görevinin etkin yürütülmesi ve riskli kör noktaların (merdiven altları, arka bahçe) denetlenmesi.\n• Ziyaretçi kayıt ve giriş-çıkış kontrol sisteminin uygulanması."
+  },
+  {
+    "id": 22,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "2. Kriz Yönetimi Aşamaları ve Okul Kriz Müdahale Ekibi",
+    "ozet": "📌 KRİZ NEDİR?\nOkulun normal işleyişini aniden bozan, acil müdahale gerektiren, mevcut rutin yöntemlerle çözülemeyen ve okul paydaşlarında yoğun stres yaratan olağanüstü durumlardır (Doğal afet, salgın hastalık, okul içi şiddet, kayıp/vefat, yangın vb.).\n\n📌 KRİZ YÖNETİMİNİN 5 TEMEL AŞAMASI\n1. Kriz Sinyallerinin Alınması (Erken Uyarı): Kriz ortaya çıkmadan önceki küçük belirtilerin fark edilmesi.\n2. Krize Hazırlık ve Korunma: Kriz müdahale planlarının hazırlanması, tatbikatlar yapılması ve ekiplerin kurulması.\n3. Krizi Denetim Altına Alma (Müdahale): Kriz anında soğukkanlılıkla can güvenliğini sağlama, ilk yardım ve yetkili kurumlara (112) haber verme.\n4. Normal Duruma Dönüş (İyileştirme): Kriz sonrası fiziksel hasarın giderilmesi ve öğrencilere psikososyal destek sağlanması.\n5. Öğrenme ve Değerlendirme: Yaşanan krizden ders çıkararak mevcut planların güncellenmesi.\n\n📌 OKUL KRİZ MÜDAHALE EKİBİ\nOkul müdürü başkanlığında; müdür yardımcısı, rehber öğretmen/psikolojik danışman, nöbetçi öğretmen, sağlık personeli (varsa) ve destek personelinden oluşur."
+  },
+  {
+    "id": 23,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "3. İş Sağlığı ve Güvenliği (6331 Sayılı Kanun) ve Risk Analizi",
+    "ozet": "📌 OKULLARDA İŞ SAĞLIĞI VE GÜVENLİĞİ (İSG)\n6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında okullar 'Az Tehlikeli' sınıfta yer alır (Ancak mesleki ve teknik liselerin bazı atölyeleri 'Tehlikeli' sınıftadır).\n\n📌 RİSK DEĞERLENDİRME EKİBİ\nOkul müdürü (işveren vekili), iş güvenliği uzmanı, işyeri hekimi, çalışan temsilcisi, destek elemanı ve okul birimlerini tanıyan öğretmenlerden oluşur. Az tehlikeli sınıfta risk değerlendirmesi en geç 6 yılda bir yenilenir.\n\n📌 OKUL YÖNETİCİSİNİN İSG SORUMLULUKLARI\n• Çalışanlara ve öğrencilere yönelik acil durum planlarını (yangın, deprem, tahliye) hazırlamak ve yılda en az 1 kez tatbikat yapmak.\n• İş kazalarını kazadan sonraki 3 İŞ GÜNÜ içinde Sosyal Güvenlik Kurumuna (SGK) bildirmek.\n• Koruyucu donanımların (yangın tüpleri, ecza dolapları, acil çıkış levhaları) periyodik bakımını yaptırmak."
+  },
+  {
+    "id": 24,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "baslik": "4. Akran Zorbalığı, Okul Sağlığı ve Psikososyal Destek",
+    "ozet": "📌 AKRAN ZORBALIĞININ 3 TEMEL ÖLÇÜTÜ (OLWEUS)\nHer kavga veya tartışma akran zorbalığı değildir. Bir davranışın zorbalık sayılması için 3 şart gerekir:\n1. Kasıtlı Olması: Zarar verme amacı taşıması.\n2. Süreklilik Göstermesi: Tek seferlik değil, zaman içinde tekrarlanması.\n3. Güç Dengesizliği: Zorbalık yapanın fiziksel, yaş veya sosyal statü olarak mağdurdan daha güçlü olması.\n\n📌 ZORBALIK TÜRLERİ\n• Fiziksel Zorbalık (itme, vurma, eşyaya zarar verme)\n• Sözel Zorbalık (lakap takma, alay etme, tehdit)\n• Sosyal/İlişkisel Zorbalık (gruptan dışlama, dedikodu çıkarma)\n• Siber Zorbalık (dijital ortamda aşağılama, izinsiz fotoğraf paylaşma)\n\n📌 OKUL SAĞLIĞI VE HİJYEN\n• Okul kantin ve yemekhanelerinin düzenli denetimi (sağlıklı beslenme kriterleri).\n• Bulaşıcı hastalıklarda erken izolasyon, okul aşı programları ve hijyen eğitimi."
+  }
 
 ]
