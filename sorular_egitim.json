@@ -307,4 +307,75 @@
 "dogru_cevap": "A",
 "aciklama": "Allan Glatthorn tarafından geliştirilen Farklılaştırılmış Denetim, her öğretmene aynı kalıp denetimi uygulamak yerine öğretmenlerin kendi gelişim yolunu seçmesine olanak tanır."
 }
+    ,{
+    "id": 1023,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 4,
+    "test_adi": "Test 4 - Eğitimde İnsan Kaynakları Yönetimi",
+    "soru": "Bir okulda yapılacak görevin nelerden oluştuğunu, yetki ve sorumluluklarını belirten belge 'İş Tanımı' iken; bu görevi yapacak kişide bulunması gereken eğitim, deneyim ve becerileri ortaya koyan kavram hangisidir?",
+    "sik_a": "İş Değerleme",
+    "sik_b": "İş Gerekleri",
+    "sik_c": "İş Zenginleştirme",
+    "sik_d": "İş Rotasyonu",
+    "sik_e": "İş Basitleştirme",
+    "dogru_cevap": "B",
+    "aciklama": "İş Tanımı görevin özelliklerini; İş Gerekleri ise o görevi yürütecek personelin sahip olması gereken nitelikleri ifade eder."
+  },
+  {
+    "id": 1024,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 4,
+    "test_adi": "Test 4 - Eğitimde İnsan Kaynakları Yönetimi",
+    "soru": "Bir öğretmenin mesleki performansının okul müdürü, zümre öğretmenleri, veliler, öğrenciler ve öz değerlendirme yoluyla bizzat kendisi tarafından çok yönlü olarak değerlendirildiği yöntem hangisidir?",
+    "sik_a": "Kritik Olay Yöntemi",
+    "sik_b": "Zorunlu Dağılım Yöntemi",
+    "sik_c": "360 Derece Performans Değerlendirme",
+    "sik_d": "İkili Karşılaştırma Yöntemi",
+    "sik_e": "Grafik Dereceleme Ölçeği",
+    "dogru_cevap": "C",
+    "aciklama": "Çalışanın çevresindeki tüm paydaşlardan (üst, eş düzey, ast, hizmet alanlar ve kendisi) geri bildirim toplanarak yapılan değerlendirme '360 Derece Performans Değerlendirme'dir."
+  },
+  {
+    "id": 1025,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 4,
+    "test_adi": "Test 4 - Eğitimde İnsan Kaynakları Yönetimi",
+    "soru": "Okula yeni atanan bir öğretmene okulun kurallarını, fiziksel birimlerini, zümre işleyişini ve okul kültürünü tanıtmak amacıyla yapılan planlı uyum çalışması aşağıdakilerden hangisidir?",
+    "sik_a": "Tamamlama Eğitimi",
+    "sik_b": "Oryantasyon (İşe Alıştırma)",
+    "sik_c": "Üst Göreve Hazırlama",
+    "sik_d": "Kariyer Danışmanlığı",
+    "sik_e": "İş Analizi",
+    "dogru_cevap": "B",
+    "aciklama": "Göreve yeni başlayan personelin örgüte, çevreye ve işine yabancılaşmasını önleyip hızlı uyum sağlamasını amaçlayan süreç 'Oryantasyon'dur."
+  },
+  {
+    "id": 1026,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 4,
+    "test_adi": "Test 4 - Eğitimde İnsan Kaynakları Yönetimi",
+    "soru": "Performans değerlendirme yapan bir okul yöneticisinin, bir öğretmenin yalnızca bilişim teknolojilerini çok iyi kullanmasından etkilenerek sınıf yönetimi ve ölçme-değerlendirme gibi diğer tüm alanlarda da en yüksek puanı vermesi hangi değerlendirme hatasıdır?",
+    "sik_a": "Hale (Halo) Etkisi",
+    "sik_b": "Kontrast Hatası",
+    "sik_c": "Merkeze Yönelme Hatası",
+    "sik_d": "Yakın Zaman Etkisi",
+    "sik_e": "Aşırı Hoşgörü Hatası",
+    "dogru_cevap": "A",
+    "aciklama": "Değerlendiricinin çalışanın tek bir baskın olumlu özelliğine bakarak diğer tüm boyutları da olumlu puanlamasına 'Hale (Halo) Etkisi' denir."
+  },
+  {
+    "id": 1027,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 4,
+    "test_adi": "Test 4 - Eğitimde İnsan Kaynakları Yönetimi",
+    "soru": "Aşağıdakilerden hangisi insan kaynakları yönetiminde 'İş Zenginleştirme' uygulamasının temel amacıdır?",
+    "sik_a": "Çalışana aynı zorluk derecesinde daha fazla rutin iş vermek",
+    "sik_b": "Çalışanın görevine daha fazla yetki, sorumluluk ve karar alma özerkliği katarak motivasyonunu artırmak",
+    "sik_c": "Çalışanı belirli aralıklarla farklı birimlerde görevlendirmek",
+    "sik_d": "İşi en küçük parçalarına bölerek standartlaştırmak",
+    "sik_e": "Personel sayısını azaltarak maliyetleri düşürmek",
+    "dogru_cevap": "B",
+    "aciklama": "İş genişletme yatay olarak görev sayısını artırırken; İş Zenginleştirme dikey olarak çalışana planlama, karar alma ve sorumluluk yetkisi vererek işi daha anlamlı hale getirir."
+  }
 ]
+
