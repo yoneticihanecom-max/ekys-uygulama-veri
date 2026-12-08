@@ -321,5 +321,75 @@
     "baslik": "Kriz Sonrası İyileştirme Önceliği",
     "bilgi": "Kriz kontrol altına alındıktan sonraki 'Normal Duruma Dönüş' aşamasında fiziksel onarımın yanında öğrencilere 'Psikososyal Destek' verilmesi esastır."
   }
-
+  ,{
+    "id": 147,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Sunuş ve Buluş Stratejisi Farkı",
+    "bilgi": "Sunuş yoluyla öğretimde (Ausubel) öğretmen genel ilkeleri verir, TÜMDENGELİM kullanılır. Buluş yoluyla öğretimde (Bruner) öğretmen örnekleri verir, öğrenci TÜMEVARIM yoluyla ilkeye kendisi ulaşır."
+  },
+  {
+    "id": 148,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Altı Şapkalı Düşünme Renkleri",
+    "bilgi": "Beyaz: Tarafsız bilgi/veri | Kırmızı: Duygular | Siyah: Riskler/olumsuzluklar | Sarı: İyimserlik/faydalar | Yeşil: Yaratıcılık | Mavi: Serinkanlı karar ve özet."
+  },
+  {
+    "id": 149,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Formatif ve Summatif Değerlendirme Farkı",
+    "bilgi": "BİÇİMLENDİRME (Formatif) süreç içinde öğrenme eksiklerini gidermek içindir, not verilmez. DÜZEY BELİRLEME (Summatif) dönem sonunda not ve belge vermek için yapılır."
+  },
+  {
+    "id": 150,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Geçerlik ve Güvenirlik İlişkisi",
+    "bilgi": "Geçerlik 'amaca uygun doğru ölçme', güvenirlik 'tutarlılık ve hatasızlık'tır. Geçerli bir test mutlaka güvenilirdir; ancak güvenilir her test geçerli olmayabilir."
+  },
+  {
+    "id": 151,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Kapsam Geçerliğini Sağlama Aracı",
+    "bilgi": "Bir sınavın müfredattaki tüm konu ve kazanımları dengeli şekilde ölçtüğünü gösteren 'Kapsam Geçerliği'ni sağlamanın en etkili yolu BELİRTKE TABLOSU hazırlamaktır."
+  },
+  {
+    "id": 152,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Proje Tabanlı Öğrenmenin Ayırt Edici Özelliği",
+    "bilgi": "Proje tabanlı öğrenmeyi probleme dayalı öğrenmeden ayıran en kesin özellik, süreç sonunda mutlaka somut ve özgün bir ÜRÜN ortaya konulması zorunluluğudur."
+  },
+  {
+    "id": 153,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Mikro Öğretim Tekniği Döngüsü",
+    "bilgi": "Öğretmen adaylarının 5-15 dakikalık kısa ders anlatımlarının videoya çekilip izlenerek dönüt verildiği tekniğin temel ilkesi 'Öğret - Eleştir - Yeniden Öğret'tir."
+  },
+  {
+    "id": 154,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Okul Rehberlik Yürütme Komisyonu Başkanı",
+    "bilgi": "Okullarda rehberlik ve psikolojik danışma hizmetlerinin planlanması ve yürütülmesi amacıyla kurulan komisyonun başkanı OKUL MÜDÜRÜDÜR."
+  },
+  {
+    "id": 155,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Beyin Fırtınası Tekniğinin Altın Kuralı",
+    "bilgi": "Beyin fırtınası oturumunun fikir üretme aşamasında söylenen hiçbir fikir eleştirilmez, yargılanmaz veya alaya alınmaz; değerlendirme tüm fikirler toplandıktan sonra yapılır."
+  },
+  {
+    "id": 156,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "Önlemsel Sınıf Yönetimi",
+    "bilgi": "İstenmeyen öğrenci davranışları henüz ortaya çıkmadan sınıf kurallarını öğrencilerle birlikte belirlemek ve fiziksel ortamı düzenlemek 'Önlemsel Sınıf Yönetimi'dir."
+  }
 ]
+
