@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1001,
+    "kategori": "Mevzuat",
+    "test_no": 1,
+    "soru": "657 sayılı Devlet Memurları Kanunu'na göre aşağıdakilerden hangisi bu kanunun temel ilkelerinden biridir?",
+    "sik_a": "Yerinden yönetim",
+    "sik_b": "Liyakat",
+    "sik_c": "Gizlilik",
+    "sik_d": "Merkeziyetçilik",
+    "sik_e": "Esneklik",
+    "dogru_cevap": "B",
+    "aciklama": "657 sayılı DMK'nın 3. maddesine göre temel ilkeler; Sınıflandırma, Kariyer ve Liyakat'tir."
+  }
+]
