@@ -209,4 +209,104 @@
     "dogru_cevap": "C",
     "aciklama": "Öğretmenin kendi öğretim sürecini analiz edip sonraki uygulamalara yönelik çıkarımlarda bulunduğu bölüm 'Öğretmen Yansıtmaları'dır."
   }
+    ,{
+    "id": 1016,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Klasik yönetim kuramları kapsamında 'Bürokrasi Yaklaşımı'nı geliştiren ve örgütlerde yazılı kurallar, katı hiyerarşi ve gayrişahsiliği savunan düşünür kimdir?",
+    "sik_a": "Frederick Taylor",
+    "sik_b": "Max Weber",
+    "sik_c": "Elton Mayo",
+    "sik_d": "Douglas McGregor",
+    "sik_e": "Henri Fayol",
+    "dogru_cevap": "B",
+    "aciklama": "Bürokrasi kuramının kurucusu Max Weber'dir. Taylor Bilimsel Yönetim'i, Fayol ise Yönetim Süreci yaklaşımını geliştirmiştir."
+  },
+  {
+    "id": 1017,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Elton Mayo liderliğinde yürütülen Hawthorne araştırmalarının yönetim bilimine kazandırdığı en temel sonuç aşağıdakilerden hangisidir?",
+    "sik_a": "Ücret artışı çalışan motivasyonunu belirleyen tek unsurdur.",
+    "sik_b": "Katı kurallar ve sıkı denetim verimliliği en üst düzeye çıkarır.",
+    "sik_c": "İnformal gruplar, moral ve sosyal ilişkiler verimliliği fiziksel koşullardan daha fazla etkiler.",
+    "sik_d": "Aydınlatma düzeyinin artırılması her koşulda üretimi artırır.",
+    "sik_e": "Çalışanlar karar süreçlerine kesinlikle katılmamalıdır.",
+    "dogru_cevap": "C",
+    "aciklama": "Hawthorne araştırmaları, çalışanların mekanik varlıklar olmadığını; sosyal kabul, moral ve informal ilişkilerin verimlilikte belirleyici olduğunu ortaya koymuştur."
+  },
+  {
+    "id": 1018,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Açık bir sistem olan okulların çevresiyle olan etkileşimini kesmesi sonucu içine kapandığı ve enerji kaybıyla bozulma sürecine girdiği durumu ifade eden kavram hangisidir?",
+    "sik_a": "Sinerji",
+    "sik_b": "Entropi",
+    "sik_c": "Homeostazi",
+    "sik_d": "Dönüt",
+    "sik_e": "Eşsonuçluluk",
+    "dogru_cevap": "B",
+    "aciklama": "Sistem yaklaşımında bir sistemin düzensizliğe, enerji tükenmesine ve yok olmaya doğru gitmesi 'Entropi' olarak adlandırılır."
+  },
+  {
+    "id": 1019,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Öğretmenin sınıf içi öğretim davranışlarını doğrudan gözlemlemeye ve gözlem öncesi ile sonrası yüz yüze geri bildirim görüşmelerine dayanan çağdaş denetim modeli hangisidir?",
+    "sik_a": "Kliniksel Denetim",
+    "sik_b": "Sanatsal Denetim",
+    "sik_c": "Geleneksel Denetim",
+    "sik_d": "Bürokratik Denetim",
+    "sik_e": "Bilimsel Denetim",
+    "dogru_cevap": "A",
+    "aciklama": "Cogan ve Goldhammer tarafından geliştirilen Kliniksel Denetim, öğretmenin sınıf içi performansını 5 aşamalı gözlem ve geri bildirim döngüsüyle iyileştirmeyi amaçlar."
+  },
+  {
+    "id": 1020,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Bir okul müdürünün, okuldaki farklı birimler ve öğretmenler arasında zamanlama uyumunu sağlaması ve çabaları ortak hedefe yöneltmesi hangi yönetim sürecidir?",
+    "sik_a": "Bütçeleme",
+    "sik_b": "Eşgüdümleme (Koordinasyon)",
+    "sik_c": "Raporlama",
+    "sik_d": "Kadrolama",
+    "sik_e": "Teftiş",
+    "dogru_cevap": "B",
+    "aciklama": "Örgüt içindeki farklı birim ve çalışanların uyumlu, çakışmadan ve eş zamanlı çalışmasını sağlama sürecine 'Eşgüdümleme (Koordinasyon)' denir."
+  },
+  {
+    "id": 1021,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Douglas McGregor'un Y Kuramı'nı benimseyen bir okul yöneticisinin öğretmenlere yaklaşımı aşağıdakilerden hangisi olur?",
+    "sik_a": "Öğretmenlerin sürekli cezalandırılma korkusuyla çalışacağını düşünür.",
+    "sik_b": "Öğretmenlerin sorumluluk almaktan kaçındığına inanır.",
+    "sik_c": "Uygun ortam sağlandığında öğretmenlerin öz denetimle yaratıcı işler üreteceğine güvenir.",
+    "sik_d": "Tüm kararları tek başına alır ve tartışmaya açmaz.",
+    "sik_e": "Öğretmenleri sadece maddi ödüllerle motive etmeye çalışır.",
+    "dogru_cevap": "C",
+    "aciklama": "Y Kuramı, insanın doğası gereği çalışmaya ve sorumluluk almaya istekli olduğunu, uygun şartlarda kendi kendini yönetebileceğini savunur."
+  },
+  {
+    "id": 1022,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 3,
+    "test_adi": "Test 3 - Eğitim Yönetimi ve Denetimi",
+    "soru": "Öğretmenlerin mesleki gelişim düzeylerine ve kıdemlerine göre farklı denetim seçenekleri (akran koçluğu, öz değerlendirme, yoğun denetim vb.) sunan denetim yaklaşımı hangisidir?",
+    "sik_a": "Farklılaştırılmış Denetim",
+    "sik_b": "Klasik Denetim",
+    "sik_c": "Otokratik Denetim",
+    "sik_d": "Yargılayıcı Denetim",
+    "sik_e": "Merkezi Denetim",
+    "dogru_cevap": "A",
+    "aciklama": "Allan Glatthorn tarafından geliştirilen Farklılaştırılmış Denetim, her öğretmene aynı kalıp denetimi uygulamak yerine öğretmenlerin kendi gelişim yolunu seçmesine olanak tanır."
+  }
+]
+
 ]
