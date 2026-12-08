@@ -1,1 +1,87 @@
-[]
+[
+  {
+    "id": 201,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Orta Kuşakta Olmanın 4 Sonucu (Şifre: A-B-C-D)",
+    "bilgi": "Türkiye'nin Orta Kuşakta yer almasının 4 temel sonucu: Akdeniz iklimi görülür, Batı rüzgârları etkilidir, Cephe yağışları görülür, Dört mevsim belirgin yaşanır."
+  },
+  {
+    "id": 202,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Ege'deki Kırık Dağları (Şifre: KaZMa YuTMuŞ BoZ Ayı)",
+    "bilgi": "Ege Bölgesi'nde kuzeyden güneye uzanan horst dağları: Kaz, Madra, Yunt, Bozdağlar, Aydın Dağları ve kıyıya dik uzanmayan tek Ege dağı olan Menteşe Dağlarıdır."
+  },
+  {
+    "id": 203,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Türkiye'yi Etkileyen Yerel Rüzgârlar (KaYıP SaKaL)",
+    "bilgi": "Kuzeyden esen soğuk rüzgârlar: Karayel, Yıldız, Poyraz. Güneyden esen sıcak rüzgârlar: Samyeli (Keşişleme), Kıble, Lodos."
+  },
+  {
+    "id": 204,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Türkiye'nin En Yüksek ve En Büyük Barajları",
+    "bilgi": "Türkiye'nin en büyük barajı Fırat Nehri üzerindeki ATATÜRK BARAJI; en yüksek gövdeli barajı (275 m) ise Çoruh Nehri üzerindeki YUSUFELİ BARAJI'dır."
+  },
+  {
+    "id": 205,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Sınır Aşan Akarsularımız",
+    "bilgi": "Yurt dışından doğup ülkemizden denize dökülenler: MERİÇ ve ASİ. Ülkemizden doğup yurt dışından denize dökülenler: FIRAT, DİCLE, ARAS, KURA, ÇORUH."
+  },
+  {
+    "id": 206,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Karstik (Polye) Ovalarımız (Şifre: TAKKEM)",
+    "bilgi": "Akdeniz ve Göller Yöresi'ndeki başlıca karstik polyeler: Tefenni, Acıpayam, Korkuteli, Kestel, Elmalı ve Muğla ovalarıdır."
+  },
+  {
+    "id": 207,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "En Genç Volkanik Alanımız",
+    "bilgi": "Türkiye'nin en genç volkanik sahası Manisa'daki KULA VOLKANİK JEOPARKI'dır (UNESCO tescilli Türkiye'nin ilk ve tek jeoparkıdır)."
+  },
+  {
+    "id": 208,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Çernezyom Topraklar Nerede Görülür?",
+    "bilgi": "Dünyanın en verimli yerli (zonal) toprağı olan 'Çernezyom (Kara Toprak)', ülkemizde sert karasal iklimin ve alpin çayırların görüldüğü Erzurum-Kars platosunda bulunur."
+  },
+  {
+    "id": 209,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Ege'de Birinci Olan Tarım Ürünleri (Şifre: ZÜHTİ)",
+    "bilgi": "Ege Bölgesi'nin Türkiye üretiminde lider olduğu ürünler: Zeytin, Üzüm, Haşhaş, Tütün ve İncir'dir."
+  },
+  {
+    "id": 210,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Bakır Çıkarılan Merkezler (Şifre: KaDeM)",
+    "bilgi": "Başlıca bakır yataklarımız: Kastamonu (Küre), Artvin (Murgul), Elazığ (Maden) ve Rize (Çayeli)."
+  },
+  {
+    "id": 211,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Türkiye'nin Tektonik Olmayan En Büyük Gölü",
+    "bilgi": "Türkiye'nin en büyük gölü olan VAN GÖLÜ, Nemrut Volkanı'ndan çıkan lavların akarsu önünü kapatmasıyla oluşmuş karma (volkanik set + tektonik) yapılı sodalı bir göldür."
+  },
+  {
+    "id": 212,
+    "kategori": "Genel Kültür",
+    "unite": "Coğrafya",
+    "baslik": "Ulaşım Yapılabilen Tek Akarsuyumuz",
+    "bilgi": "Türkiye akarsuları eğimli ve engebeli yataklarda aktığı için ulaşıma elverişli değildir; ancak yatak eğiminin çok az olduğu BARTIN ÇAYI'nın ağız kısmında küçük teknelerle ulaşım yapılabilir."
+  }
+]
+
