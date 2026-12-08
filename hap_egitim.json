@@ -174,5 +174,75 @@
     "baslik": "Halo (Hale) ve Horn Etkisi",
     "bilgi": "Performans değerlendirmede yöneticinin, çalışanın tek bir olumlu özelliğine bakarak tüm puanlarını yüksek vermesine 'HALO ETKİSİ'; tek bir olumsuz özelliğine takılarak tüm alanlarda düşük puan vermesine ise 'HORN ETKİSİ' denir."
   }
+  ,{
+    "id": 130,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Katz'ın Yönetici Becerileri Dağılımı",
+    "bilgi": "Alt kademe yöneticilerde TEKNİK BECERİ, üst kademe yöneticilerde KAVRAMSAL BECERİ en yüksek düzeyde gerekir. İNSANİ BECERİ ise alt, orta ve üst tüm kademelerde eşit derecede zorunludur."
+  },
+  {
+    "id": 131,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Blake-Mouton (9,9) Ekip Liderliği",
+    "bilgi": "Yönetim Tarzı Matrisi'nde hem üretime (işe) hem de insana en üst düzeyde (9,9) önem veren ve en ideal kabul edilen liderlik tarzı 'EKİP LİDERLİĞİ'dir."
+  },
+  {
+    "id": 132,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Öğretimsel Liderliğin Odak Noktası",
+    "bilgi": "Okul yöneticilerine özgü olan 'Öğretimsel Liderlik', müdürün evrak işlerinden ziyade okulun misyonuna, müfredatın uygulanmasına, öğretmen gelişimine ve öğrenci öğrenmesine odaklanmasıdır."
+  },
+  {
+    "id": 133,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Dönüşümcü Liderliğin 4 Bileşeni (4I)",
+    "bilgi": "Dönüşümcü (Transformatif) liderliğin 4 temel boyutu: 1. İdealleştirilmiş Etki (Karizma), 2. İlham Verici Motivasyon, 3. Entelektüel Uyarım, 4. Bireysel İlgi."
+  },
+  {
+    "id": 134,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Makam Gücü ve Kişisel Güç Ayrımı",
+    "bilgi": "Yasal, Ödül ve Zorlayıcı güçler makamdan gelir (Konum Gücü). Uzmanlık ve Karizmatik (Özdeşlik) güç ise liderin kendi bilgisinden ve kişiliğinden doğar (Kişisel Güç)."
+  },
+  {
+    "id": 135,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Hersey-Blanchard Yetki Devri Aşaması",
+    "bilgi": "Çalışanın hem mesleki bilgisinin hem de çalışma isteğinin (olgunluk düzeyinin) en üst seviyede olduğu durumda liderin uygulaması gereken tarz 'YETKİ DEVREDİCİ (S4)' liderliktir."
+  },
+  {
+    "id": 136,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Semantik (Anlamsal) İletişim Engeli",
+    "bilgi": "Yöneticinin kullandığı teknik terimlerin, kısaltmaların veya kelimelerin öğretmenler tarafından farklı anlamlarda yorumlanmasından doğan engele 'Semantik Engel' denir."
+  },
+  {
+    "id": 137,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Herbert Simon ve Sınırlı Rasyonellik",
+    "bilgi": "Herbert Simon'a göre yöneticiler zaman ve bilgi kısıtları nedeniyle mutlak en mükemmel kararı değil, mevcut şartlarda 'yeterince iyi ve tatmin edici' olan kararı verirler."
+  },
+  {
+    "id": 138,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Dağıtımcı (Paylaşımcı) Liderlik",
+    "bilgi": "Liderliğin tek bir kişide toplanmadığı; okul müdürü, müdür yardımcıları, zümre başkanları ve öğretmenler arasında etkileşimli olarak paylaşıldığı çağdaş okul liderliği yaklaşımıdır."
+  },
+  {
+    "id": 139,
+    "kategori": "Eğitim Bilimleri",
+    "unite": "Eğitim Yöneticilerinin Yeterlik Alanları",
+    "baslik": "Etkileşimci (Transactional) Liderlik",
+    "bilgi": "Mevcut düzeni sürdürmeye odaklanan, çalışanların görevlerini yerine getirmesi karşılığında ödül veren, aksaklık durumunda ise müdahale eden (koşullu ödül + istisnalarla yönetim) liderliktir."
+  }
 
 ]
