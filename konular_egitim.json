@@ -69,5 +69,19 @@
     "baslik": "3. Eğitim Denetimi ve Çağdaş Denetim Yaklaşımları",
     "ozet": "📌 DENETİMİN AMACI\nEğitim denetiminin temel amacı öğretmen ve yöneticilerin hatasını yakalayıp cezalandırmak değil; öğretim sürecini geliştirmek ve mesleki rehberlik sağlamaktır.\n\n📌 ÇAĞDAŞ DENETİM TÜRLERİ\n1. Kliniksel Denetim (Cogan & Goldhammer): Öğretmenin sınıf içi öğretim davranışlarını doğrudan gözlemleyip yüz yüze geri bildirim vererek geliştirmeye dayalı 5 aşamalı denetimdir (Gözlem öncesi görüşme, Gözlem, Analiz, Gözlem sonrası görüşme, Değerlendirme).\n2. Gelişimsel Denetim (Glickman): Öğretmenlerin mesleki gelişim düzeylerine göre yönlendirici, iş birlikçi veya yönlendirici olmayan yaklaşımların seçilmesidir.\n3. Farklılaştırılmış Denetim (Glatthorn): Öğretmenlere kendi mesleki gelişim yöntemlerini (akran koçluğu, öz değerlendirme, yoğun denetim) seçme hakkı tanır.\n4. Sanatsal Denetim (Eisner): Öğretimi bir sanat eseri gibi gören, nitel gözlem ve sezgilere dayanan denetimdir.\n5. Öğretimsel Denetim: Müfredatın uygulanması ve öğrenci başarısını artırmaya odaklanır."
   }
+  ,{
+    "id": 11,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "1. İKY Süreçleri, İş Analizi ve Seçme-Yerleştirme",
+    "ozet": "📌 İNSAN KAYNAKLARI YÖNETİMİNİN (İKY) TEMEL AMACI\nEğitim örgütlerinde insan kaynağını en verimli şekilde istihdam etmek, mesleki açıdan geliştirmek, motive etmek ve okul hedefleriyle çalışan beklentilerini bütünleştirmektir.\n\n📌 İŞ ANALİZİ, İŞ TANIMI VE İŞ GEREKLERİ\n• İş Analizi: Bir görevin ne olduğunu, nasıl yapıldığını ve hangi şartlarda yürütüldüğünü bilimsel yöntemlerle inceleme sürecidir.\n• İş Tanımı: İşin görev, yetki ve sorumluluklarını özetleyen belgedir (İşi tanımlar).\n• İş Gerekleri: O işi yapacak personelde bulunması gereken eğitim, deneyim, beceri ve kişilik özellikleridir (İnsanı tanımlar).\n\n📌 PERSONEL SEÇME VE ORYANTASYON (ALIŞTIRMA)\n• Seçme ve Yerleştirme: Liyakat ve kariyer ilkeleri doğrultusunda doğru göreve en uygun adayın atanmasıdır.\n• Oryantasyon (İşe Alıştırma): Göreve yeni başlayan veya yeri değişen personelin okul kültürüne, mevzuata, çalışma arkadaşlarına ve çevreye uyum sağlaması için yürütülen planlı süreçtir."
+  },
+  {
+    "id": 12,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitimde İnsan Kaynakları Yönetimi",
+    "baslik": "2. Hizmet İçi Eğitim, Kariyer ve Performans Yönetimi",
+    "ozet": "📌 HİZMET İÇİ EĞİTİM (HİE) VE MESLEKİ GELİŞİM\n• Amaç: Öğretmen ve yöneticilerin bilgi, beceri ve tutumlarını güncel tutmak, değişen müfredata ve teknolojiye uyumlarını sağlamaktır.\n• Türleri: Adaylık eğitimi, uyum eğitimi, geliştirme eğitimi, tamamlama eğitimi ve üst görevlere hazırlama eğitimi.\n\n📌 PERFORMANS DEĞERLENDİRME YÖNTEMLERİ\n• Geleneksel Yöntemler: Grafik dereceleme, sıralama, zorunlu seçim ve kritik olay yöntemi.\n• Çağdaş Yöntemler:\n  1. 360 Derece Performans Değerlendirme: Çalışanın; üstleri (müdür), astları, meslektaşları (zümreleri), veliler, öğrenciler ve kendisi tarafından çok yönlü değerlendirilmesidir.\n  2. Amaçlara Göre Yönetim (AGY): Yönetici ve öğretmenin dönem başında birlikte belirlediği somut hedeflere ulaşma düzeyinin ölçülmesidir.\n\n📌 KARİYER YÖNETİMİ VE MOTİVASYON\n• Kariyer Planlama: Bireyin kendi yetenek ve hedefleri doğrultusunda mesleki geleceğini tasarlamasıdır.\n• Kariyer Geliştirme: Örgütün (MEB'in) çalışanlara sunduğu yükselme, uzman öğretmenlik/başöğretmenlik ve eğitim imkanlarıdır."
+  }
 
 ]
