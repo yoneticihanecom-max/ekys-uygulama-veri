@@ -517,6 +517,104 @@
     "dogru_cevap": "B",
     "aciklama": "Okulun karmaşık yapısını tek bir kişinin yönetemeyeceğini, liderliğin örgüt içindeki tüm yetkin bireyler arasında paylaşılması gerektiğini savunan yaklaşım 'Dağıtımcı Liderlik'tir."
   }
+    ,{
+    "id": 1043,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "Dan Olweus'a göre öğrenciler arasında yaşanan bir olumsuz davranışın 'akran zorbalığı' olarak tanımlanabilmesi için bulunması gereken üç temel ölçüt aşağıdakilerden hangisidir?",
+    "sik_a": "Kasıtlı olma - Süreklilik gösterme - Güç dengesizliği",
+    "sik_b": "Fiziksel temas - Sınıf içinde olma - Yaş farkı",
+    "sik_c": "Anlık öfke - Karşılıklı tartışma - Tek seferlik olma",
+    "sik_d": "Veli şikâyeti - Disiplin cezası - Kalabalık ortam",
+    "sik_e": "Dijital ortam - Gizlilik - Akademik rekabet",
+    "dogru_cevap": "A",
+    "aciklama": "Her kavga zorbalık değildir. Akran zorbalığından söz edebilmek için davranışın kasıtlı olması, zaman içinde tekrarlanması (süreklilik) ve taraflar arasında güç dengesizliği bulunması gerekir."
+  },
+  {
+    "id": 1044,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu'na göre okulda meydana gelen bir iş kazası, okul yöneticisi tarafından kazadan sonraki en geç kaç iş günü içinde Sosyal Güvenlik Kurumuna (SGK) bildirilmelidir?",
+    "sik_a": "1 iş günü",
+    "sik_b": "2 iş günü",
+    "sik_c": "3 iş günü",
+    "sik_d": "5 iş günü",
+    "sik_e": "7 iş günü",
+    "dogru_cevap": "C",
+    "aciklama": "6331 sayılı Kanun'un 14. maddesine göre işveren (okul müdürü), iş kazalarını kazadan sonraki 3 iş günü içinde SGK'ya bildirmekle yükümlüdür."
+  },
+  {
+    "id": 1045,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "Kriz yönetimi sürecinde okulda henüz büyük bir olay yaşanmadan önce ortaya çıkan küçük uyarıcı belirtilerin fark edilerek önlem alınmaya çalışıldığı ilk aşama hangisidir?",
+    "sik_a": "Normal Duruma Dönüş",
+    "sik_b": "Krizi Denetim Altına Alma",
+    "sik_c": "Kriz Sinyallerinin Alınması (Erken Uyarı)",
+    "sik_d": "Öğrenme ve Değerlendirme",
+    "sik_e": "Psikososyal Müdahale",
+    "dogru_cevap": "C",
+    "aciklama": "Kriz yönetiminin ilk adımı olan 'Kriz Sinyallerinin Alınması', yaklaşan tehlikenin ipuçlarını erken fark ederek krizi doğmadan engellemeyi hedefler."
+  },
+  {
+    "id": 1046,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "6331 sayılı Kanun kapsamında 'Az Tehlikeli' sınıfta yer alan bir ilkokulda hazırlanan iş sağlığı ve güvenliği risk değerlendirmesi, olağan dışı bir değişiklik olmadıkça en geç kaç yılda bir yenilenir?",
+    "sik_a": "2 yıl",
+    "sik_b": "3 yıl",
+    "sik_c": "4 yıl",
+    "sik_d": "5 yıl",
+    "sik_e": "6 yıl",
+    "dogru_cevap": "E",
+    "aciklama": "Risk değerlendirmesi çok tehlikeli sınıfta 2, tehlikeli sınıfta 4, okulların yer aldığı az tehlikeli sınıfta ise en geç 6 yılda bir yenilenir."
+  },
+  {
+    "id": 1047,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "Öğrencilerin okul ortamında alay edilme, dışlanma, tehdit ve korku yaşamadan kendilerini özgürce ve huzurla ifade edebilmeleri güvenli okulun hangi boyutunu ifade eder?",
+    "sik_a": "Fiziksel Güvenlik",
+    "sik_b": "Psikolojik (Duygusal) Güvenlik",
+    "sik_c": "Dijital Güvenlik",
+    "sik_d": "Ekonomik Güvenlik",
+    "sik_e": "Çevresel Güvenlik",
+    "dogru_cevap": "B",
+    "aciklama": "Öğrencilerin duygusal açıdan tehdit altında hissetmemesi, korku ve kaygıdan uzak bir iklimde bulunması 'Psikolojik Güvenlik' boyutudur."
+  },
+  {
+    "id": 1048,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "Okullarda yangın, deprem ve tahliye gibi acil durumlara hazırlık amacıyla ilgili mevzuat gereği yılda en az kaç kez tatbikat yapılması zorunludur?",
+    "sik_a": "1 kez",
+    "sik_b": "2 kez",
+    "sik_c": "3 kez",
+    "sik_d": "4 kez",
+    "sik_e": "5 kez",
+    "dogru_cevap": "A",
+    "aciklama": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik gereğince okullarda yılda en az 1 kez acil durum ve tahliye tatbikatı yapılması zorunludur."
+  },
+  {
+    "id": 1049,
+    "kategori": "Eğitim Bilimleri",
+    "test_no": 6,
+    "test_adi": "Test 6 - Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+    "soru": "Bir öğrencinin sınıf arkadaşları hakkında sosyal medya gruplarında küçük düşürücü paylaşımlar yapması ve izinsiz fotoğraflarını yayması hangi zorbalık türüne girer?",
+    "sik_a": "Fiziksel Zorbalık",
+    "sik_b": "Siber Zorbalık",
+    "sik_c": "Ekonomik Zorbalık",
+    "sik_d": "Akademik Zorbalık",
+    "sik_e": "Bürokratik Zorbalık",
+    "dogru_cevap": "B",
+    "aciklama": "Dijital teknolojiler, sosyal medya ve mesajlaşma araçları kullanılarak kasıtlı ve sürekli biçimde zarar verme davranışları 'Siber Zorbalık'tır."
+  }
 ]
 
 
