@@ -153,5 +153,48 @@
     "baslik": "4. Akran Zorbalığı, Okul Sağlığı ve Psikososyal Destek",
     "ozet": "📌 AKRAN ZORBALIĞININ 3 TEMEL ÖLÇÜTÜ (OLWEUS)\nHer kavga veya tartışma akran zorbalığı değildir. Bir davranışın zorbalık sayılması için 3 şart gerekir:\n1. Kasıtlı Olması: Zarar verme amacı taşıması.\n2. Süreklilik Göstermesi: Tek seferlik değil, zaman içinde tekrarlanması.\n3. Güç Dengesizliği: Zorbalık yapanın fiziksel, yaş veya sosyal statü olarak mağdurdan daha güçlü olması.\n\n📌 ZORBALIK TÜRLERİ\n• Fiziksel Zorbalık (itme, vurma, eşyaya zarar verme)\n• Sözel Zorbalık (lakap takma, alay etme, tehdit)\n• Sosyal/İlişkisel Zorbalık (gruptan dışlama, dedikodu çıkarma)\n• Siber Zorbalık (dijital ortamda aşağılama, izinsiz fotoğraf paylaşma)\n\n📌 OKUL SAĞLIĞI VE HİJYEN\n• Okul kantin ve yemekhanelerinin düzenli denetimi (sağlıklı beslenme kriterleri).\n• Bulaşıcı hastalıklarda erken izolasyon, okul aşı programları ve hijyen eğitimi."
   }
+  ,{
+    "id": 25,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "1. Temel Öğretim İlkeleri (12 Altın İlke)",
+    "ozet": "📌 ÖĞRETİM İLKELERİ\nÖğretim sürecinin etkili ve kalıcı olabilmesi için uyulması gereken temel kurallardır:\n1. Öğrenciye Görelik (Düzeye Uygunluk): Öğrencinin yaş, gelişim düzeyi, ilgi, ihtiyaç ve bireysel farklılıklarının esas alınmasıdır.\n2. Yakından Uzağa: Önce çocuğun yakın çevresinden (aile, mahalle, şehir) başlanıp zamanla ülke ve dünyaya doğru gidilmesidir.\n3. Bilinenden Bilinmeyene: Yeni konunun öğrencinin mevcut ön bilgileriyle ilişkilendirilerek öğretilmesidir.\n4. Somuttan Soyuta: Özellikle ilkokul çağında önce gerçek eşya, model ve görsellerle somutlaştırma yapılıp sonra soyut kavramlara geçilmesidir.\n5. Basitten Karmaşığa (Kolaydan Zora): Önce temel ve kolay becerilerin öğretilip aşamalı olarak zor konulara geçilmesidir.\n6. Yaşama Yakınlık (Hayatilik): Öğrenilen bilgilerin gerçek hayatta işe yaraması ve günlük sorunları çözmesidir.\n7. Yaparak Yaşayarak Öğrenme (Aktivite): Öğrencinin pasif dinleyici değil, sürece bizzat katılan aktif özne olmasıdır.\n8. Ekonomiklik: En az zaman, emek ve maliyetle en yüksek verimin elde edilmesidir.\n9. Bütünlük: Çocuğun bedensel, zihinsel, duygusal ve sosyal yönlerinin bir arada geliştirilmesidir.\n10. Açıklık (Ayanilik): Dilde sadelik ve konunun görsel-işitsel araçlarla netleştirilmesidir.\n11. Güncellik (Aktüalite): Ders konularının güncel olaylarla desteklenmesidir.\n12. Sosyallik (Otoriteye İtaat ve Özgürlük): Kurallara uyum ile özgür düşünce dengesinin kurulmasıdır."
+  },
+  {
+    "id": 26,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "2. Öğretim Stratejileri, Yöntemleri ve Aktif Teknikler",
+    "ozet": "📌 3 TEMEL ÖĞRETİM STRATEJİSİ\n• Sunuş Yoluyla Öğretim (Ausubel): Öğretmen merkezlidir. Kavram ve ilkeler tümdengelim yoluyla (genelden özele) anlamlı öğrenme sağlanarak aktarılır. Ön örgütleyiciler kullanılır.\n• Buluş Yoluyla Öğretim (Bruner): Öğrenci merkezlidir. Öğretmen örnekler verir, öğrenci tümevarım yoluyla (özelden genele) kurala ve ilkeye kendisi ulaşır.\n• Araştırma-İnceleme Yoluyla Öğretim (John Dewey): Öğrenci merkezlidir. Bilimsel problem çözme basamakları kullanılarak gerçek yaşam problemlerine çözüm üretilir.\n\n📌 ÇAĞDAŞ ÖĞRETİM TEKNİKLERİ (SINAVDA EN ÇOK ÇIKANLAR)\n• Beyin Fırtınası: Kısa sürede çok sayıda yaratıcı fikir üretmek için kullanılır. İlk aşamada eleştiri kesinlikle yasaktır.\n• Altı Şapkalı Düşünme (Edward de Bono): Çok yönlü düşünmeyi sağlar. Beyaz (tarafsız bilgi), Kırmızı (duygular), Siyah (karamsar/riskler), Sarı (iyimser/avantajlar), Yeşil (yaratıcılık), Mavi (kontrol/karar).\n• İstasyon: Öğrencilerin gruplar halinde farklı masalarda (şiir, afiş, slogan, öykü) yarım kalan işi sırayla tamamlayarak ürettikleri iş birlikli tekniktir.\n• Konuşma Halkası: Öğrencilerin çember düzeninde oturup ellerindeki nesneyi sırayla alarak empati ve saygı içinde duygu-düşüncelerini paylaştıkları tekniktir.\n• Akvaryum (İç Çember): Tartışmacı grubun ortada, izleyicilerin dış çemberde yer aldığı tartışma tekniğidir.\n• Mikro Öğretim: Öğretmen adaylarının kısa süreli ders anlatımlarının videoya kaydedilip izlenerek eksiklerin düzeltildiği tekniktir ('Öğret - Yeniden Öğret')."
+  },
+  {
+    "id": 27,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "3. Tam Öğrenme, Proje Tabanlı ve İş Birlikli Öğrenme",
+    "ozet": "📌 TAM ÖĞRENME MODELİ (BENJAMIN BLOOM)\n'Her öğrenciye yeterli zaman ve uygun öğrenme koşulları sağlanırsa herkes öğrenebilir' ilkesine dayanır:\n• Bilişsel Giriş Davranışları (%50) + Duyuşsal Giriş Özellikleri (%25) + Öğretim Hizmetinin Niteliği (%25 = Pekiştirme, İpucu, Katılım, Dönüt-Düzeltme).\n• Sınıfın en az %70'inin tam öğrenme ölçütüne ulaşması hedeflenir.\n\n📌 PROJE TABANLI ÖĞRENME VE PROBLEME DAYALI ÖĞRENME FARKI\n• Proje Tabanlı Öğrenme: Süreç sonunda mutlaka somut, özgün bir ÜRÜN (maket, rapor, yazılım, sergi) ortaya konulması zorunludur.\n• Probleme Dayalı Öğrenme (PDÖ): Gerçek yaşamdan alınan karmaşık bir senaryoya bilimsel çözüm önerisi geliştirilir; somut bir ürün şartı yoktur.\n\n📌 İŞ BİRLİKLİ (KUBAŞIK) ÖĞRENME\nÖğrencilerin 2-6 kişilik heterojen (farklı başarı düzeylerinden) gruplar halinde ortak bir amaç için birbirlerinin öğrenmesinden sorumlu olarak çalışmalarıdır. 'Olumlu Bağlılık' ve 'Bireysel Değerlendirilebilirlik' esastır."
+  },
+  {
+    "id": 28,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "4. Ölçme ve Değerlendirme: Geçerlik, Güvenirlik ve Türleri",
+    "ozet": "📌 ÖLÇME ARACININ TEMEL NİTELİKLERİ\n1. Geçerlik: Bir ölçme aracının ölçmeyi amaçladığı özelliği başka özelliklerle karıştırmadan tam ve doğru ölçebilme derecesidir (En önemli niteliktir).\n   • Kapsam Geçerliği: Soruların müfredattaki tüm konuları dengeli temsil etmesidir (Belirtke tablosu ile sağlanır).\n   • Yapı Geçerliği: Testin ölçmek istediği soyut psikolojik yapıyı (zeka, kaygı, tutum) doğru ölçmesidir.\n   • Yordama Geçerliği: Sınav puanının öğrencinin gelecekteki başarısını tahmin etme gücüdür (Örn: LGS/YKS).\n2. Güvenirlik: Ölçme sonuçlarının tesadüfi hatalardan arınık olması, tutarlı ve kararlı sonuçlar vermesidir.\n3. Kullanışlılık: Sınavın hazırlanması, uygulanması ve puanlanmasının zaman, emek ve maliyet açısından ekonomik olmasıdır.\n\n📌 AMACINA GÖRE DEĞERLENDİRME TÜRLERİ (3 TÜR)\n1. Tanıma ve Yerleştirmeye Dönük (Diagnostik): Dönem başında öğrencilerin hazırbulunuşluk düzeyini belirlemek için yapılır (Seviye tespit, muafiyet sınavları). Not verilmez.\n2. Biçimlendirme ve Yetiştirmeye Dönük (Formatif): Süreç içinde öğrenme eksiklerini ve kavram yanılgılarını anında belirleyip gidermek için yapılır (Ünite tarama testleri, quizler). Not amacı yoktur.\n3. Düzey Belirlemeye Dönük (Summatif): Dönem sonunda öğrencinin başarısını belgelemek ve not/diploma vermek için yapılır (Vize, final, yazılı sınavlar)."
+  },
+  {
+    "id": 29,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "5. Tamamlayıcı (Alternatif) Ölçme Araçları",
+    "ozet": "📌 ÇAĞDAŞ ÖLÇME ARAÇLARI\n1. Portfolyo (Öğrenci Gelişim Dosyası): Öğrencinin dönem boyunca yaptığı en iyi ve gelişimini gösteren çalışmaların biriktirildiği dosyadır. Öz değerlendirme ve veli katılımını destekler.\n2. Rubrik (Dereceli Puanlama Anahtarı): Performans görevlerinin objektif puanlanmasını sağlayan ölçütler listesidir. Bütüncül (Holistik) ve Analitik rubrik olarak ikiye ayrılır.\n3. Tanılayıcı Dallanmış Ağaç: Doğru-Yanlış sorularının birbirine bağlı dallar halinde sorulduğu, öğrencinin kavram yanılgısını nerede yaptığını tespit eden araçtır.\n4. Yapılandırılmış Grid: Numaralandırılmış kutucuklardan doğru olanların seçilerek mantıksal sıraya dizildiği, şans başarısını azaltan ölçme aracıdır.\n5. Kavram Haritası ve Zihin Haritası: Kavramlar arası hiyerarşik ilişkileri oklar ve ara kelimelerle gösteren şemalardır."
+  },
+  {
+    "id": 30,
+    "ders": "Eğitim Bilimleri",
+    "unite": "Eğitim ve Öğretim Uygulamaları",
+    "baslik": "6. Sınıf Yönetimi Modelleri ve Rehberlik Hizmetleri",
+    "ozet": "📌 SINIF YÖNETİMİ YAKLAŞIMLARI (4 MODEL)\n1. Tepkisel Model: İstenmeyen davranış ortaya çıktıktan sonra ödül veya ceza ile tepki vermeye dayanır (Klasik yaklaşım).\n2. Önlemsel Model: Sorun daha ortaya çıkmadan sınıf kurallarını netleştirerek ve ortamı düzenleyerek istenmeyen davranışları engellemektir.\n3. Gelişimsel Model: Öğrencilerin yaş ve gelişim dönemlerinin özelliklerini dikkate alarak sınıf yönetimini şekillendirmektir.\n4. Bütünsel (Sistem) Model: Önlemsel, gelişimsel ve tepkisel modellerin tümünü duruma göre bir arada kullanan en çağdaş yaklaşımdır.\n\n📌 OKUL REHBERLİK HİZMETLERİ VE MÜDÜRÜN GÖREVLERİ\n• Okul Müdürü: Okulda rehberlik hizmetlerinin yürütülmesinden birinci derecede sorumludur. Okul Rehberlik ve Psikolojik Danışma Hizmetleri Yürütme Komisyonuna başkanlık eder.\n• Sınıf Rehber Öğretmeni: Sınıf rehberlik planını uygular, öğrenci tanıma formlarını doldurur ve özel durumları rehberlik servisine yönlendirir.\n• RAM (Rehberlik ve Araştırma Merkezi): Özel eğitim gerektiren öğrencilerin eğitsel değerlendirme ve tanılama işlemlerini yapar, BEP (Bireyselleştirilmiş Eğitim Programı) sürecine rehberlik eder."
+  }
+]
 
 ]
