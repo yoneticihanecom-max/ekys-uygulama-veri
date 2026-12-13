@@ -1,8 +1,122 @@
 [
   {
     "id": 1,
-    "tarih": "Aralık 2026",
-    "baslik": "Güncel Gelişmeler & Ödüller",
-    "detay": "2026 yılında Türkiye ve dünyada öne çıkan kültür, sanat, bilim ödülleri ve güncel olaylar bu alanda düzenli olarak güncellenmektedir."
+    "tarih": "2026 • TÜRKİYE & UZAY",
+    "baslik": "Türkiye'nin İlk Yerli ve Millî Haberleşme Uydusu: TÜRKSAT 6A",
+    "detay": "TÜBİTAK UZAY, TUSAŞ, ASELSAN ve CTech mühendisleri tarafından %80'in üzerinde yerlilik oranıyla geliştirilen Türkiye'nin ilk yerli ve millî haberleşme uydusu TÜRKSAT 6A, yörünge testlerini tamamlayarak resmen hizmete alınmıştır. Böylece Türkiye kendi haberleşme uydusunu üretebilen 11 ülke arasına girmiştir."
+  },
+  {
+    "id": 2,
+    "tarih": "2025 - 2026 • TÜRKİYE & SAVUNMA",
+    "baslik": "Millî Muharip Uçak KAAN ve KIZILELMA Gelişmeleri",
+    "detay": "TUSAŞ tarafından geliştirilen 5. nesil Millî Muharip Uçak KAAN ilk uçuşlarının ardından yeni prototip testlerini başarıyla sürdürürken, Baykar tarafından geliştirilen Türkiye'nin ilk insansız savaş uçağı Bayraktar KIZILELMA seri üretim ve uçuş testlerinde önemli eşikleri aşmıştır."
+  },
+  {
+    "id": 3,
+    "tarih": "2025 - 2026 • TÜRKİYE & EĞİTİM",
+    "baslik": "7528 Sayılı Öğretmenlik Meslek Kanunu ve Millî Eğitim Akademisi",
+    "detay": "Resmî Gazete'de yayımlanarak yürürlüğe giren 7528 sayılı Öğretmenlik Meslek Kanunu ile öğretmen adaylarının mesleğe hazırlanması ve yöneticilerin yetiştirilmesi amacıyla Millî Eğitim Bakanlığına bağlı 'Millî Eğitim Akademisi' kurulmuştur."
+  },
+  {
+    "id": 4,
+    "tarih": "2025 - 2026 • TÜRKİYE & EĞİTİM",
+    "baslik": "Türkiye Yüzyılı Maarif Modeli Uygulaması",
+    "detay": "Millî Eğitim Bakanlığı tarafından hazırlanan ve 'Yetkin ve Erdemli İnsan' profilini merkeze alan Türkiye Yüzyılı Maarif Modeli, okul öncesi, 1, 5 ve 9. sınıflardan başlayarak kademeli olarak tüm eğitim öğretim kademelerinde uygulamaya geçirilmiştir."
+  },
+  {
+    "id": 5,
+    "tarih": "2025 - 2026 • TÜRK DÜNYASI",
+    "baslik": "Türk Devletleri Teşkilatı (TDT) ve Ortak Alfabe Çalışması",
+    "detay": "Türk Devletleri Teşkilatı bünyesinde kurulan Türk Dünyası Ortak Alfabe Komisyonu, Türk devletleri arasında iletişimi ve kültürel bütünleşmeyi güçlendirmek amacıyla 34 harften oluşan 'Ortak Türk Alfabesi' üzerinde uzlaşmaya varmıştır."
+  },
+  {
+    "id": 6,
+    "tarih": "2025 - 2026 • TÜRKİYE & UZAY",
+    "baslik": "Türkiye'nin İlk Astronotları: Alper Gezeravcı ve Tuva Cihangir Atasever",
+    "detay": "Türkiye'nin ilk uzay yolcusu Alper Gezeravcı Uluslararası Uzay İstasyonu'nda (ISS) 13 bilimsel deney gerçekleştirirken, ikinci Türk astronot Tuva Cihangir Atasever ise yörünge altı araştırma uçuşunu başarıyla tamamlayarak 7 bilimsel deneye imza atmıştır."
+  },
+  {
+    "id": 7,
+    "tarih": "2025 - 2026 • UNESCO & KÜLTÜR",
+    "baslik": "UNESCO Dünya Miras Listesindeki Türkiye Değerleri",
+    "detay": "Türkiye'nin UNESCO Dünya Miras Listesi'ndeki varlık sayısı 21'e ulaşmıştır. Son olarak 'Anadolu'nun Ortaçağ Dönemi Ahşap Hipostil Camileri' (Eşrefoğlu, Ulu Camii, Mahmut Bey, Ahi Şerefeddin, Sivrihisar Ulu Camii) ve Gordion Antik Kenti listeye kaydedilmiştir."
+  },
+  {
+    "id": 8,
+    "tarih": "2025 - 2026 • EKONOMİ & ENERJİ",
+    "baslik": "Sakarya Gaz Sahası ve Gabar Petrol Üretimi",
+    "detay": "Karadeniz'deki Sakarya Gaz Sahası'nda keşfedilen doğal gazın Filyos Doğal Gaz İşleme Tesisi üzerinden ulusal şebekeye aktarımı artarak devam ederken, Şırnak Gabar Dağı bölgesindeki Şehit Esma Çevik ve Şehit Aybüke Yalçın sahalarında günlük yurt içi petrol üretimi rekor seviyelere ulaşmıştır."
+  },
+  {
+    "id": 9,
+    "tarih": "2025 - 2026 • TÜRKİYE & ULAŞIM",
+    "baslik": "Kalkınma Yolu Projesi",
+    "detay": "Basra Körfezi'ndeki Irak'ın Büyük Fav Limanı'ndan başlayarak Türkiye üzerinden Avrupa'ya kesintisiz demir ve kara yolu bağlantısı kurmayı hedefleyen stratejik ulaşım koridoru 'Kalkınma Yolu Projesi' (Türkiye, Irak, Katar ve BAE iş birliğiyle) hayata geçirilmektedir."
+  },
+  {
+    "id": 10,
+    "tarih": "2026 • SPOR & ULUSLARARASI",
+    "baslik": "2026 FIFA Dünya Kupası ve 2032 Avrupa Futbol Şampiyonası",
+    "detay": "2026 FIFA Dünya Kupası tarihinde ilk kez üç ülkenin (ABD, Kanada ve Meksika) ortak ev sahipliğinde ve 48 takımın katılımıyla düzenlenmektedir. 2032 Avrupa Futbol Şampiyonası (EURO 2032) ise Türkiye ve İtalya'nın ortak ev sahipliğinde yapılacaktır."
+  },
+  {
+    "id": 11,
+    "tarih": "2025 - 2026 • TÜRKİYE & BİLİM",
+    "baslik": "9. Ulusal Antarktika Bilim Seferi",
+    "detay": "Cumhurbaşkanlığı himayelerinde ve Sanayi ve Teknoloji Bakanlığı koordinasyonunda TÜBİTAK MAM Kutup Araştırmaları Enstitüsü tarafından düzenlenen Ulusal Antarktika Bilim Seferleri kapsamında Horseshoe Adası'ndaki geçici Türk Bilim Kampı'nda iklim değişikliği ve canlı bilimi araştırmaları sürdürülmektedir."
+  },
+  {
+    "id": 12,
+    "tarih": "2025 - 2026 • KÜLTÜR & SANAT",
+    "baslik": "Anadolu'nun İlk UNESCO Yaratıcı Edebiyat Şehri: Kahramanmaraş",
+    "detay": "UNESCO Yaratıcı Şehirler Ağı'na dahil edilen Kahramanmaraş, Türkiye'nin 'Edebiyat' alanındaki ilk UNESCO Yaratıcı Şehri unvanını kazanmıştır. (Gastronomi: Gaziantep, Hatay, Afyonkarahisar; Müzik: Kırşehir, Şanlıurfa; Zanaat: Kütahya, Bursa)."
+  },
+  {
+    "id": 13,
+    "tarih": "2025 - 2026 • TÜRKİYE & SAVUNMA",
+    "baslik": "Çelik Kubbe Hava Savunma Sistemi",
+    "detay": "Savunma Sanayii İcra Komitesi kararıyla geliştirilen çok katmanlı hava savunma mimarisi 'Çelik Kubbe'; Korkut, Hisar, Siper, Sungur ve Gökberk sistemlerinin yapay zekâ destekli ağ merkezli yapıda bütünleştirilmesiyle oluşturulmuştur."
+  },
+  {
+    "id": 14,
+    "tarih": "2025 - 2026 • ULUSLARARASI KURULUŞLAR",
+    "baslik": "BRICS Genişlemesi ve Uluslararası Üyelikler",
+    "detay": "Brezilya, Rusya, Hindistan, Çin ve Güney Afrika'dan oluşan BRICS topluluğu; Mısır, Etiyopya, İran, Birleşik Arap Emirlikleri ve Endonezya gibi ülkelerin katılımıyla genişleyerek küresel ekonomide yeni bir blok olarak öne çıkmıştır."
+  },
+  {
+    "id": 15,
+    "tarih": "2025 - 2026 • BİLİM & TEKNOLOJİ",
+    "baslik": "Türkiye'nin İlk Kuantum Bilgisayarı: QuanT",
+    "detay": "TOBB Ekonomi ve Teknoloji Üniversitesi (TOBB ETÜ) bünyesinde geliştirilen Türkiye'nin ilk kuantum bilgisayarı 'QuanT', savunma sanayii, siber güvenlik ve yapay zekâ hesaplamalarında kullanılmak üzere tanıtılmıştır."
+  },
+  {
+    "id": 16,
+    "tarih": "2025 - 2026 • KÜLTÜR & MİRAS",
+    "baslik": "Taş Tepeler Projesi ve Karahantepe Keşifleri",
+    "detay": "Şanlıurfa'da Göbeklitepe ile birlikte Neolitik Çağ'a ışık tutan 'Taş Tepeler' projesi kapsamındaki Karahantepe kazılarında insan ve hayvan heykelleri ile tarihin en eski yerleşim yapılarına dair yeni bulgular gün yüzüne çıkarılmıştır."
+  },
+  {
+    "id": 17,
+    "tarih": "2025 - 2026 • TÜRKİYE & ÇEVRE",
+    "baslik": "2053 Net Sıfır Emisyon Hedefi ve İklim Kanunu Çalışmaları",
+    "detay": "Türkiye'nin Paris İklim Anlaşması'na taraf olmasının ardından ilan ettiği '2053 Net Sıfır Emisyon' ve Yeşil Kalkınma Devrimi hedefleri doğrultusunda sıfır atık ve yenilenebilir enerji kapasitesi artırılmaktadır."
+  },
+  {
+    "id": 18,
+    "tarih": "2025 - 2026 • ANAYASA & HUKUK",
+    "baslik": "Anayasa Mahkemesi Başkanlığı Görevi",
+    "detay": "Anayasa Mahkemesi Genel Kurulunda yapılan seçim sonucunda Zühtü Arslan'ın görev süresinin dolmasının ardından Kadir Özkaya Anayasa Mahkemesi Başkanı olarak seçilmiştir."
+  },
+  {
+    "id": 19,
+    "tarih": "2025 - 2026 • TÜRKİYE & DENİZCİLİK",
+    "baslik": "TCG Anadolu ve MİLGEM Projesi",
+    "detay": "Dünyanın ilk SİHA gemisi ve Türkiye'nin en büyük askerî gemisi olan TCG Anadolu'nun envantere girmesinin ardından, MİLGEM İSTİF sınıfı fırkateynler ve yeni denizaltı projeleri (PİRİREİS) Türk Deniz Kuvvetlerine teslim edilmektedir."
+  },
+  {
+    "id": 20,
+    "tarih": "2025 - 2026 • ULUSLARARASI & BİLİM",
+    "baslik": "Yapay Zekâ ve Dijital Dönüşüm Çağında UNESCO Tavsiyeleri",
+    "detay": "UNESCO tarafından yayımlanan 'Eğitimde ve Araştırmada Üretken Yapay Zekâ Rehberi', yapay zekâ araçlarının eğitim kurumlarında etik, şeffaf ve insan merkezli kullanılmasına yönelik küresel standartları belirlemiştir."
   }
 ]
