@@ -531,5 +531,103 @@
     "baslik": "Kaymakamın Doğrudan Verebileceği Disiplin Cezaları",
     "bilgi": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, ilçe idare şube başkanlarına (örneğin İlçe Millî Eğitim Müdürüne) doğrudan UYARMA ve KINAMA cezası verebilir; daha ağır cezalar için valiye teklifte bulunur."
   }
+  ,{
+    "id": 377,
+    "kategori": "Mevzuat",
+    "unite": "1 Sayılı CBK (MEB)",
+    "baslik": "Talim ve Terbiye Kurulu Üye Sayısı ve Süresi",
+    "bilgi": "1 Sayılı CBK Madde 324'e göre Talim ve Terbiye Kurulu, Bakanlığın bilimsel danışma ve inceleme organıdır; Başkan ve 10 üyeden (Toplam 11 kişi) oluşur ve görev süreleri 4 YILDIR."
+  },
+  {
+    "id": 378,
+    "kategori": "Mevzuat",
+    "unite": "1 Sayılı CBK (MEB)",
+    "baslik": "MEB'in En Yüksek Danışma Kurulu",
+    "bilgi": "Millî Eğitim Bakanlığının en yüksek danışma kurulu MİLLÎ EĞİTİM ŞÛRASI'dır. Eğitim ve öğretimle ilgili konuları tetkik eder ve tavsiye niteliğinde kararlar alır."
+  },
+  {
+    "id": 379,
+    "kategori": "Mevzuat",
+    "unite": "1 Sayılı CBK (MEB)",
+    "baslik": "Okul Yöneticilerini Görevlendirme Makamı",
+    "bilgi": "1 Sayılı CBK Madde 328'e göre okul ve kurum müdürleri il millî eğitim müdürünün teklifi üzerine, müdür başyardımcısı ve yardımcıları ise okul müdürünün inhası ve il müdürünün teklifi üzerine VALİ tarafından 4 yıl için görevlendirilir."
+  },
+  {
+    "id": 380,
+    "kategori": "Mevzuat",
+    "unite": "1 Sayılı CBK (MEB)",
+    "baslik": "Denklik İlke Kararlarını Kim Hazırlar?",
+    "bilgi": "Yurt dışı eğitim kurumlarından alınmış ilköğretim ve ortaöğretim diploma ve öğrenim belgelerinin derece ve denkliklerine ilişkin ilke kararlarını TALİM VE TERBİYE KURULU BAŞKANLIĞI tespit eder ve Bakan onayına sunar."
+  },
+  {
+    "id": 381,
+    "kategori": "Mevzuat",
+    "unite": "1 Sayılı CBK (MEB)",
+    "baslik": "Bakanlık Maarif Müfettişliği Şartı (8 Yıl)",
+    "bilgi": "Bakanlık Maarif Müfettiş yardımcılığı yarışma sınavına başvurabilmek için öğretmenlikte en az 8 YIL hizmet süresini tamamlamış olmak şarttır (Yardımcılık süresi en az 3 yıldır)."
+  },
+  {
+    "id": 382,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Millî Eğitim Akademisi Hazırlık Eğitimi",
+    "bilgi": "7528 sayılı Kanun'a göre öğretmen adayları atanmadan önce Millî Eğitim Akademisinde 4 DÖNEM (ilgili bölüm mezunları için 3 dönem) hazırlık eğitimine alınır; her dersten en az 60 PUAN alanlar başarılı sayılır."
+  },
+  {
+    "id": 383,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Sözleşmeli Öğretmenlik Süresi (3 + 1 Yıl)",
+    "bilgi": "Akademiyi bitirip sözleşmeli atanan öğretmenler 3 YIL görev yaptıktan sonra talepleri halinde kadroya geçerler ve kadroya atandıktan sonra 1 YIL daha aynı yerde görev yaparlar."
+  },
+  {
+    "id": 384,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Uzman Öğretmenlik ve Başöğretmenlik Süreleri",
+    "bilgi": "7528 sayılı Kanun'a göre Uzman Öğretmenlik için öğretmenlikte en az 10 YIL; Başöğretmenlik için uzman öğretmenlikte en az 10 YIL hizmet şartı aranır. Yazılı sınav şartı kaldırılmış, Akademi eğitimi esas alınmıştır."
+  },
+  {
+    "id": 385,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "İlk Defa Yönetici Olacaklara Akademi Şartı",
+    "bilgi": "7528 sayılı Kanun Madde 21'e göre müdür veya müdür yardımcısı olarak ilk defa görevlendirileceklerin Millî Eğitim Akademisi Yönetici Yetiştirme Programına katılıp yazılı sınavda en az 60 PUAN almaları zorunludur."
+  },
+  {
+    "id": 386,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Öğretmene Şiddet Suçlarında Ceza Artırımı",
+    "bilgi": "7528 sayılı Kanun Madde 33'e göre resmî ve özel okul yönetici/öğretmenlerine görevleri sebebiyle işlenen yaralama, tehdit, hakaret ve direnme suçlarında cezalar YARI ORANINDA (1/2) artırılır ve hapis cezası ERTELENMEZ."
+  },
+  {
+    "id": 387,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Öğrenci Görüntüsü Paylaşma Cezası",
+    "bilgi": "7528 sayılı Kanun Madde 24'e göre öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenmiş usuller dışında paylaşan öğretmenlere KINAMA cezası verilir."
+  },
+  {
+    "id": 388,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Özel Ders / Menfaat Karşılığı Yönlendirme Cezası",
+    "bilgi": "Öğrencilerin ders dışı etkinliklerde (etüt, özel ders, kurs vb.) menfaat karşılığı yönlendirilmesini yapan öğretmenlere 7528 sayılı Kanun gereği AYLIĞINDAN KESME cezası verilir."
+  },
+  {
+    "id": 389,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Eğitim Kurumu Yöneticiliği Görev Süresi",
+    "bilgi": "Eğitim kurumu yöneticileri 4 DERS YILI için görevlendirilirler ve aynı unvanla aynı eğitim kurumunda en fazla 8 DERS YILI görev yapabilirler."
+  },
+  {
+    "id": 390,
+    "kategori": "Mevzuat",
+    "unite": "7528 Sayılı ÖMK",
+    "baslik": "Kariyer Basamakları Unvan Kullanımı",
+    "bilgi": "Uzman öğretmen veya başöğretmen unvanını kazananlara unvanın verildiği tarihi takip eden ay başından itibaren bu unvanlar için öngörülen eğitim öğretim tazminatı ödenir."
+  }
 
 ]
