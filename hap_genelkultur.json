@@ -251,6 +251,216 @@
     "baslik": "John Dewey Raporu (1924)",
     "bilgi": "Cumhuriyetin ilanından hemen sonra Atatürk'ün davetiyle Türkiye'ye gelen ünlü Amerikalı eğitim bilimci JOHN DEWEY, Türk maarif teşkilatı ve öğretmen yetiştirme üzerine rapor hazırlamıştır."
   }
+    ,{
+    "id": 225,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin İlkleri ve Öncüleri",
+    "baslik": "Türkiye'nin İlk Kadın Öncüleri",
+    "bilgi": "İlk Kadın Başbakan: Tansu Çiller | İlk Kadın Vali: Lale Aytaman (Muğla) | İlk Kadın Bakan: Türkan Akyol | İlk Kadın Büyükelçi: Filiz Dinçmen | İlk Kadın Savaş Pilotu: Sabiha Gökçen | İlk Kadın Doktor: Safiye Ali | İlk Kadın Tiyatro Oyuncusu: Afife Jale."
+  },
+  {
+    "id": 226,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin İlkleri ve Öncüleri",
+    "baslik": "Cumhuriyet Tarihinin İlkleri",
+    "bilgi": "İlk Başbakan: İsmet İnönü | İlk Meclis Başkanı: Mustafa Kemal Atatürk | İlk Genelkurmay Başkanı: Fevzi Çakmak | İlk Diyanet İşleri Başkanı: Rıfat Börekçi | İlk Özel Banka: Türkiye İş Bankası (1924)."
+  },
+  {
+    "id": 227,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin İlkleri ve Öncüleri",
+    "baslik": "Basın ve Edebiyat Tarihimizin İlkleri",
+    "bilgi": "Osmanlı'da İlk Resmî Gazete: Takvim-i Vekayi | İlk Özel Gazete: Tercüman-ı Ahval | İlk Yerli Tiyatro: Şair Evlenmesi (Şinasi) | İlk Yerli Roman: Taaşşuk-ı Talat ve Fitnat | İstiklal Marşı'nın Yayımlandığı İlk Gazete: Hakimiyet-i Milliye (Yerel: Açıksöz)."
+  },
+  {
+    "id": 228,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Örgüt Merkezleri",
+    "baslik": "BM ve İslam Dünyası Kuruluş Merkezleri",
+    "bilgi": "BM ve UNICEF Merkezi: New York | İslam İşbirliği Teşkilatı (İİT) ve İslam Kalkınma Bankası Merkezi: Cidde | Türk Devletleri Teşkilatı (TDT) ve KEİ Merkezi: İstanbul | TÜRKSOY Merkezi: Ankara."
+  },
+  {
+    "id": 229,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Örgüt Merkezleri",
+    "baslik": "Avrupa ve Ekonomi Örgütleri Merkezleri",
+    "bilgi": "UNESCO ve OECD Merkezi: Paris | Dünya Sağlık Örgütü (DSÖ) ve ILO Merkezi: Cenevre | Gıda ve Tarım Örgütü (FAO) Merkezi: Roma | OPEC Merkezi: Viyana | Uluslararası Adalet Divanı (UAD) Merkezi: Lahey."
+  },
+  {
+    "id": 230,
+    "kategori": "Genel Kültür",
+    "unite": "Türk-İslam Kültür ve Bilim Tarihi",
+    "baslik": "İslam Bilginleri ve Tarihî Lakapları",
+    "bilgi": "Aristoteles: Muallim-i Evvel (Birinci Öğretmen) | Farabi: Muallim-i Sani (İkinci Öğretmen) | İbn-i Sina: Avicenna | İbn Rüşd: Averroes | Gazali: Hüccetü'l-İslam."
+  },
+  {
+    "id": 231,
+    "kategori": "Genel Kültür",
+    "unite": "Türk-İslam Kültür ve Bilim Tarihi",
+    "baslik": "İlk Türk-İslam Yazılı Eserleri ve Yazarları",
+    "bilgi": "Kutadgu Bilig: Yusuf Has Hacib | Divanü Lügati't-Türk: Kaşgarlı Mahmud | Divan-ı Hikmet: Hoca Ahmet Yesevi | Atabetü'l-Hakayık: Edip Ahmet Yükneki | Kitab-ı Bahriye: Piri Reis | Seyahatname: Evliya Çelebi."
+  },
+  {
+    "id": 232,
+    "kategori": "Genel Kültür",
+    "unite": "Türk-İslam Kültür ve Bilim Tarihi",
+    "baslik": "Mimar Sinan'ın Üç Büyük Eseri",
+    "bilgi": "Mimar Sinan'ın 'Çıraklık eserim' dediği cami Şehzade Camii (İstanbul), 'Kalfalık eserim' dediği Süleymaniye Camii (İstanbul), 'Ustalık eserim' dediği ise Selimiye Camii (Edirne)'dir."
+  },
+  {
+    "id": 233,
+    "kategori": "Genel Kültür",
+    "unite": "Türk-İslam Kültür ve Bilim Tarihi",
+    "baslik": "Geleneksel Türk Sanatları ve Usta İsimleri",
+    "bilgi": "Minyatür sanatıyla uğraşan ustalara NAKKAŞ, güzel yazı (Hüsn-i Hat) sanatçılarına HATTAT, ebru sanatında suyu yoğunlaştırmak için kullanılan doğal maddeye ise KİTRE adı verilir."
+  },
+  {
+    "id": 234,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Akdeniz ve Karadeniz Geçitleri",
+    "bilgi": "Akdeniz'i iç kesimlere bağlayan geçitler (Batıdan doğuya): Çubuk (Antalya), Sertavul (Silifke-Karaman), Gülek (Adana-İç Anadolu), Belen (İskenderun-Antakya). Doğu Karadeniz geçitleri: Zigana ve Kop."
+  },
+  {
+    "id": 235,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Bölgelerin En Yüksek Dağları",
+    "bilgi": "Türkiye ve Doğu Anadolu'nun en yüksek dağı: Ağrı Dağı (5137 m) | İç Anadolu: Erciyes Dağı | Marmara: Uludağ (Keşiş Dağı) | Ege: Honaz Dağı (Denizli) | Karadeniz: Kaçkar Dağı."
+  },
+  {
+    "id": 236,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Kıyı Şekilleri: Tombolo, Lagün ve Ria",
+    "bilgi": "Kapıdağ Yarımadası ve Sinop İnceburun: TOMBOLO (Saplı Ada) | Fethiye Ölüdeniz ve Büyükçekmece: LAGÜN (Kıyı Set Gölü) | İstanbul ve Çanakkale Boğazları: RİA KIYI TİPİ."
+  },
+  {
+    "id": 237,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Karstik Ovalar (Polye - Şifre: TAKKE)",
+    "bilgi": "Akdeniz Bölgesi'nde eriyebilen kayaçların (kalker) çözünmesiyle oluşan en geniş karstik ovalar: Tefenni, Acıpayam, Korkuteli, Kestel ve Elmalı ovalarıdır."
+  },
+  {
+    "id": 238,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Türkiye'nin Uç Noktaları ve Sınır Bilgileri",
+    "bilgi": "En uzun kara sınırımız: Suriye | En kısa kara sınırımız: Nahçıvan (Azerbaycan) | En çok komşusu olan ilimiz: Iğdır (3 ülke) | En fazla sınır kapısına sahip il: Edirne | En doğu-batı zaman farkı: 76 dakika."
+  },
+  {
+    "id": 239,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Coğrafyası",
+    "baslik": "Türkiye'nin Sınır Aşan ve Dışarıdan Gelen Nehirleri",
+    "bilgi": "Türkiye'den doğup yurt dışına dökülen nehirler: Fırat, Dicle, Çoruh, Aras ve Kura. Yurt dışından doğup Türkiye'den denize dökülen nehirler ise MERİÇ ve ASİ nehirleridir."
+  },
+  {
+    "id": 240,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Ekonomisi ve Tarım",
+    "baslik": "Tarım Ürünlerinde Lider İllerimiz",
+    "bilgi": "Çay: Rize | Fındık: Ordu | İncir ve Kestane: Aydın | Kayısı: Malatya | Muz ve Ananas: Mersin | Pamuk ve Kırmızı Mercimek: Şanlıurfa | Ayçiçeği ve Pirinç: Edirne."
+  },
+  {
+    "id": 241,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Ekonomisi ve Tarım",
+    "baslik": "Enerji Kaynakları ve Bölgesel Liderler",
+    "bilgi": "Rüzgâr enerjisi (RES) kapasitesi en yüksek il: İzmir | Jeotermal enerji potansiyeli en yüksek bölge: Ege Bölgesi | Güneş enerjisi potansiyeli en yüksek bölge: Güneydoğu Anadolu (en düşük Karadeniz)."
+  },
+  {
+    "id": 242,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Ekonomisi ve Tarım",
+    "baslik": "Bölgesel Kalkınma Projeleri (GAP, KOP, ZBK, YHGP)",
+    "bilgi": "GAP: 9 Güneydoğu ili | KOP (Mavi Tünel): Konya, Karaman, Aksaray, Niğde vb. | ZBK: Zonguldak, Bartın, Karabük | YHGP: Amasya, Çorum, Samsun, Tokat."
+  },
+  {
+    "id": 243,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür Mirası",
+    "baslik": "Türk Tarihinde İlk Devletler ve İslamiyet'e Geçiş",
+    "bilgi": "İlk düzenli ordu (Onluk sistem): Mete Han (Asya Hun) | İlk yazılı Türk belgeleri: Orhun Abideleri | İslamiyet'i kabul eden ilk Türk devleti: İtil Bulgarları | Orta Asya'da kabul eden ilk Türk devleti: Karahanlılar."
+  },
+  {
+    "id": 244,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür Mirası",
+    "baslik": "Anadolu'da Kurulan İlk Beylikler",
+    "bilgi": "Anadolu'da kurulan ilk Türk beyliği: Saltuklular (Erzurum) | İlk denizci Türk beyliği: Çaka Beyliği (İzmir) | Anadolu'da ilk medreseyi (Yağıbasan) kuran beylik: Danişmentliler | Divriği Ulu Camii'ni yaptıran: Mengücekliler."
+  },
+  {
+    "id": 245,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür Mirası",
+    "baslik": "Tarihî Cemiyetlerin Günümüzdeki İsimleri",
+    "bilgi": "Hilal-i Ahmer Cemiyeti -> TÜRK KIZILAYI | Hilal-i Ahdar Cemiyeti -> YEŞİLAY | Darülaceze (Düşkünler Evi) ve Hamidiye Etfal Hastanesi -> II. Abdülhamid döneminde açılmıştır."
+  },
+  {
+    "id": 246,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür Mirası",
+    "baslik": "İstiklal Madalyalı Şehir ve İlçelerimiz",
+    "bilgi": "İstiklal Madalyası alan ilk yerleşim yeri: İnebolu (1924). İstiklal Madalyalı illerimiz: Kahramanmaraş (1925), Gaziantep (2008) ve Şanlıurfa (2016)."
+  },
+  {
+    "id": 247,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve İdare Bilgisi",
+    "baslik": "Anayasalarımızın Dönüm Noktaları",
+    "bilgi": "İlk Osmanlı Anayasası: 1876 Kanun-i Esasi | Yeni Türk Devletinin İlk Anayasası: 1921 Teşkilat-ı Esasiye | Sosyal Devlet ilkesi: 1961 Anayasası | Tüzüklerin kaldırılması: 2017 Anayasa değişikliği."
+  },
+  {
+    "id": 248,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve İdare Bilgisi",
+    "baslik": "Yerel Yönetimler ve Nüfus Sınırları",
+    "bilgi": "Belediye kurulması için en az 5.000, Büyükşehir Belediyesi için en az 750.000 nüfus gerekir. Köy nüfus aralığı 150-2.000 arasıdır. Mahallenin kamu tüzel kişiliği yoktur."
+  },
+  {
+    "id": 249,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve İdare Bilgisi",
+    "baslik": "Yüksek Kurullar ve Üye Sayıları",
+    "bilgi": "Anayasa Mahkemesi (AYM): 15 üye (12 yıl görev) | Hâkimler ve Savcılar Kurulu (HSK): 13 üye (Başkanı Adalet Bakanı) | Yüksek Seçim Kurulu (YSK): 7 asıl + 4 yedek = 11 üye."
+  },
+  {
+    "id": 250,
+    "kategori": "Genel Kültür",
+    "unite": "Bilim ve Teknoloji",
+    "baslik": "Dünyaya Nam Salan Türk Bilim İnsanları",
+    "bilgi": "Aziz Sancar (DNA onarımı - Nobel Kimya) | Cahit Arf (Arf Sabiti - 10 TL) | Hulusi Behçet (Behçet Hastalığı) | Gazi Yaşargil (Yüzyılın Beyin Cerrahı) | Özlem Türeci & Uğur Şahin (mRNA aşısı)."
+  },
+  {
+    "id": 251,
+    "kategori": "Genel Kültür",
+    "unite": "Bilim ve Teknoloji",
+    "baslik": "Türkiye'nin Sondaj ve Sismik Araştırma Filosu",
+    "bilgi": "4 Derin Deniz Sondaj Gemisi: Fatih, Yavuz, Kanuni ve Abdülhamid Han. 2 Sismik Araştırma Gemisi: Barbaros Hayreddin Paşa ve MTA Oruç Reis."
+  },
+  {
+    "id": 252,
+    "kategori": "Genel Kültür",
+    "unite": "Bilim ve Teknoloji",
+    "baslik": "Güneş Sistemindeki Gezegen Rekorları",
+    "bilgi": "Güneş'e en yakın gezegen: Merkür | Sera etkisiyle en sıcak gezegen: Venüs | En büyük gezegen: Jüpiter | Halkalı gezegen: Satürn | 2006'da cüce gezegen sınıfına alınan: Plüton."
+  },
+  {
+    "id": 253,
+    "kategori": "Genel Kültür",
+    "unite": "Kültür ve Sanat",
+"baslik": "Türkiye'deki Antik Kentler ve Höyükler",
+"bilgi": "Göbeklitepe (Şanlıurfa) | Arslantepe Höyüğü (Malatya) | Çatalhöyük (Konya) | Ani Harabeleri (Kars) | Truva Antik Kenti (Çanakkale) | Nemrut Dağı (Adıyaman) | Gordion (Ankara)."
+},
+{
+"id": 254,
+"kategori": "Genel Kültür",
+"unite": "Kültür ve Sanat",
+"baslik": "Türkiye'nin İlk Millî Parkı ve Tabiat Alanı",
+"bilgi": "Türkiye'nin ilk millî parkı Yozgat Çamlığı (1958), ilk tabiatı koruma alanı Samsun Hacıosman Ormanı, UNESCO tescilli tek jeoparkı ise Manisa Kula Volkanik Jeoparkı'dır."
+}
 ]
 
 
