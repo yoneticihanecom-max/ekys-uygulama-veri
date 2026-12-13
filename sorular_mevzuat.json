@@ -1007,7 +1007,148 @@
     "dogru_cevap": "B",
     "aciklama": "4688 sayılı Kanun'un 31. maddesine göre toplu sözleşme görüşmeleri son rakamı tek olan yıllarda Ağustos ayının ilk iş günü başlar ve en geç Ağustos ayının son iş günü tamamlanır."
   }
+    ,{
+    "id": 3073,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre Merkezî Yönetim Bütçe Kanunu teklifi, malî yılbaşından en az kaç gün önce Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur?",
+    "sik_a": "30 gün",
+    "sik_b": "45 gün",
+    "sik_c": "60 gün",
+    "sik_d": "75 gün",
+    "sik_e": "90 gün",
+    "dogru_cevap": "D",
+    "aciklama": "5018 sayılı Kanun'un 18. maddesine göre Merkezî Yönetim Bütçe Kanunu teklifi, malî yılbaşından en az 75 gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur."
+  },
+  {
+    "id": 3074,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi 'Özel Bütçeli İdareler' kapsamında yer alır?",
+    "sik_a": "Millî Eğitim Bakanlığı",
+    "sik_b": "İçişleri Bakanlığı",
+    "sik_c": "Yükseköğretim Kurulu (YÖK) ve Üniversiteler",
+    "sik_d": "Radyo ve Televizyon Üst Kurulu (RTÜK)",
+    "sik_e": "Sosyal Güvenlik Kurumu (SGK)",
+    "dogru_cevap": "C",
+    "aciklama": "Bakanlıklar Genel Bütçeli; YÖK, ÖSYM ve Üniversiteler Özel Bütçeli; RTÜK Düzenleyici ve Denetleyici Kurum; SGK ise Sosyal Güvenlik Kurumları bütçesi kapsamındadır."
+  },
+  {
+    "id": 3075,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini kim yürütür?",
+    "sik_a": "Üst yönetici",
+    "sik_b": "Harcama yetkilisi",
+    "sik_c": "Gerçekleştirme görevlileri",
+    "sik_d": "Muhasebe yetkilisi",
+    "sik_e": "İç denetçi",
+    "dogru_cevap": "C",
+    "aciklama": "5018 sayılı Kanun'un 33. maddesine göre giderin gerçekleştirilmesi işlemlerini harcama yetkilisi tarafından belirlenen gerçekleştirme görevlileri yürütür."
+  },
+  {
+    "id": 3076,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre kamu zararının meydana geldiği tarihi izleyen malî yılın başından başlamak üzere kaçıncı yılın sonuna kadar tespit ve tahsil edilemeyen kamu zararları zamanaşımına uğrar?",
+    "sik_a": "3. yılın",
+    "sik_b": "5. yılın",
+    "sik_c": "7. yılın",
+    "sik_d": "10. yılın",
+    "sik_e": "15. yılın",
+    "dogru_cevap": "D",
+    "aciklama": "5018 sayılı Kanun'un 74. maddesine göre kamu zararı, zararın meydana geldiği tarihi izleyen malî yılın başından başlamak üzere 10. yılın sonuna kadar zamanaşımına uğrar."
+  },
+  {
+    "id": 3077,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre bakanlıklarda üst yönetici aşağıdakilerden hangisidir?",
+    "sik_a": "Bakan",
+    "sik_b": "Bakan Yardımcısı",
+    "sik_c": "Strateji Geliştirme Başkanı",
+    "sik_d": "Genel Müdür",
+    "sik_e": "Teftiş Kurulu Başkanı",
+    "dogru_cevap": "A",
+    "aciklama": "5018 sayılı Kanun'un 11. maddesine göre bakanlıklarda üst yönetici Bakandır."
+  },
+  {
+    "id": 3078,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5442 sayılı İl İdaresi Kanunu'na göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi aşağıdakilerden hangisi ile yapılır?",
+    "sik_a": "Cumhurbaşkanı kararı ile",
+    "sik_b": "İçişleri Bakanlığı onayı ile",
+    "sik_c": "Kanun ile",
+    "sik_d": "TBMM İçtüzüğü ile",
+    "sik_e": "İl Genel Meclisi kararı ile",
+    "dogru_cevap": "C",
+    "aciklama": "5442 sayılı Kanun'un 2. maddesine göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi kanun ile; sınır değişiklikleri ise Cumhurbaşkanı onayı ile yapılır."
+  },
+  {
+    "id": 3079,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5442 sayılı İl İdaresi Kanunu'na göre Valinin ve Kaymakamın görev sıfatları aşağıdakilerin hangisinde doğru olarak ayırt edilmiştir?",
+    "sik_a": "Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası; Kaymakam ilçede yalnızca Cumhurbaşkanının idari yürütme vasıtasıdır.",
+    "sik_b": "Hem Vali hem de Kaymakam bulundukları yerde Cumhurbaşkanının temsilcisidir.",
+    "sik_c": "Vali İçişleri Bakanının temsilcisi; Kaymakam Valinin temsilcisidir.",
+    "sik_d": "Vali TBMM'nin temsilcisi; Kaymakam Cumhurbaşkanının temsilcisidir.",
+    "sik_e": "Kaymakam ilçede Cumhurbaşkanının temsilcisi; Vali ilde yürütme vasıtasıdır.",
+    "dogru_cevap": "A",
+    "aciklama": "5442 sayılı Kanun m.4 ve m.27'ye göre Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası iken; Kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (temsilcilik sıfatı yalnızca Valiye aittir)."
+  },
+  {
+    "id": 3080,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5442 sayılı İl İdaresi Kanunu'na göre Vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hallerde en fazla kaç günü geçmemek üzere ildeki belirli yerlere girişi ve çıkışı sınırlayabilir?",
+    "sik_a": "5 gün",
+    "sik_b": "7 gün",
+    "sik_c": "10 gün",
+    "sik_d": "15 gün",
+    "sik_e": "30 gün",
+    "dogru_cevap": "D",
+    "aciklama": "5442 sayılı Kanun m.11/C'ye göre vali, kamu düzeni ve güvenliği amacıyla 15 günü geçmemek üzere belirli yerlere giriş ve çıkışı sınırlayabilir."
+  },
+  {
+    "id": 3081,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5442 sayılı İl İdaresi Kanunu'na göre ilçedeki bütün Devlet daireleri kaymakamın emri ve denetimi altındadır; ancak aşağıdakilerden hangisi kaymakamın bu denetim yetkisinin dışındadır?",
+    "sik_a": "İlçe Millî Eğitim Müdürlüğü",
+    "sik_b": "İlçe Sağlık Müdürlüğü",
+    "sik_c": "İlçe Tarım ve Orman Müdürlüğü",
+    "sik_d": "Adli ve askerî teşkilat",
+    "sik_e": "Malmüdürlüğü",
+    "dogru_cevap": "D",
+    "aciklama": "5442 sayılı Kanun m.27 ve m.31'e göre adli ve askerî teşkilat hariç bütün Devlet daireleri kaymakamın emri ve denetimi altındadır."
+  },
+  {
+    "id": 3082,
+    "kategori": "Mevzuat",
+    "test_no": 8,
+    "test_adi": "Test 8 - 5018 ve 5442 Sayılı Kanunlar",
+    "soru": "5442 sayılı İl İdaresi Kanunu'na göre Kaymakam, ilçe idare şube başkanlarına doğrudan hangi disiplin cezalarını verebilir?",
+    "sik_a": "Sadece uyarma",
+    "sik_b": "Uyarma ve kınama",
+    "sik_c": "Uyarma, kınama ve aylıktan kesme",
+    "sik_d": "Kademe ilerlemesinin durdurulması",
+    "sik_e": "Hiçbir disiplin cezası veremez",
+    "dogru_cevap": "B",
+    "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, ilçe idare şube başkanlarına doğrudan uyarma ve kınama cezası verebilir; daha ağır cezalar için valiye teklifte bulunur."
+  }
 ]
+
 
 
 
