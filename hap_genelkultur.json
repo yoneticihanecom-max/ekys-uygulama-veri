@@ -461,6 +461,216 @@
 "baslik": "Türkiye'nin İlk Millî Parkı ve Tabiat Alanı",
 "bilgi": "Türkiye'nin ilk millî parkı Yozgat Çamlığı (1958), ilk tabiatı koruma alanı Samsun Hacıosman Ormanı, UNESCO tescilli tek jeoparkı ise Manisa Kula Volkanik Jeoparkı'dır."
 }
+    ,{
+    "id": 255,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Gelişmeler ve Zirveler",
+    "baslik": "G20, G7 ve BRICS Küresel Zirve Notları",
+    "bilgi": "Afrika Birliği G20'ye tam üye olarak kabul edilmiştir; G20'nin daimi bir merkezi yoktur. G7 ülkeleri: ABD, Almanya, İngiltere, Fransa, İtalya, Kanada ve Japonya'dır. BRICS'e Mısır, Etiyopya, İran, BAE ve Endonezya katılmıştır."
+  },
+  {
+    "id": 256,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Gelişmeler ve Zirveler",
+    "baslik": "Dünya Ekonomik Forumu (WEF) ve D-8",
+    "bilgi": "Dünya Ekonomik Forumu (WEF) toplantıları geleneksel olarak İsviçre'nin Davos kasabasında yapılır. Türkiye'nin öncülüğünde 8 gelişmekte olan İslam ülkesiyle kurulan ekonomik iş birliği örgütü ise D-8'dir."
+  },
+  {
+    "id": 257,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Gelişmeler ve Zirveler",
+    "baslik": "Avrupa Birliği ve AİHM Temel Bilgileri",
+    "bilgi": "Avrupa Birliği'nden ayrılan ilk ve tek ülke İngiltere'dir (Brexit). Avrupa Birliği'nin fiili başkenti Brüksel, Avrupa Parlamentosu ise Strazburg ve Brüksel'dedir. AİHM merkezi Fransa'nın Strazburg kentindedir."
+  },
+  {
+    "id": 258,
+    "kategori": "Genel Kültür",
+    "unite": "Uluslararası Gelişmeler ve Zirveler",
+    "baslik": "Birleşmiş Milletler (BM) 6 Resmî Dili",
+    "bilgi": "Birleşmiş Milletler Teşkilatı'nın kabul ettiği 6 resmî dil: İngilizce, Fransızca, Rusça, İspanyolca, Çince ve Arapça'dır."
+  },
+  {
+    "id": 259,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin Mega Projeleri",
+    "baslik": "Denize Dolgu Yapılarak İnşa Edilen Havalimanlarımız",
+    "bilgi": "Türkiye'nin ve Avrupa'nın denize dolgu yapılarak inşa edilen ilk havalimanı Ordu-Giresun Havalimanı, ikincisi ise Rize-Artvin Havalimanı'dır."
+  },
+  {
+    "id": 260,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin Mega Projeleri",
+    "baslik": "Millî Hava Savunma Sistemi Ailesi",
+    "bilgi": "Türkiye'nin katmanlı hava savunma sistemleri menzillerine göre: Uzun Menzilli -> SİPER, Orta Menzilli -> HİSAR, Kısa/Alçak İrtifa -> SUNGUR ve KORKUT sistemleridir."
+  },
+  {
+    "id": 261,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye'nin Mega Projeleri",
+    "baslik": "Uzaydaki Aktif TÜRKSAT Uydularımız",
+    "bilgi": "Türkiye'nin yörüngede aktif görev yapan haberleşme uyduları: Türksat 3A, Türksat 4A, Türksat 4B, Türksat 5A, Türksat 5B ve ilk yerli haberleşme uydumuz Türksat 6A'dır."
+  },
+  {
+    "id": 262,
+    "kategori": "Genel Kültür",
+    "unite": "Dünya ve Türkiye Coğrafyası",
+    "baslik": "Dünyanın Coğrafi Rekorları (Ada, Ülke, Dağ, Nehir)",
+    "bilgi": "Dünyanın en büyük adası: Grönland | En küçük ülkesi: Vatikan | En uzun sıradağları: And Dağları (Güney Amerika) | En uzun nehri: Nil Nehri (Afrika) | En derin gölü: Baykal Gölü."
+  },
+  {
+    "id": 263,
+    "kategori": "Genel Kültür",
+    "unite": "Dünya ve Türkiye Coğrafyası",
+    "baslik": "Türkiye'nin Yer Şekilleri ve İklim Notları",
+    "bilgi": "Ege'nin en büyük adası: Gökçeada | Güneşin en son battığı yer: Gökçeada Avlaka Burnu (Çanakkale) | Heyelan olaylarının en sık görüldüğü mevsim: Kar erimeleri nedeniyle İLKBAHAR."
+  },
+  {
+    "id": 264,
+    "kategori": "Genel Kültür",
+    "unite": "Dünya ve Türkiye Coğrafyası",
+    "baslik": "Türkiye'de Fiyort ve Skyer Kıyı Tipi Neden Yoktur?",
+    "bilgi": "Buzulların deniz seviyesine inmesiyle oluşan Fiyort ve Skyer kıyı tipleri Türkiye'de görülmez; bunun temel sebebi Türkiye'nin orta kuşakta yer alması yani MATEMATİK (MUTLAK) KONUMUDUR."
+  },
+  {
+    "id": 265,
+    "kategori": "Genel Kültür",
+    "unite": "Dünya ve Türkiye Coğrafyası",
+    "baslik": "İklim Çeşitliliği ve Orman Yangını Riski",
+    "bilgi": "Geçiş konumu nedeniyle iklim çeşitliliğinin en fazla olduğu bölgemiz Marmara Bölgesi; yaz kuraklığı ve kızılçam ormanları nedeniyle orman yangını riskinin en yüksek olduğu bölgemiz ise Akdeniz Bölgesi'dir."
+  },
+  {
+    "id": 266,
+    "kategori": "Genel Kültür",
+    "unite": "Dünya ve Türkiye Coğrafyası",
+    "baslik": "Türkiye'de Göç Hareketleri ve Seracılık",
+    "bilgi": "Türkiye'de en çok göç alan bölge Marmara Bölgesi, en çok göç veren bölge ise Karadeniz Bölgesi'dir. Kış ılıklığı nedeniyle seracılığın en yoğun yapıldığı bölge Akdeniz Bölgesi'dir."
+  },
+  {
+    "id": 267,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Ekonomisi ve Hayvancılık",
+    "baslik": "Hayvancılıkta Lider İllerimiz",
+    "bilgi": "Tiftik keçisi yetiştiriciliğinde lider il: Ankara | İpek böcekçiliğinde lider il: Diyarbakır | Büyükbaş (sığır) sayısında lider il: Konya | Küçükbaş (koyun) sayısında lider il: Van."
+  },
+  {
+    "id": 268,
+    "kategori": "Genel Kültür",
+    "unite": "Türkiye Ekonomisi ve Hayvancılık",
+    "baslik": "Dünyada Lityum ve Bor Rezerv Liderleri",
+    "bilgi": "Batarya teknolojisinin temel maddesi olan lityum rezervinde dünyada birinci ülke Bolivya'dır. Türkiye ise dünya bor rezervlerinin yaklaşık %73'üne sahip olarak dünya lideridir."
+  },
+  {
+    "id": 269,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Dünyanın Yedi Harikasından Türkiye'de Bulunanlar",
+    "bilgi": "Antik Dünyanın Yedi Harikası'ndan ikisi Türkiye sınırları içindedir: İzmir-Selçuk'taki ARTEMİS TAPINAĞI ve Muğla-Bodrum'daki HALİKARNAS MOZOLESİ."
+  },
+  {
+    "id": 270,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Tarihte Bilinen İlk Yazılı Antlaşma: Kadeş",
+    "bilgi": "MÖ 1280 yılında Hititler ile Mısırlılar arasında imzalanan KADEŞ ANTLAŞMASI, insanlık tarihinde bilinen ilk yazılı barış antlaşmasıdır (Örneği İstanbul Arkeoloji Müzesi'ndedir)."
+  },
+  {
+    "id": 271,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Malazgirt Savaşı'nda Taraf Değiştiren Türk Boyları",
+    "bilgi": "1071 Malazgirt Meydan Muharebesi sırasında Bizans ordusunda paralı asker olarak görev yaparken saf değiştirerek Sultan Alparslan'ın yanına geçen Türk boyları PEÇENEKLER ve UZLAR (Oğuzlar)'dır."
+  },
+  {
+    "id": 272,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Cengiz Han'a İtaat Eden İlk Türk Boyları",
+    "bilgi": "Moğol hükümdarı Cengiz Han'a itaat eden ilk Türk boyu KIRGIZLAR; itaat eden ilk Müslüman Türk boyu ise Karahanlıların da kurucu unsuru olan KARLUKLAR'dır."
+  },
+  {
+    "id": 273,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Osmanlı'da İlk Para ve İlk Düzenli Ordu",
+    "bilgi": "İlk Osmanlı madeni parası (bakır akçe) Osman Bey döneminde; ilk düzenli ordu (Yaya ve Müsellem) Orhan Bey döneminde; ilk kâğıt para (Kaime) ise Sultan Abdülmecit döneminde basılmıştır."
+  },
+  {
+    "id": 274,
+    "kategori": "Genel Kültür",
+    "unite": "Tarih ve Kültür",
+    "baslik": "Darüşşafaka ve Anadolu Ajansı'nın Kuruluşu",
+    "bilgi": "Darüşşafaka yetim ve öksüz çocuklara nitelikli eğitim vermek amacıyla 1863'te kurulmuştur. Anadolu Ajansı ise Millî Mücadele'nin haklı sesini dünyaya duyurmak için Atatürk'ün talimatıyla Yunus Nadi ve Halide Edip Adıvar tarafından 6 Nisan 1920'de kurulmuştur."
+  },
+  {
+    "id": 275,
+    "kategori": "Genel Kültür",
+    "unite": "Atatürk Dönemi Bilgileri",
+    "baslik": "Atatürk'ün 'Benim Gazetem' ve 'Yarım Kalan Projem' Sözleri",
+    "bilgi": "Mustafa Kemal Atatürk'ün Sivas Kongresi'nde çıkarılan İrade-i Milliye için 'Benim gazetem', havacılığı geliştirmek için kurdurduğu TÜRKKUŞU için ise 'Yarım kalan bir projem' ifadelerini kullandığı bilinmektedir."
+  },
+  {
+    "id": 276,
+    "kategori": "Genel Kültür",
+    "unite": "Atatürk Dönemi Bilgileri",
+    "baslik": "Atatürk'ün Katıldığı Son Askerî Tatbikat ve Nutuk Yılları",
+    "bilgi": "Mustafa Kemal Atatürk'ün bizzat katıldığı son askerî manevra Trakya Manevraları'dır (1937). Büyük eseri Nutuk ise 19 Mayıs 1919 Samsun'a çıkışla başlar ve 1927 Gençliğe Hitabe ile sona erer."
+  },
+  {
+    "id": 277,
+    "kategori": "Genel Kültür",
+    "unite": "Atatürk Dönemi Bilgileri",
+    "baslik": "İstiklal Marşı Yarışması ve İthafı",
+    "bilgi": "İstiklal Marşı yarışmasını Maarif Vekâleti (MEB) düzenlemiş, Mehmet Akif Ersoy şiiri Ankara'daki Taceddin Dergâhı'nda yazmış ve 'Kahraman Ordumuza' ithaf etmiştir. Günümüzdeki bestesi Osman Zeki Üngör'e aittir."
+  },
+  {
+    "id": 278,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve Hukuk Notları",
+    "baslik": "Seçim Kanunu Değişikliği ve Seçimlerin Ertelenmesi",
+    "bilgi": "1982 Anayasası'na göre seçim kanunlarında yapılan değişiklikler yürürlüğe girdiği tarihten itibaren 1 YIL içinde yapılacak seçimlerde uygulanamaz. Seçimler yalnızca SAVAŞ sebebiyle TBMM kararıyla 1 yıl geriye bırakılabilir."
+  },
+  {
+    "id": 279,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve Hukuk Notları",
+    "baslik": "Cumhurbaşkanlığı Vekâleti ve Başkomutanlık",
+    "bilgi": "Cumhurbaşkanlığı makamının herhangi bir nedenle boşalması halinde yenisi seçilene kadar CUMHURBAŞKANI YARDIMCISI vekâlet eder. Başkomutanlık TBMM'nin manevi varlığından ayrılamaz ve Cumhurbaşkanı tarafından temsil edilir."
+  },
+  {
+    "id": 280,
+    "kategori": "Genel Kültür",
+    "unite": "Anayasa ve Hukuk Notları",
+    "baslik": "Kamu Denetçiliği Kurumu ve Kanunların Yürürlüğü",
+    "bilgi": "Kamu Denetçiliği Kurumu (Ombudsmanlık) TBMM Başkanlığına bağlıdır. Bir kanunun metninde yürürlüğe gireceği tarih ayrıca belirtilmemişse Resmî Gazete'de YAYIMLANDIĞI GÜN yürürlüğe girer."
+  },
+  {
+    "id": 281,
+    "kategori": "Genel Kültür",
+    "unite": "Sanat ve Doğa",
+    "baslik": "Osman Hamdi Bey ve Türkiye'nin İlk Kadın Ressamı",
+    "bilgi": "Sanayi-i Nefise Mektebi'nin ve İstanbul Arkeoloji Müzesi'nin kurucusu Osman Hamdi Bey'in en ünlü tabloları 'Kaplumbağa Terbiyecisi' ve 'Silah Tacirleri'dir. İlk kadın ressamlarımızın öncüsü ise Mihri Müşfik Hanım'dır."
+  },
+  {
+    "id": 282,
+    "kategori": "Genel Kültür",
+    "unite": "Sanat ve Doğa",
+    "baslik": "Dünyanın En Büyük Hayvanı ve En Büyük Çiçeği",
+"bilgi": "Dünyanın bilinen en büyük hayvanı Mavi Balina'dır. Endonezya yağmur ormanlarında yetişen ve ağır kokusu nedeniyle 'Ceset Çiçeği' olarak da bilinen dünyanın en büyük çiçeği ise Rafflesia Arnoldii'dir."
+},
+{
+"id": 283,
+"kategori": "Genel Kültür",
+"unite": "Sanat ve Doğa",
+"baslik": "Dünyanın İlk Sıtma Aşısı ve İlk Özel Uzay Kapsülü",
+"bilgi": "Dünya Sağlık Örgütü (DSÖ) tarafından onaylanan dünyanın ilk sıtma aşısının adı Mosquirix'tir. Uluslararası Uzay İstasyonu'na (ISS) astronot taşıyan ilk özel uzay aracı ise SpaceX Crew Dragon'dur."
+},
+{
+"id": 284,
+"kategori": "Genel Kültür",
+"unite": "Türkiye Kurumları",
+"baslik": "Demiryolu Olmayan Kıyı Bölümümüz ve Metro Tarihi",
+"bilgi": "Türkiye'de demiryolu ulaşım ağı bulunmayan tek kıyı bölümümüz Doğu Karadeniz Bölümü'dür. Türkiye'nin ilk metrosu (Tünel) 1875 yılında İstanbul'da Karaköy-Beyoğlu arasında hizmete açılmıştır."
+}
 ]
 
 
