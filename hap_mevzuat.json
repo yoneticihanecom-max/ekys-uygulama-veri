@@ -363,5 +363,89 @@
     "baslik": "Eğitim Kampüsü Yönetimi (Madde 16)",
     "bilgi": "Aynı alan içinde birden fazla örgün ve/veya yaygın eğitim kurumunun bir arada bulunması halinde EĞİTİM KAMPÜSÜ kurulabilir ve yönetimi için kampüs yönetimi oluşturulabilir."
   }
+  ,{
+    "id": 353,
+    "kategori": "Mevzuat",
+    "unite": "3071 Sayılı Kanun",
+    "baslik": "Dilekçede Bulunması Zorunlu 3 Unsur",
+    "bilgi": "3071 sayılı Kanun'un 4. maddesine göre dilekçede mutlaka dilekçe sahibinin: 1. Adı-soyadı, 2. İmzası ve 3. İş veya ikametgâh adresi bulunmalıdır (T.C. kimlik numarası zorunlu unsurlar arasında sayılmamıştır!)."
+  },
+  {
+    "id": 354,
+    "kategori": "Mevzuat",
+    "unite": "3071 Sayılı Kanun",
+    "baslik": "Dilekçe Cevaplama Süreleri (30 Gün - 60 Gün)",
+    "bilgi": "Yetkili makamlar dilekçe sahiplerine en geç 30 GÜN içinde gerekçeli cevap verir. TBMM Dilekçe Komisyonu başvuruları 60 GÜN içinde sonuçlandırır; ilgili kurumlar Komisyonun gönderdiği dilekçeleri 30 GÜN içinde cevaplar."
+  },
+  {
+    "id": 355,
+    "kategori": "Mevzuat",
+    "unite": "3071 Sayılı Kanun",
+    "baslik": "İncelenemeyecek Dilekçeler (Madde 6)",
+    "bilgi": "Belli bir konuyu ihtiva etmeyenler, yargı mercilerinin görevine giren konularla ilgili olanlar ve zorunlu şekil şartlarından (ad-soyad, imza, adres) herhangi birini taşımayan dilekçeler incelenemez."
+  },
+  {
+    "id": 356,
+    "kategori": "Mevzuat",
+    "unite": "4483 Sayılı Kanun",
+    "baslik": "Soruşturma İzni Vermeye Yetkili Makamlar",
+    "bilgi": "İlçede görevli öğretmen ve okul müdürü hakkında: KAYMAKAM | İlde ve merkez ilçede görevli öğretmen, okul müdürü ve kaymakamlar hakkında: VALİ | Büyükşehir, il ve ilçe belediye başkanları hakkında: İÇİŞLERİ BAKANI izin verir."
+  },
+  {
+    "id": 357,
+    "kategori": "Mevzuat",
+    "unite": "4483 Sayılı Kanun",
+    "baslik": "Ön İnceleme ve Karar Verme Süresi (30 + 15 Gün)",
+    "bilgi": "Yetkili merci soruşturma izni kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 GÜN içinde verir. Zorunlu hallerde 15 GÜNÜ geçmemek üzere bir defa uzatılabilir (Toplam en fazla 45 gün)."
+  },
+  {
+    "id": 358,
+    "kategori": "Mevzuat",
+    "unite": "4483 Sayılı Kanun",
+    "baslik": "Soruşturma İzni Kararına İtiraz Süresi ve Merci",
+    "bilgi": "Soruşturma izni verilmesi veya verilmemesi kararına karşı tebliğden itibaren 10 GÜN içinde itiraz edilir. Vali ve Kaymakam kararlarına karşı BÖLGE İDARE MAHKEMESİNE itiraz edilir ve itirazlar en geç 3 AY içinde kesin karara bağlanır."
+  },
+  {
+    "id": 359,
+    "kategori": "Mevzuat",
+    "unite": "4483 Sayılı Kanun",
+    "baslik": "4483 Sayılı Kanunun Uygulanmadığı İstisna",
+    "bilgi": "Memurların görevleri sebebiyle işledikleri suçlarda 4483 sayılı Kanun uygulanır; ancak AĞIR CEZAYI GEREKTİREN SUÇÜSTÜ HALLERİ ile rüşvet, zimmet, irtikâp (3628 sayılı Kanun) suçlarında izin alınmadan doğrudan savcılık soruşturma yapar."
+  },
+  {
+    "id": 360,
+    "kategori": "Mevzuat",
+    "unite": "4688 Sayılı Kanun",
+    "baslik": "Okul Yöneticilerinin Sendika Üyeliği Sınırı (100 Personel)",
+    "bilgi": "4688 sayılı Kanun'un 15. maddesine göre 100 ve daha fazla kamu görevlisinin çalıştığı kurumların en üst amirleri ve yardımcıları sendika üyesi OLAMAZ. 100'den az personeli olan okul müdür ve yardımcıları sendika üyesi olabilir."
+  },
+  {
+    "id": 361,
+    "kategori": "Mevzuat",
+    "unite": "4688 Sayılı Kanun",
+    "baslik": "Sendika ve Konfederasyon Kuruluş Sayıları",
+    "bilgi": "Bir sendikanın kurulabilmesi için o hizmet kolunda en az 400 kamu görevlisi; konfederasyon kurulabilmesi için ise farklı hizmet kollarında en az 5 sendikanın bir araya gelmesi şarttır (Toplam 11 hizmet kolu vardır)."
+  },
+  {
+    "id": 362,
+    "kategori": "Mevzuat",
+    "unite": "4688 Sayılı Kanun",
+    "baslik": "Sendika Üyeliğinden Çekilme Süresi (30 Gün)",
+    "bilgi": "Kamu görevlisi üyelikten çekilme bildirimini kurumuna verir. Çekilme, kamu işverenine başvurma tarihinden başlayarak 30 GÜN sonra geçerli olur."
+  },
+  {
+    "id": 363,
+    "kategori": "Mevzuat",
+    "unite": "4688 Sayılı Kanun",
+    "baslik": "İşyeri Sendika Temsilcisi Sayıları",
+    "bilgi": "Kamu görevlisi sayısı 200'e kadar ise: 1 | 201-600 arası: 2 | 601-1000 arası: 3 | 1001-2000 arası: 4 | 2000'den fazla ise en çok 5 işyeri sendika temsilcisi seçilebilir."
+  },
+  {
+    "id": 364,
+    "kategori": "Mevzuat",
+    "unite": "4688 Sayılı Kanun",
+    "baslik": "Toplu Sözleşme Görüşme Zamanı",
+    "bilgi": "Toplu sözleşme görüşmeleri son rakamı tek olan yıllarda (2 yılda bir) AĞUSTOS ayının ilk iş günü başlar ve en geç Ağustos ayının son iş günü tamamlanır."
+  }
 
 ]
