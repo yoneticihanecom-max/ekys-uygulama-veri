@@ -1,8 +1,101 @@
 [
   {
-    "id": 1,
+    "id": 501,
     "kategori": "Değerler Eğitimi",
-    "baslik": "Kök Değerler",
-    "bilgi": "MEB müfredatında yer alan 10 kök değer: Adalet, dostluk, dürüstlük, öz denetim, sabır, saygı, sevgi, sorumluluk, vatanseverlik ve yardımseverliktir."
+    "unite": "Değer Sınıflandırmaları",
+    "baslik": "Rokeach'ın Değer Ayrımı (18 + 18)",
+    "bilgi": "Milton Rokeach değerleri ikiye ayırır: 1. AMAÇ DEĞERLER (18 adet - yaşamın nihai hedefleri: özgürlük, barış, bilgelik) ve 2. ARAÇ DEĞERLER (18 adet - amaca götüren davranışlar: dürüst, sabırlı, yardımsever olmak)."
+  },
+  {
+    "id": 502,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Sınıflandırmaları",
+    "baslik": "Schwartz'ın Evrensel Değer Sayısı",
+    "bilgi": "Shalom Schwartz kültürler arası araştırmaları sonucunda 4 ana eksende toplanan toplam 10 EVRENSEL DEĞER TİPİ tanımlamıştır (Güç, Başarı, Hazcılık, Uyarılım, Özyönelim, Evrenselcilik, İyilikseverlik, Geleneksellik, Uyma, Güvenlik)."
+  },
+  {
+    "id": 503,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Sınıflandırmaları",
+    "baslik": "Spranger'in 6 Değer Tipi",
+    "bilgi": "Eduard Spranger kişilik ve değerleri 6 tipte sınıflandırır: Bilimsel (Kuramsal), Ekonomik, Estetik, Sosyal, Politik ve Dini değerler."
+  },
+  {
+    "id": 504,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Öğretimi Yaklaşımları",
+    "baslik": "Değer Belirginleştirme (Raths, Harmin, Simon)",
+    "bilgi": "Öğretmen öğrenciye neyin doğru olduğunu empoze etmez; öğrencinin kendi değerlerini özgürce seçmesine, ödüllendirmesine ve davranışa dönüştürmesine (3 aşama - 7 basamak) rehberlik eder."
+  },
+  {
+    "id": 505,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Öğretimi Yaklaşımları",
+    "baslik": "Değer Analizi Yaklaşımının Odağı",
+    "bilgi": "Değer analizinde duygulardan ziyade AKIL, MANTIK VE BİLİMSEL PROBLEM ÇÖZME basamakları kullanılarak değer ikilemleri kanıtlarla değerlendirilir."
+  },
+  {
+    "id": 506,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Öğretimi Yaklaşımları",
+    "baslik": "Eylem Öğrenme Yaklaşımı (Newmann)",
+    "bilgi": "Değerlerin sınıf duvarları içinde değil; öğrencilerin çevre projeleri, yardımlaşma kampanyaları ve toplum hizmeti gibi gerçek yaşam eylemlerine bizzat katılarak öğrenilmesini savunur."
+  },
+  {
+    "id": 507,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Öğretimi Yaklaşımları",
+    "baslik": "Lickona'nın Karakter Eğitimi 3 Boyutu",
+    "bilgi": "Thomas Lickona'ya göre iyi bir karakter üç temel unsurun birleşimidir: 1. Ahlaki Bilme (Zihin), 2. Ahlaki Duygu (Kalp/Vicdan), 3. Ahlaki Davranış (El/Eylem)."
+  },
+  {
+    "id": 508,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Ahlak Gelişimi Kuramları",
+    "baslik": "Piaget'de Niyet ve Sonuç Ayrımı",
+    "bilgi": "Piaget'ye göre 'Dışa Bağımlı Ahlak' (6-10 yaş) döneminde davranışın niyetine değil MADDİ SONUCUNA bakılır; 'Özerk Ahlak' (11+ yaş) döneminde ise davranışın arkasındaki NİYET esas alınır."
+  },
+  {
+    "id": 509,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Ahlak Gelişimi Kuramları",
+    "baslik": "Kohlberg Gelenek Öncesi 2 Evre",
+    "bilgi": "1. Evre (İtaat ve Ceza): Cezadan korktuğu için kurala uyar. 2. Evre (Saf Çıkarcı): 'Ben ona yardım edersem o da bana eder' (Karşılıklı çıkar) mantığıyla hareket eder."
+  },
+  {
+    "id": 510,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Ahlak Gelişimi Kuramları",
+    "baslik": "Kohlberg Geleneksel Düzey 2 Evre",
+    "bilgi": "3. Evre (İyi Çocuk Eğilimi): Başkaları tarafından sevilmek ve onaylanmak için davranır. 4. Evre (Kanun ve Düzen): Toplumsal düzen bozulmasın diye kurallara istisnasız uyar."
+  },
+  {
+    "id": 511,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Ahlak Gelişimi Kuramları",
+    "baslik": "Kohlberg Gelenek Sonrası 2 Evre",
+    "bilgi": "5. Evre (Sosyal Sözleşme): Yasalar insan hakları içindir, gerekirse demokratik yolla değiştirilir. 6. Evre (Evrensel Ahlak İlkeleri): İnsan onuru ve adalet tüm yasaların üstündedir."
+  },
+  {
+    "id": 512,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Okulda Değerler Eğitimi",
+    "baslik": "Örtük (Gizli) Programın Gücü",
+    "bilgi": "Öğretmenin sınıf içindeki adaletli tutumu, okul yöneticisinin nezaketi ve okul iklimi, ders kitaplarındaki yazılı kurallardan (resmî programdan) çok daha kalıcı değer kazandırır."
+  },
+  {
+    "id": 513,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Okulda Değerler Eğitimi",
+    "baslik": "10 Kök Değer ve Maarif Modeli Farkı",
+    "bilgi": "Önceki müfredatta 10 Kök Değer (Adalet, Dostluk, Dürüstlük, Öz Denetim, Sabır, Saygı, Sevgi, Sorumluluk, Vatanseverlik, Yardımseverlik) varken; Maarif Modeli'nde 3 Çatı Değer + 16 Değer = 19 değer yer alır."
+  },
+  {
+    "id": 514,
+    "kategori": "Değerler Eğitimi",
+    "unite": "Değer Öğretimi Yaklaşımları",
+    "baslik": "Telkin Yaklaşımının En Büyük Eleştirisi",
+    "bilgi": "Değer telkini (doğrudan öğretim) yaklaşımı, değerleri sorgulamadan kabul ettirmeye çalıştığı ve öğrenciyi pasifleştirdiği için çağdaş eğitimcilerce eleştirilir."
   }
 ]
+
