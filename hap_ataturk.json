@@ -83,4 +83,103 @@
     "baslik": "Mudanya Ateşkes Antlaşması ile Kurtarılan Yerler",
     "bilgi": "11 Ekim 1922 Mudanya Ateşkes Antlaşması ile İSTANBUL, BOĞAZLAR ve DOĞU TRAKYA tek kurşun atılmadan (diplomasi yoluyla) kurtarılmıştır."
   }
+    ,{
+    "id": 413,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "3 Mart 1924 Tarihli 4 Büyük Kanun",
+    "bilgi": "3 Mart 1924'te aynı günde kabul edilen 4 devrim kanunu: 1. Halifeliğin kaldırılması, 2. Tevhid-i Tedrisat Kanunu, 3. Şer'iye ve Evkaf Vekâletinin kaldırılması, 4. Erkân-ı Harbiye-i Umumiye Vekâletinin kaldırılması (ordunun siyasetten ayrılması)."
+  },
+  {
+    "id": 414,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Türk Medeni Kanunu'nda Olmayan Hak",
+    "bilgi": "1926 Türk Medeni Kanunu ile kadınlara evlenme, boşanma, miras ve şahitlikte tam eşitlik sağlandı; ANCAK SİYASİ HAKLAR (seçme ve seçilme) Medeni Kanun'da yer almaz, 1930-1934 yıllarında verilmiştir."
+  },
+  {
+    "id": 415,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Türk Kadınlarına Siyasi Haklar (Şifre: 0-3-4 / B-M-V)",
+    "bilgi": "1930'da Belediye seçimlerine katılma, 1933'te Muhtar seçilme ve 5 Aralık 1934'te Milletvekili seçme ve seçilme hakkı tanındı (Birçok Avrupa ülkesinden önce)."
+  },
+  {
+    "id": 416,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Kabotaj Kanunu ve Milliyetçilik (1 Temmuz 1926)",
+    "bilgi": "Türk karasularında yolcu ve yük taşıma, liman işletme hakkının yalnızca Türk vatandaşlarına ve gemilerine verilmesi doğrudan MİLLİYETÇİLİK ilkesiyle ilgilidir."
+  },
+  {
+    "id": 417,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Aşar Vergisinin Kaldırılması ve Halkçılık",
+    "bilgi": "17 Şubat 1925'te köylüden alınan ağır ürün vergisi olan Aşar'ın kaldırılması, toplumsal eşitsizliği giderip köylüyü rahatlattığı için HALKÇILIK ilkesiyle ilgilidir."
+  },
+  {
+    "id": 418,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Atatürk İlkeleri Anayasaya Ne Zaman Girdi?",
+    "bilgi": "Atatürk'ün 6 temel ilkesi (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik, İnkılapçılık) 5 Şubat 1937 tarihinde yapılan değişiklikle 1924 ANAYASASI'na girmiştir."
+  },
+  {
+    "id": 419,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Balkan Antantı Üyeleri (Şifre: TaYYaR)",
+    "bilgi": "9 Şubat 1934'te batı sınırlarımızı güvence altına almak için imzalanan Balkan Antantı üyeleri: Türkiye, Yunanistan, Yugoslavya ve Romanya'dır (Bulgaristan revizyonist olduğu için katılmadı)."
+  },
+  {
+    "id": 420,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Sadabat Paktı Üyeleri (8 Temmuz 1937)",
+    "bilgi": "Doğu sınırlarımızı güvence altına almak amacıyla Tahran'da imzalanan Sadabat Paktı üyeleri: Türkiye, İran, Irak ve Afganistan'dır (Suriye Hatay sorunu nedeniyle katılmadı)."
+  },
+  {
+    "id": 421,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)",
+    "bilgi": "Lozan'da kurulan uluslararası Boğazlar Komisyonu kaldırıldı, Boğazların tam egemenliği ve asker bulundurma hakkı Türkiye'ye devredildi."
+  },
+  {
+    "id": 422,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Lozan'da Mübadele Dışı Tutulan Yerler",
+    "bilgi": "Türk-Yunan Nüfus Mübadelesinde İSTANBUL'daki Rumlar ile BATI TRAKYA'daki Türkler yerleşik (Etabli) kabul edilerek mübadele dışında bırakılmıştır."
+  },
+  {
+    "id": 423,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Çok Partili Hayata Geçiş Denemeleri",
+    "bilgi": "İlk muhalefet partisi: Terakkiperver Cumhuriyet Fırkası (1924 - Kazım Karabekir). İkinci muhalefet partisi: Serbest Cumhuriyet Fırkası (1930 - Ali Fethi Okyar)."
+  },
+  {
+    "id": 424,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "İnkılapçılık İlkesinin Temel Özelliği",
+    "bilgi": "İnkılapçılık; yapılan yenilikleri dondurmayı değil, aklın ve bilimin rehberliğinde sürekli gelişmeyi, dinamizmi ve çağdaşlaşmayı ifade eder."
+  },
+  {
+    "id": 425,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Laiklik İlkesinin Bütünleyici İlkeleri",
+    "bilgi": "Atatürk'ün Laiklik ilkesini doğrudan tamamlayan ve güçlendiren iki bütünleyici ilke: AKILCILIK ve BİLİMSELLİK'tir."
+  },
+  {
+    "id": 426,
+    "kategori": "Atatürk İlkeleri",
+    "unite": "Atatürk İnkılapları ve İlkeler",
+    "baslik": "Hatay Devleti'nin İlk Cumhurbaşkanı",
+    "bilgi": "1938'de bağımsızlığını ilan eden Hatay Cumhuriyeti'nin ilk ve tek Cumhurbaşkanı TAYFUR SÖKMEN, Başbakanı ise Abdurrahman Melek'tir. 1939'da anavatana katıldı."
+  }
+
 ]
