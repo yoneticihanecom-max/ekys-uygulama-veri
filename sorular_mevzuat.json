@@ -1147,7 +1147,148 @@
     "dogru_cevap": "B",
     "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, ilçe idare şube başkanlarına doğrudan uyarma ve kınama cezası verebilir; daha ağır cezalar için valiye teklifte bulunur."
   }
+    ,{
+    "id": 3083,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organı olan Talim ve Terbiye Kurulu kaç kişiden oluşur ve üyelerinin görev süresi kaç yıldır?",
+    "sik_a": "Başkan ve 8 üye - 3 yıl",
+    "sik_b": "Başkan ve 10 üye - 4 yıl",
+    "sik_c": "Başkan ve 12 üye - 4 yıl",
+    "sik_d": "Başkan ve 10 üye - 5 yıl",
+    "sik_e": "Başkan ve 14 üye - 4 yıl",
+    "dogru_cevap": "B",
+    "aciklama": "1 Sayılı CBK Madde 324'e göre Talim ve Terbiye Kurulu Başkan ve 10 üyeden (toplam 11 kişi) oluşur ve görev süreleri 4 yıldır."
+  },
+  {
+    "id": 3084,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının en yüksek danışma kurulu aşağıdakilerden hangisidir?",
+    "sik_a": "Talim ve Terbiye Kurulu",
+    "sik_b": "Millî Eğitim Şûrası",
+    "sik_c": "Teftiş Kurulu Başkanlığı",
+    "sik_d": "Strateji Geliştirme Başkanlığı",
+    "sik_e": "Yüksek Disiplin Kurulu",
+    "dogru_cevap": "B",
+    "aciklama": "1 Sayılı CBK Madde 325'e göre Millî Eğitim Şûrası Bakanlığın en yüksek danışma kuruludur ve tavsiye niteliğinde kararlar alır."
+  },
+  {
+    "id": 3085,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre eğitim kurumu müdür yardımcıları kimin inhası, kimin teklifi ve kimin onayı ile görevlendirilir?",
+    "sik_a": "Okul müdürünün inhası - İl millî eğitim müdürünün teklifi - Valinin onayı",
+    "sik_b": "İlçe millî eğitim müdürünün inhası - Kaymakamın teklifi - Bakanın onayı",
+    "sik_c": "Zümre başkanının inhası - Okul müdürünün teklifi - Kaymakamın onayı",
+    "sik_d": "Okul müdürünün inhası - Personel Genel Müdürünün teklifi - Bakanın onayı",
+    "sik_e": "İlçe millî eğitim müdürünün inhası - Valinin teklifi - Cumhurbaşkanının onayı",
+    "dogru_cevap": "A",
+    "aciklama": "1 Sayılı CBK Madde 328'e göre müdür başyardımcısı ve yardımcıları okul veya kurum müdürünün inhası ve il millî eğitim müdürünün teklifi üzerine Vali tarafından 4 yıl için görevlendirilir."
+  },
+  {
+    "id": 3086,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre Millî Eğitim Akademisinde verilen hazırlık eğitiminin süresi kural olarak kaç dönemdir ve bir dersten başarılı sayılmak için en az kaç puan almak gerekir?",
+    "sik_a": "2 dönem - 50 puan",
+    "sik_b": "3 dönem - 70 puan",
+    "sik_c": "4 dönem - 60 puan",
+    "sik_d": "4 dönem - 70 puan",
+    "sik_e": "2 dönem - 60 puan",
+    "dogru_cevap": "C",
+    "aciklama": "7528 sayılı Kanun'a göre hazırlık eğitiminin süresi 4 dönemdir (ilgili yükseköğretim bölümlerinden mezun olanlar için 3 dönem) ve her dersten 100 üzerinden en az 60 puan alanlar başarılı sayılır."
+  },
+  {
+    "id": 3087,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre uzman öğretmen unvanını alabilmek için öğretmenlikte en az kaç yıl hizmet süresini tamamlamış olmak gerekir?",
+    "sik_a": "5 yıl",
+    "sik_b": "7 yıl",
+    "sik_c": "8 yıl",
+    "sik_d": "10 yıl",
+    "sik_e": "12 yıl",
+    "dogru_cevap": "D",
+    "aciklama": "7528 sayılı Kanun'un 20. maddesine göre uzman öğretmenlik için öğretmenlikte en az 10 yıl hizmeti bulunmak, kademe ilerlemesinin durdurulması cezası almamış olmak ve Akademi eğitimini tamamlamak şarttır."
+  },
+  {
+    "id": 3088,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre eğitim kurumu müdürü veya müdür yardımcısı olarak ilk defa görevlendirilecek adayların Millî Eğitim Akademisi Yönetici Yetiştirme Programı sonunda yapılan yazılı sınavdan en az kaç puan almaları şarttır?",
+    "sik_a": "50",
+    "sik_b": "60",
+    "sik_c": "65",
+    "sik_d": "70",
+    "sik_e": "75",
+    "dogru_cevap": "B",
+    "aciklama": "7528 sayılı Kanun'un 21. maddesine göre ilk defa yönetici olarak görevlendirileceklerin Yönetici Yetiştirme Programı sonunda yapılan yazılı sınavda 60 ve üzeri puan almaları gerekir."
+  },
+  {
+    "id": 3089,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre resmî veya özel eğitim kurumlarında görev yapan yönetici ve öğretmenlere karşı görevleri sebebiyle işlenen kasten yaralama, tehdit ve hakaret suçlarında uygulanacak cezai yaptırımlarla ilgili aşağıdakilerden hangisi doğrudur?",
+    "sik_a": "Tayin edilecek cezalar yarı oranında artırılır ve verilen hapis cezalarının ertelenmesi hükümleri uygulanmaz.",
+    "sik_b": "Tayin edilecek cezalar 1/3 oranında artırılır ancak ilk suçta ertelenebilir.",
+    "sik_c": "Yalnızca resmî okul öğretmenleri bu koruma kapsamındadır, özel okul öğretmenleri kapsam dışıdır.",
+    "sik_d": "Sadece adli para cezasına hükmedilir.",
+    "sik_e": "Şikâyet geri çekilirse kamu davası kendiliğinden düşer.",
+    "dogru_cevap": "A",
+    "aciklama": "7528 sayılı Kanun'un 33. maddesine göre resmî ve özel eğitim kurumu yönetici ve öğretmenlerine görevleri sebebiyle işlenen bu suçlarda cezalar yarı oranında artırılır ve hapis cezaları ertelenmez."
+  },
+  {
+    "id": 3090,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'nun 24. maddesine göre öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenmiş usuller dışında paylaşan öğretmenlere hangi disiplin cezası verilir?",
+    "sik_a": "Uyarma",
+    "sik_b": "Kınama",
+    "sik_c": "Aylıktan kesme",
+    "sik_d": "Kademe ilerlemesinin durdurulması",
+    "sik_e": "Devlet memurluğundan çıkarma",
+    "dogru_cevap": "B",
+    "aciklama": "7528 sayılı Kanun m.24'e göre öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri mevzuata aykırı paylaşanlara kınama cezası verilir."
+  },
+  {
+    "id": 3091,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "7528 sayılı Öğretmenlik Meslek Kanunu'na göre Millî Eğitim Akademisindeki hazırlık eğitimini tamamlayarak sözleşmeli öğretmen olarak atananlar, kaç yıllık çalışma süresini tamamladıklarında talepleri halinde öğretmen kadrolarına atanırlar?",
+    "sik_a": "1 yıl",
+    "sik_b": "2 yıl",
+    "sik_c": "3 yıl",
+    "sik_d": "4 yıl",
+    "sik_e": "5 yıl",
+    "dogru_cevap": "C",
+    "aciklama": "7528 sayılı Kanun m.16'ya göre sözleşmeli öğretmenler 3 yıllık çalışma süresini tamamlamaları kaydıyla talepleri halinde bulundukları yerde öğretmen kadrolarına atanırlar ve 1 yıl daha aynı yerde görev yaparlar (3+1 yıl)."
+  },
+  {
+    "id": 3092,
+    "kategori": "Mevzuat",
+    "test_no": 9,
+    "test_adi": "Test 9 - 1 Sayılı CBK ve 7528 Sayılı ÖMK",
+    "soru": "Aşağıdakilerden hangisi 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nde yer alan Millî Eğitim Bakanlığı merkez teşkilatı hizmet birimlerinden biri değildir?",
+    "sik_a": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+    "sik_b": "Din Öğretimi Genel Müdürlüğü",
+    "sik_c": "Hayat Boyu Öğrenme Genel Müdürlüğü",
+    "sik_d": "Yükseköğretim Denetleme Kurulu Başkanlığı",
+    "sik_e": "Özel Öğretim Kurumları Genel Müdürlüğü",
+    "dogru_cevap": "D",
+    "aciklama": "Yükseköğretim Denetleme Kurulu Başkanlığı MEB'in değil, Yükseköğretim Kurulu (YÖK) bünyesindeki bir organdır."
+  }
 ]
+
 
 
 
