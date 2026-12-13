@@ -1,1 +1,101 @@
-[]
+[
+  {
+    "id": 601,
+    "kategori": "Etik",
+    "unite": "Etik Kuramları",
+    "baslik": "Etik ve Ahlak Arasındaki Temel Fark",
+    "bilgi": "ETİK evrensel ilkelere dayanan ve genellikle yazılı olan mesleki/felsefi kurallar bütünüdür; AHLAK ise toplumdan topluma ve zamana göre değişen yazısız yerel değer yargılarıdır."
+  },
+  {
+    "id": 602,
+    "kategori": "Etik",
+    "unite": "Etik Kuramları",
+    "baslik": "Deontolojik (Ödev) Etiği (Immanuel Kant)",
+    "bilgi": "Kant'ın Deontolojik Etiğine göre bir eylemin ahlaki değeri doğurduğu SONUÇLARA değil, eylemin arkasındaki NİYETE ve evrensel ödev ilkelerine uygunluğuna bağlıdır."
+  },
+  {
+    "id": 603,
+    "kategori": "Etik",
+    "unite": "Etik Kuramları",
+    "baslik": "Teleolojik (Faydacı) Etik (Bentham & Mill)",
+    "bilgi": "Faydacı etiğe göre bir eylemin doğruluğu ortaya çıkardığı SONUCA göre ölçülür: 'En çok sayıda insana en büyük mutluluğu/faydayı sağlayan eylem en doğru eylemdir.'"
+  },
+  {
+    "id": 604,
+    "kategori": "Etik",
+    "unite": "Etik Kuramları",
+    "baslik": "Aristoteles ve Altın Orta Kuralı",
+    "bilgi": "Erdem Etiğinin kurucusu Aristoteles'e göre her erdem iki aşırı ucun ortasıdır (Altın Orta). Örneğin Cömertlik, cimrilik ile savurganlık arasındaki dengedir."
+  },
+  {
+    "id": 605,
+    "kategori": "Etik",
+    "unite": "Kamu Etik Mevzuatı",
+    "baslik": "Kamu Görevlileri Etik Kurulu Yapısı (5176 Sayılı Kanun)",
+    "bilgi": "Kurul Cumhurbaşkanı tarafından seçilen 11 ÜYEDEN oluşur, görev süresi 4 YILDIR. En az 6 üye ile toplanır ve en az 6 oyla karar verir."
+  },
+  {
+    "id": 606,
+    "kategori": "Etik",
+    "unite": "Kamu Etik Mevzuatı",
+    "baslik": "5176 Sayılı Kanun Kapsamı Dışındaki Görevliler",
+    "bilgi": "Cumhurbaşkanı, TBMM üyeleri, Bakanlar, TSK mensupları, Yargı mensupları ve Üniversiteler (akademik personel) Kamu Görevlileri Etik Kurulu kapsamı DIŞINDADIR."
+  },
+  {
+    "id": 607,
+    "kategori": "Etik",
+    "unite": "Kamu Etik Mevzuatı",
+    "baslik": "Etik Kuruluna Başvuru ve İnceleme Süreleri",
+    "bilgi": "Etik ilkelere aykırı davranışın gerçekleştiği tarihten itibaren 2 YIL içinde başvuru yapılmalıdır. Kurul incelemesini en geç 3 AY içinde sonuçlandırır."
+  },
+  {
+    "id": 608,
+    "kategori": "Etik",
+    "unite": "Kamu Etik Mevzuatı",
+    "baslik": "Hediye Alma Yasağı Kapsamı Dışındaki İstisnalar",
+    "bilgi": "Kamu görevlilerinin hediye alması yasaktır; ancak kitap, dergi, makale, kaset, takvim, CD veya benzeri nitelikte olanlar ile sembolik değeri bulunan ödüller ve hatıralar istisnadır."
+  },
+  {
+    "id": 609,
+    "kategori": "Etik",
+    "unite": "Eğitimde Mesleki Etik",
+    "baslik": "Öğretmenler Günü Hediye Kuralı",
+    "bilgi": "MEB Eğitimciler İçin Mesleki Etik İlkeler Genelgesi'ne göre öğretmenler Öğretmenler Günü dâhil maddi değeri olan hiçbir hediyeyi kabul edemez; ancak öğrenci veya velinin el emeğiyle yaptığı sembolik hatıralar kabul edilebilir."
+  },
+  {
+    "id": 610,
+    "kategori": "Etik",
+    "unite": "Eğitimde Mesleki Etik",
+    "baslik": "Öğretmenin Özel Ders Verme Yasağı",
+    "bilgi": "Mesleki etik ilkeler ve 5580 sayılı Kanun gereği bir öğretmen kendi okulundaki veya sınıfındaki öğrencilerine ücret karşılığı özel ders veremez."
+  },
+  {
+    "id": 611,
+    "kategori": "Etik",
+    "unite": "Etik Dışı Davranışlar",
+    "baslik": "Nepotizm ve Kronizm Farkı",
+    "bilgi": "NEPOTİZM eş, dost ve akrabaların kayırılmasıdır (Akraba kayırmacılığı). KRONİZM ise aynı okuldan mezun olanların, hemşehrilerin veya yakın arkadaş çevresinin kayırılmasıdır."
+  },
+  {
+    "id": 612,
+    "kategori": "Etik",
+    "unite": "Etik Dışı Davranışlar",
+    "baslik": "Zimmet ve İhtilas Farkı",
+    "bilgi": "Kamu görevlisinin görev gereği elinde bulunan parayı veya malı doğrudan kendi zimmetine geçirmesi BASİT ZİMMET; bunu sahte evrak ve hileli kayıtlarla gizleyerek yapması ise İHTİLAS (Nitelikli Zimmet)'tir."
+  },
+  {
+    "id": 613,
+    "kategori": "Etik",
+    "unite": "Etik Dışı Davranışlar",
+    "baslik": "Yıldırma (Mobbing) Sayılma Ölçütü",
+    "bilgi": "İşyerinde yaşanan her tartışma mobbing değildir. Bir davranışın mobbing sayılabilmesi için SİSTEMATİK, KASITLI ve SÜREKLİ (genellikle en az 6 ay boyunca haftada en az bir kez tekrarlanan) psikolojik taciz olması gerekir."
+  },
+  {
+    "id": 614,
+    "kategori": "Etik",
+    "unite": "Kamu Etik Mevzuatı",
+    "baslik": "Okul Yöneticileri ve Öğretmenlerin Etik İnceleme Merci",
+    "bilgi": "5176 sayılı Kanun gereği Kamu Görevlileri Etik Kurulu en az Genel Müdür ve eşiti düzeyindekileri inceler; okul müdürü, müdür yardımcısı ve öğretmenler hakkındaki etik başvuruları ilgili kurumun DİSİPLİN KURULLARINCA incelenir."
+  }
+]
+
