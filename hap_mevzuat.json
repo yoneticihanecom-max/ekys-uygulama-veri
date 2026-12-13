@@ -447,5 +447,89 @@
     "baslik": "Toplu Sözleşme Görüşme Zamanı",
     "bilgi": "Toplu sözleşme görüşmeleri son rakamı tek olan yıllarda (2 yılda bir) AĞUSTOS ayının ilk iş günü başlar ve en geç Ağustos ayının son iş günü tamamlanır."
   }
+  ,{
+    "id": 365,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Merkezî Yönetim Bütçe Teklifi Süresi (75 Gün)",
+    "bilgi": "5018 sayılı Kanun'un 18. maddesine göre Merkezî Yönetim Bütçe Kanunu teklifi, malî yılbaşından (1 Ocak) en az 75 GÜN önce Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur."
+  },
+  {
+    "id": 366,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Harcama Yetkilisi ve Muhasebe Yetkilisi Ayrımı",
+    "bilgi": "Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi HARCAMA YETKİLİSİDİR (Okullarda Okul Müdürü). Görevler ayrılığı ilkesi gereği harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez."
+  },
+  {
+    "id": 367,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Kamu Zararı Zamanaşımı Süresi (10 Yıl)",
+    "bilgi": "5018 sayılı Kanun'un 74. maddesine göre kamu zararının meydana geldiği tarihi izleyen malî yılın başından başlamak üzere 10. yılın sonuna kadar tespit ve tahsil edilemeyen kamu zararları zamanaşımına uğrar."
+  },
+  {
+    "id": 368,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Bakanlıklarda Üst Yönetici Kimdir?",
+    "bilgi": "5018 sayılı Kanun'un 11. maddesine göre bakanlıklarda üst yönetici BAKANDIR (İl özel idarelerinde vali, belediyelerde belediye başkanıdır). Üst yöneticiler harcama yetkilisi değildir; malî kontrol sisteminden sorumludurlar."
+  },
+  {
+    "id": 369,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Özel Bütçeli İdare Örnekleri",
+    "bilgi": "Millî Eğitim Bakanlığı 'Genel Bütçeli' bir idare iken; Üniversiteler, YÖK, ÖSYM ve TÜBİTAK 'Özel Bütçeli İdareler' cetvelinde (II Sayılı Cetvel) yer alır."
+  },
+  {
+    "id": 370,
+    "kategori": "Mevzuat",
+    "unite": "5018 Sayılı Kanun",
+    "baslik": "Ödenek Üstü Harcama Cezası",
+    "bilgi": "5018 sayılı Kanun'un 70. maddesine göre kamu zararı oluşturmamakla birlikte bütçelere, ayrıntılı harcama programlarına aykırı olarak veya ödenek gönderme belgelerindeki ödenekleri aşan harcama talimatı veren harcama yetkililerine, her türlü aylık, ödenek, zam ve tazminat dahil yapılan bir aylık net ödemeler toplamının 2 KATINA kadar para cezası verilir."
+  },
+  {
+    "id": 371,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "Vali ve Kaymakam Sıfat Farkı (Çok Sorulur!)",
+    "bilgi": "5442 sayılı İl İdaresi Kanunu'na göre VALİ ilde 'Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası' iken; KAYMAKAM ilçede yalnızca 'Cumhurbaşkanının idari yürütme vasıtası'dır (Temsilci sıfatı yoktur!)."
+  },
+  {
+    "id": 372,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "İl ve İlçe Kurulması vs. Sınır Değişikliği",
+    "bilgi": "İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi KANUN ile; il ve ilçe sınırlarının değiştirilmesi veya bir köyün başka bir ilçeye bağlanması CUMHURBAŞKANI ONAYI ile yapılır."
+  },
+  {
+    "id": 373,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "Valinin Giriş-Çıkış Sınırlama Yetkisi (15 Gün)",
+    "bilgi": "5442 sayılı Kanun m.11/C'ye göre vali, kamu düzeni veya güvenliğinin bozulduğu hallerde 15 GÜNÜ geçmemek üzere ildeki belirli yerlere girişi ve çıkışı kamu düzenini bozabileceği şüphesi bulunan kişiler için sınırlayabilir."
+  },
+  {
+    "id": 374,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "Kaymakamın Denetim Dışındaki Daireler",
+    "bilgi": "İlçedeki bütün Devlet daireleri kaymakamın emri ve denetimi altındadır; ancak ADLİ VE ASKERÎ TEŞKİLAT (Mahkemeler, Savcılık, Askerlik Şubesi/Garnizon) kaymakamın denetimi dışındadır."
+  },
+  {
+    "id": 375,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "Cumhuriyet Bayramı Törenleri Başkanı",
+    "bilgi": "5442 sayılı Kanun'un 9. maddesine göre ilde Cumhuriyet Bayramında yapılacak resmî törenlere VALİ başkanlık yapar ve tebrikleri kabul eder (İlçelerde ise kaymakam başkanlık yapar)."
+  },
+  {
+    "id": 376,
+    "kategori": "Mevzuat",
+    "unite": "5442 Sayılı Kanun",
+    "baslik": "Kaymakamın Doğrudan Verebileceği Disiplin Cezaları",
+    "bilgi": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, ilçe idare şube başkanlarına (örneğin İlçe Millî Eğitim Müdürüne) doğrudan UYARMA ve KINAMA cezası verebilir; daha ağır cezalar için valiye teklifte bulunur."
+  }
 
 ]
