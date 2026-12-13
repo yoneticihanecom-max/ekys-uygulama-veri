@@ -1,1 +1,45 @@
-[]
+[
+  {
+    "id": 1,
+    "ders": "Değerler Eğitimi",
+    "unite": "Değer Kavramı ve Sınıflandırmalar",
+    "baslik": "1. Değer Kavramı, Özellikleri ve İşlevleri",
+    "ozet": "📌 DEĞER NEDİR?\n• Değer; bir toplumun veya bireyin neyin iyi, doğru, güzel, arzu edilir ya da kötü, yanlış ve istenmeyen olduğunu belirlemesine yarayan, davranışlara yön veren temel ölçüt ve inanç sistemidir.\n• Değerlerin Temel Özellikleri:\n  1. Değerler öğrenilir; doğuştan getirilmez, toplumsallaşma ve eğitim yoluyla kazanılır.\n  2. Duyuşsal boyutları güçlüdür; duygularla iç içedir.\n  3. Bireyin tercihlerini, tutumlarını ve davranışlarını yönlendirir.\n  4. Göreceli olarak kalıcı ve süreklidir ancak zamanla ve toplumsal değişimlerle dönüşebilir.\n  5. Hiyerarşik bir düzen içindedir; her bireyin veya kültürün değer öncelik sırası farklıdır.\n\n📌 DEĞERLERİN BİREYSEL VE TOPLUMSAL İŞLEVLERİ\n• Toplumsal dayanışma, birlik ve bütünlüğü sağlar.\n• Bireylere rol modeller sunar ve sosyal kontrol mekanizması oluşturur.\n• Ortak bir kimlik ve kültür aktarımı sağlar.\n• Bireyin vicdan gelişimini ve içsel öz denetimini güçlendirir."
+  },
+  {
+    "id": 2,
+    "ders": "Değerler Eğitimi",
+    "unite": "Değer Kavramı ve Sınıflandırmalar",
+    "baslik": "2. Bilimsel Değer Sınıflandırmaları (Rokeach, Schwartz, Spranger)",
+    "ozet": "📌 1. MILTON ROKEACH'IN DEĞER SINIFLANDIRMASI (2 ANA GRUP)\n• Amaç (Temel) Değerler (18 Değer): Yaşamın nihai hedeflerini ifade eder (Örn: Özgürlük, eşitlik, barış içinde bir dünya, iç huzur, bilgelik, gerçek dostluk, aile güvenliği).\n• Araç Değerler (18 Değer): Amaç değerlere ulaşmak için kullanılan davranış biçimleridir (Örn: Dürüst olmak, sorumluluk sahibi olmak, sabırlı olmak, yardımsever olmak, affedici olmak).\n\n📌 2. SHALOM SCHWARTZ'IN DEĞER KURAMI (10 EVRENSEL DEĞER ALANI)\nSchwartz değerleri 4 ana eksende ve 10 evrensel değer tipinde toplar:\n• Yeniliğe Açıklık: Özyönelim (bağımsız düşünce), Uyarılım (heyecan ve yenilik arayışı), Hazcılık.\n• Muhafazakârlık: Güvenlik, Uyma (kurallara ve beklentilere uyum), Geleneksellik.\n• Özgenişletim (Bireysel Çıkar): Güç (statü ve otorite), Başarı.\n• Özaşkınlık (Toplumsal Yarar): Evrenselcilik (tüm insanlara ve doğaya hoşgörü/adalet), İyilikseverlik.\n\n📌 3. EDUARD SPRANGER'İN 6 DEĞER TİPİ\n1. Bilimsel (Kuramsal) Değer: Gerçeği arama, mantık ve eleştirel düşünme.\n2. Ekonomik Değer: Yararlılık, pratiklik ve maddi kazanç.\n3. Estetik Değer: Güzellik, uyum, sanat ve zarafet.\n4. Sosyal Değer: İnsan sevgisi, yardımseverlik ve özveri.\n5. Politik (Siyasi) Değer: Güç, liderlik, otorite ve etki kurma.\n6. Dini Değer: Evrenin bütünlüğünü kavrama ve kutsal olana yönelme."
+  },
+  {
+    "id": 3,
+    "ders": "Değerler Eğitimi",
+    "unite": "Değerler Eğitimi Yaklaşımları",
+    "baslik": "3. Değer Öğretimi Yaklaşımları (Telkin, Belirginleştirme, Analiz)",
+    "ozet": "📌 1. DEĞER TELKİNİ (DOĞRUDAN ÖĞRETİM) YAKLAŞIMI\n• Geleneksel yaklaşımdır. Yetişkinlerin (öğretmen ve anne-babanın) doğru kabul ettiği değerleri öğrenciye doğrudan aktarması, model olması, pekiştirme ve ikna yoluyla benimsetmesidir.\n• Eleştirisi: Öğrenciyi pasif kıldığı ve eleştirel düşünmeyi sınırladığı gerekçesiyle eleştirilir.\n\n📌 2. DEĞER BELİRGİNLEŞTİRME (DEĞER AÇIKLAMA - RATHS, HARMIN, SIMON)\n• Öğretmen öğrenciye 'hangi değerin doğru olduğunu' söylemez; öğrencinin kendi duygu, düşünce ve tercihlerinin farkına varmasına rehberlik eder.\n• 3 Temel Aşama (7 Alt Basamak):\n  1. Seçme (Özgürce seçme, alternatifler arasından seçme, sonuçlarını düşünerek seçme).\n  2. Ödüllendirme / Değer Verme (Seçiminden mutlu olma ve bunu başkalarına açıkça ifade etme).\n  3. Davranışa Dönüştürme (Seçimine uygun davranma ve bunu yaşam tarzı haline getirme).\n\n📌 3. DEĞER ANALİZİ YAKLAŞIMI\n• Sosyal bilgiler ve fen konularındaki değer ikilemlerini bilimsel problem çözme basamaklarıyla (sorunu tanımlama, kanıt toplama, alternatiflerin sonuçlarını tartma) mantıksal olarak inceleme yöntemidir. Duygulardan ziyade AKIL VE MANTIK ön plandadır."
+  },
+  {
+    "id": 4,
+    "ders": "Değerler Eğitimi",
+    "unite": "Değerler Eğitimi Yaklaşımları",
+    "baslik": "4. Ahlaki Muhakeme, Eylem Öğrenme ve Karakter Eğitimi",
+    "ozet": "📌 4. AHLAKİ MUHAKEME (İKİLEM TARTIŞMALARI - KOHLBERG)\n• Öğrencilere gerçek yaşamdan alınan 'Ahlaki İkilemler' (Örn: Heinz İkilemi) sunularak sınıf içinde tartışma ortamı yaratılır.\n• Amaç doğru cevabı ezberletmek değil, öğrencinin ahlaki akıl yürütme düzeyini bir üst evreye taşımaktır.\n\n📌 5. EYLEM ÖĞRENME YAKLAŞIMI (NEWMANN)\n• Değerlerin sadece sınıf içinde konuşularak değil; öğrencilerin toplum hizmeti, sosyal sorumluluk projeleri, çevre temizliği, huzurevi ziyareti gibi gerçek toplumsal eylemlere bizzat katılarak öğrenilmesini savunur.\n\n📌 6. KARAKTER EĞİTİMİ (THOMAS LICKONA)\n• Karakter eğitimini 3 sacayağı üzerine kurar:\n  1. Ahlaki Bilme (Bilişsel boyut: Neyin doğru olduğunu bilme).\n  2. Ahlaki Duygu (Duyuşsal boyut: Vicdan, empati, öz saygı, iyiyi sevme).\n  3. Ahlaki Davranış (Eylem boyut: Yetkinlik, irade ve iyi alışkanlıklar)."
+  },
+  {
+    "id": 5,
+    "ders": "Değerler Eğitimi",
+    "unite": "Ahlak Gelişimi Kuramları",
+    "baslik": "5. Piaget ve Kohlberg'in Ahlak Gelişimi Kuramları",
+    "ozet": "📌 JEAN PIAGET'NİN AHLAK GELİŞİMİ DÖNEMLERİ\n• Ahlak Öncesi Dönem (0-5 Yaş): Kurallar bilinmez.\n• Dışa Bağımlı Ahlak / Ahlaki Gerçekçilik (6-10 Yaş): Kurallar değişmez ve mutlak kabul edilir. Davranışın niyetine değil, ortaya çıkan MADDİ SONUCUNA (zararın büyüklüğüne) bakılır.\n• Özerk Ahlak (11 Yaş ve Üzeri): Kuralların insanlar tarafından konulduğu ve değiştirilebileceği anlaşılır. Davranışın sonucundan ziyade NİYETİ önem kazanır.\n\n📌 LAWRENCE KOHLBERG'İN 3 DÜZEY 6 EVRELİ AHLAK KURAMI\n1. GELENEK ÖNCESİ DÜZEY (Birey Merkezlidir):\n   • 1. Evre (İtaat ve Ceza Eğilimi): Cezadan kaçınmak için kurallara uyulur.\n   • 2. Evre (Saf Çıkarcı / Araçsal İlişkiler): 'Kaz gelecek yerden tavuk esirgenmez' (Çıkar ve karşılıklılık esastır).\n2. GELENEKSEL DÜZEY (Toplum ve Grup Merkezlidir):\n   • 3. Evre (Kişilerarası Uyum / İyi Çocuk Eğilimi): Çevresindekilerin beğenisini kazanmak, 'iyi insan' olarak onaylanmak için davranılır.\n   • 4. Evre (Kanun ve Düzen Eğilimi): Toplumsal düzenin korunması için kanunlara ve kurallara koşulsuz uyulur.\n3. GELENEK SONRASI DÜZEY (Evrensel İlkeler Merkezlidir):\n   • 5. Evre (Sosyal Sözleşme Eğilimi): Kanunlar toplum yararı içindir; insan haklarına aykırı yasalar demokratik yollarla değiştirilmelidir.\n   • 6. Evre (Evrensel Ahlak İlkeleri): İnsan onuru, adalet ve eşitlik her şeyin üstündedir; gerekirse vicdan uğruna haksız kanunlara karşı çıkılır."
+  },
+  {
+    "id": 6,
+    "ders": "Değerler Eğitimi",
+    "unite": "Okulda Değerler Eğitimi Uygulamaları",
+    "baslik": "6. Okul Kültürü, Örtük Program ve MEB Kök Değerleri",
+    "ozet": "📌 ÖRTÜK (GİZLİ) PROGRAM VE DEĞERLER EĞİTİMİ\n• Değerler yalnızca ders kitaplarında yazılı olan resmî programla değil; okul yöneticisinin adaleti, öğretmenin öğrenciye saygısı, okulun fiziksel temizliği, törenler ve okul ikliminden oluşan 'Örtük Program' ile kazandırılır.\n• Rol Modellik (Sosyal Öğrenme - Bandura): Öğrenciler öğretmenlerin söylediklerinden çok yaptıklarını taklit ederek değer kazanır.\n\n📌 MEB MÜFREDATINDA YER ALAN KÖK DEĞERLER VE MAARİF MODELİ\n• 10 Kök Değer (Önceki Müfredat): Adalet, Dostluk, Dürüstlük, Öz Denetim, Sabır, Saygı, Sevgi, Sorumluluk, Vatanseverlik, Yardımseverlik.\n• Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi: 3 Çatı Değer (Adalet, Saygı, Sorumluluk) + 16 Değer = Toplam 19 Değer.\n\n📌 DEĞERLER EĞİTİMİNDE KULLANILAN ETKİLİ YÖNTEMLER\n• Biyografi ve Örnek Hayat Hikâyeleri, Atasözleri ve Deyimler, Drama ve Rol Oynama, Edebi Eserler (Masal, Fabl, Roman), Sosyal Sorumluluk Projeleri ve Okul-Aile İş Birliği."
+  }
+]
+
