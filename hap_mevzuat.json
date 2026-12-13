@@ -167,4 +167,117 @@
     "baslik": "Mesafe Şartının Aranmadığı İstisna",
     "bilgi": "Turizmin yoğun olduğu yörelerdeki okulların TATİL OLDUĞU DÖNEMLERDE, içkili yerler ve oyun salonları ile okullar arasındaki 100 metrelik mesafe şartı aranmaz."
   }
+    ,{
+    "id": 325,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Konusu Suç Teşkil Eden Emir (Madde 11)",
+    "bilgi": "Memur amirinden aldığı emri mevzuata aykırı görürse yerine getirmez ve bildirir; amir emrini YAZI İLE yenilerse memur emri yapar ancak sorumluluk emri verene aittir. KONUSU SUÇ TEŞKİL EDEN EMİR İSE HİÇBİR SURETLE YERİNE GETİRİLMEZ; yerine getiren sorumluluktan kurtulamaz."
+  },
+  {
+    "id": 326,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Mal Bildirimi Yenileme Zamanı (Madde 14)",
+    "bilgi": "Devlet memurları, kendileriyle eşlerine ve velayetleri altındaki çocuklarına ait taşınır ve taşınmaz malları bildirmek zorundadır. Genel mal bildirimi sonu (0) ve (5) ile biten yılların en geç ŞUBAT ayı sonuna kadar yenilenir."
+  },
+  {
+    "id": 327,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Adaylık Süresi ve İlişik Kesme (Madde 54-57)",
+    "bilgi": "Aday memurluk süresi 1 YILDAN AZ, 2 YILDAN ÇOK olamaz. Adaylık içinde başka kurumlara nakil yapılamaz. Aylıktan kesme veya kademe ilerlemesinin durdurulması cezası alan aday memurun ilişiği kesilir ve (sağlık hariç) 3 YIL memurluğa alınmaz."
+  },
+  {
+    "id": 328,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "İstifa (Çekilme) Sonrası Bekleme Süreleri",
+    "bilgi": "Usulüne uygun çekilenler: 6 AY | Usulsüz çekilenler: 1 YIL | Devir-teslim yapmadan ayrılanlar: 3 YIL geçmeden memurluğa dönemez. OHAL, seferberlik ve savaşta yerine atanacak gelmeden ayrılanlar HİÇBİR SURETTE bir daha memurluğa alınmaz."
+  },
+  {
+    "id": 329,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Müstafi (Çekilmiş) Sayılma Süresi (Madde 94)",
+    "bilgi": "İzinsiz veya kurumlarınca kabul edilen özrü olmaksızın görevinin terk edilmesi ve bu terkin KESİNTİSİZ 10 GÜN devam etmesi halinde, yazılı müracaat şartı aranmaksızın çekilme isteğinde bulunulmuş (müstafi) sayılır."
+  },
+  {
+    "id": 330,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Yıllık İzin Süreleri (Madde 102)",
+    "bilgi": "Devlet memurlarının yıllık izin süresi, hizmeti 1 yıldan 10 yıla kadar (10 yıl dâhil) olanlar için 20 GÜN, hizmeti 10 yıldan fazla olanlar için 30 GÜNDÜR. Öğretmenler yaz ve dinlenme tatillerinde izinli sayıldıklarından ayrıca yıllık izin verilmez."
+  },
+  {
+    "id": 331,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Analık ve Süt İzni Süreleri (Madde 104)",
+    "bilgi": "Kadın memura doğumdan önce 8, doğumdan sonra 8 olmak üzere toplam 16 HAFTA analık izni verilir (Çoğul gebelikte doğum öncesine 2 hafta eklenir). Süt izni: İlk 6 ayda günde 3 SAAT, ikinci 6 ayda günde 1,5 SAAT verilir."
+  },
+  {
+    "id": 332,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Babalık, Evlilik ve Ölüm İzinleri (Madde 104)",
+    "bilgi": "Memura; eşinin doğum yapması halinde 10 GÜN babalık izni; kendisinin veya çocuğunun evlenmesi ya da eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin ölümü hallerinde ise isteği üzerine 7 GÜN mazeret izni verilir."
+  },
+  {
+    "id": 333,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Refakat İzni Süresi (Madde 105)",
+    "bilgi": "Bakmakla yükümlü olduğu veya refakat etmediği takdirde hayatı tehlikeye girecek yakınlarının ağır kaza veya hastalığı halinde sağlık kurulu raporuyla 3 AYA kadar ücretli refakat izni verilir; gerekirse bu süre bir katına (toplam 6 aya) kadar uzatılır."
+  },
+  {
+    "id": 334,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Disiplin Cezası Vermeye Yetkili Merciler",
+    "bilgi": "Uyarma, kınama ve aylıktan kesme cezaları: DİSİPLİN AMİRLERİ tarafından | Kademe ilerlemesinin durdurulması: Disiplin kurulu kararı alındıktan sonra ATAMAYA YETKİLİ AMİR tarafından | Devlet memurluğundan çıkarma: YÜKSEK DİSİPLİN KURULU kararı ile verilir."
+  },
+  {
+    "id": 335,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Disiplin Savunma ve İtiraz Süreleri",
+    "bilgi": "Memura savunma hakkı tanınmadan disiplin cezası verilemez ve savunma süresi 7 GÜNDEN az olamaz. Disiplin cezalarına karşı kararın tebliğinden itibaren 7 GÜN içinde itiraz edilebilir; itiraz mercileri 30 GÜN içinde karar verir."
+  },
+  {
+    "id": 336,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Disiplin Soruşturması ve Ceza Zamanaşımı (Madde 127)",
+    "bilgi": "Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında 1 AY, memurluktan çıkarma cezasında 6 AY içinde soruşturmaya başlanmazsa zamanaşımına uğrar. Fiilin işlendiği tarihten itibaren 2 YIL içinde ceza verilmezse ceza verme yetkisi zamanaşımına uğrar."
+  },
+  {
+    "id": 337,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Disiplin Cezalarının Özlük Dosyasından Silinmesi",
+    "bilgi": "Uyarma ve kınama cezalarının uygulanmasından 5 SENE, diğer cezaların (aylıktan kesme ve kademe ilerlemesinin durdurulması) uygulanmasından 10 SENE sonra atamaya yetkili amire başvurularak özlük dosyasından silinmesi istenebilir."
+  },
+  {
+    "id": 338,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Görevden Uzaklaştırma Süresi ve Maaş Oranı",
+    "bilgi": "Görevden uzaklaştırma bir disiplin cezası değil ihtiyati tedbirdir. Bu sürede memura aylığının 2/3'Ü ödenir. Disiplin kovuşturması nedeniyle görevden uzaklaştırma EN ÇOK 3 AY devam edebilir."
+  },
+  {
+    "id": 339,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "Aylıksız İzin Süreleri (Madde 108)",
+    "bilgi": "Doğum yapan memura analık izni bitiminden itibaren isteği üzerine 24 AYA kadar; 5 hizmet yılını tamamlayan memurlara ise memuriyetleri boyunca en fazla 2 defada kullanılmak üzere toplam 1 YILA kadar aylıksız izin verilebilir."
+  },
+  {
+    "id": 340,
+    "kategori": "Mevzuat",
+    "unite": "657 Sayılı Kanun",
+    "baslik": "657 Sayılı Kanunun 3 Temel İlkesi (Madde 3)",
+    "bilgi": "Devlet memurluğu sisteminin üzerine kurulduğu üç temel ilke: SINIFLANDIRMA (12 hizmet sınıfı), KARİYER (sınıf içinde en yüksek derecelere ilerleme) ve LİYAKAT (göreve giriş ve yükselmede yeterlilik esası) ilkeleridir."
+  }
+
 ]
