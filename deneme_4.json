@@ -381,101 +381,104 @@
     "sik_e": "Briand-Kellogg Paktı",
     "dogru_cevap": "C",
     "aciklama": "Montrö Boğazlar Sözleşmesi ile Boğazların tam egemenliği ve asker bulundurma hakkı Türkiye'ye devredilmiştir."
-  },
-  {
+  } 
+    ,{
     "id": 33,
     "ders": "Değerler Eğitimi",
-    "soru": "Thomas Lickona'nın 'Karakter Eğitimi' modeline göre iyi bir karakterin oluşması için bir arada bulunması gereken üç temel boyut hangisidir?",
-    "sik_a": "Ahlaki Bilme - Ahlaki Duygu - Ahlaki Davranış",
-    "sik_b": "Ödül - Ceza - Pekiştirme",
-    "sik_c": "Planlama - Uygulama - Denetim",
-    "sik_d": "Gelenek - Kanun - Otorite",
-    "sik_e": "Haz - Güç - Başarı",
-    "dogru_cevap": "A",
-    "aciklama": "Lickona karakter eğitimini zihinsel (ahlaki bilme), duyuşsal (ahlaki duygu) ve eylemsel (ahlaki davranış) olarak tanımlar."
+    "soru": "Milton Rokeach'ın değer sınıflandırmasına göre 'dürüst olmak, sabırlı olmak, affedici olmak ve sorumluluk sahibi olmak' gibi davranış biçimlerini ifade eden değerler hangi grupta yer alır?",
+    "sik_a": "Amaç Değerler",
+    "sik_b": "Araç Değerler",
+    "sik_c": "Ekonomik Değerler",
+    "sik_d": "Estetik Değerler",
+    "sik_e": "Geçici Değerler",
+    "dogru_cevap": "B",
+    "aciklama": "Rokeach değerleri 18 Amaç Değer (nihai hedefler) ve 18 Araç Değer (amaca ulaştıran davranış biçimleri) olarak sınıflandırır."
   },
   {
     "id": 34,
     "ders": "Değerler Eğitimi",
-    "soru": "Jean Piaget'nin ahlak gelişimi kuramına göre 6-10 yaş arası 'Dışa Bağımlı Ahlak' dönemindeki çocuklar bir davranışı yargılarken aşağıdakilerden hangisini esas alırlar?",
-    "sik_a": "Davranışın arkasındaki iyi niyeti",
-    "sik_b": "Ortaya çıkan fiziksel ve maddi sonucun büyüklüğünü",
-    "sik_c": "Evrensel insan hakları ilkelerini",
-    "sik_d": "Toplumsal sözleşme kurallarını",
-    "sik_e": "Kişisel vicdani muhakemeyi",
-    "dogru_cevap": "B",
-    "aciklama": "Dışa Bağımlı Ahlak döneminde çocuklar niyete değil, kırılan tabak sayısı gibi maddi sonucun büyüklüğüne bakarlar."
+    "soru": "Shalom Schwartz'ın evrensel değer kuramına göre toplumsal beklentilere ve kurallara uyum sağlama, büyüklere saygı ve dürtüleri dizginlemeyi ifade eden değer tipi hangisidir?",
+    "sik_a": "Hazcılık",
+    "sik_b": "Uyarılım",
+    "sik_c": "Uyma",
+    "sik_d": "Güç",
+    "sik_e": "Özyönelim",
+    "dogru_cevap": "C",
+    "aciklama": "Schwartz'ın Muhafazakârlık ekseninde yer alan 'Uyma' değeri, toplumsal normlara ve beklentilere aykırı davranmamayı esas alır."
   },
   {
     "id": 35,
     "ders": "Değerler Eğitimi",
-    "soru": "Değerlerle ilgili toplumsal bir sorunun duygulardan arındırılarak bilimsel problem çözme basamakları, kanıt toplama ve mantıksal akıl yürütme yoluyla incelendiği yaklaşım hangisidir?",
-    "sik_a": "Değer Analizi Yaklaşımı",
-    "sik_b": "Değer Telkini Yaklaşımı",
-    "sik_c": "Eylem Öğrenme Yaklaşımı",
-    "sik_d": "Model Alma Yaklaşımı",
-    "sik_e": "Duyuşsal Koşullanma",
-    "dogru_cevap": "A",
-    "aciklama": "Değer Analizi yaklaşımında öğrenciler bir değer sorununu bilimsel araştırma ve mantıksal kanıtlarla değerlendirirler."
+    "soru": "Eduard Spranger'in değer sınıflandırmasına göre güzelliğe, sanatsal uyuma, zarafete ve biçimsel estetiğe en yüksek önemi veren bireylerin baskın değer tipi hangisidir?",
+    "sik_a": "Kuramsal Değer",
+    "sik_b": "Ekonomik Değer",
+    "sik_c": "Estetik Değer",
+    "sik_d": "Politik Değer",
+    "sik_e": "Sosyal Değer",
+    "dogru_cevap": "C",
+    "aciklama": "Spranger'in 6 değer tipinden biri olan Estetik Değer, sanatı, güzelliği ve uyumu yaşamın merkezine alır."
   },
   {
     "id": 36,
     "ders": "Değerler Eğitimi",
-    "soru": "Bir okulda yazılı müfredatta yer almadığı halde, okul yöneticisinin öğrencilere adaletli davranması ve öğretmenlerin birbirine saygılı konuşması yoluyla öğrencilerin bu değerleri kazanması hangi kavramla açıklanır?",
-    "sik_a": "Resmî Program",
-    "sik_b": "Örtük (Gizli) Program",
-    "sik_c": "Bireyselleştirilmiş Eğitim Programı",
-    "sik_d": "Çerçeve Öğretim Programı",
-    "sik_e": "Yıllık Çalışma Planı",
-    "dogru_cevap": "B",
-    "aciklama": "Okulun sosyal iklimi, yönetici ve öğretmen davranışları aracılığıyla gerçekleşen öğrenmeler 'Örtük Program' kapsamındadır."
+    "soru": "Türkiye Yüzyılı Maarif Modeli'nin Erdem-Değer-Eylem çerçevesinde yer alan üç çatı değer aşağıdakilerden hangisidir?",
+    "sik_a": "Adalet - Saygı - Sorumluluk",
+    "sik_b": "Sabır - Merhamet - Tasarruf",
+    "sik_c": "Özgürlük - Dostluk - Çalışkanlık",
+    "sik_d": "Estetik - Bilimsellik - Liderlik",
+    "sik_e": "Tevazu - Cömertlik - Cesaret",
+    "dogru_cevap": "A",
+    "aciklama": "Maarif Modeli'nde tüm değerlerin tepesinde yer alan 3 çatı değer Adalet, Saygı ve Sorumluluk'tur."
   },
   {
     "id": 37,
     "ders": "Etik",
-    "soru": "Immanuel Kant tarafından geliştirilen ve bir eylemin ahlaki değerinin doğurduğu sonuçlara göre değil, eylemin arkasındaki niyete ve evrensel ödev ilkelerine uygunluğuna göre belirlenmesi gerektiğini savunan kuram hangisidir?",
-    "sik_a": "Teleolojik Etik",
-    "sik_b": "Deontolojik (Ödev) Etiği",
-    "sik_c": "Hazcı Etik",
-    "sik_d": "Bencil Etik",
-    "sik_e": "Pragmatik Etik",
-    "dogru_cevap": "B",
-    "aciklama": "Kant'ın Deontolojik Etiğinde sonuçlar değil niyet ve koşulsuz ödev yasası esastır."
+    "soru": "Aristoteles'in Erdem Etiği'ne göre cimrilik (eksiklik) ile savurganlık (aşırılık) arasındaki 'Altın Orta'yı temsil eden erdem aşağıdakilerden hangisidir?",
+    "sik_a": "Cömertlik",
+    "sik_b": "Cesaret",
+    "sik_c": "Tevazu",
+    "sik_d": "Sabır",
+    "sik_e": "Ölçülülük",
+    "dogru_cevap": "A",
+    "aciklama": "Aristoteles'in Altın Orta öğretisine göre cimrilik ile savurganlık arasındaki dengeli erdem 'Cömertlik'tir."
   },
   {
     "id": 38,
-    "ders": "Etik","soru": "Bir okul yöneticisinin kendi akrabalarını ve yakın aile bireylerini liyakat ilkelerini göz ardı ederek okulun çeşitli birimlerinde görevlendirmesi hangi etik dışı davranış türüdür?",
-"sik_a": "Nepotizm (Akraba Kayırmacılığı)",
-"sik_b": "Zimmet",
-"sik_c": "İrtikâp",
-"sik_d": "Patronaj",
-"sik_e": "Rüşvet",
-"dogru_cevap": "A",
-"aciklama": "Kamu görevlisinin akrabalarına haksız ayrıcalık tanımasına 'Nepotizm', eş-dost kayırmacılığına ise 'Kronizm' denir."
-},
-{
-"id": 39,
-"ders": "Etik",
-"soru": "5176 sayılı Kanun'a göre etik davranış ilkelerine aykırı uygulamalar bulunduğu iddiasıyla Kamu Görevlileri Etik Kuruluna yapılacak başvurular, aykırı davranışın gerçekleştiği tarihten itibaren kaç yıl içinde yapılmalıdır?",
-"sik_a": "6 ay",
-"sik_b": "1 yıl",
-"sik_c": "2 yıl",
-"sik_d": "3 yıl",
-"sik_e": "5 yıl",
-"dogru_cevap": "C",
-"aciklama": "Etik ilkelere aykırı davranışın gerçekleştiği tarihten itibaren 2 yıl içinde başvuru yapılmalıdır."
-},
-{
-"id": 40,
-"ders": "Etik",
-"soru": "MEB Eğitimciler İçin Mesleki Etik İlkeler Genelgesi'ne göre Öğretmenler Günü gibi özel günlerde öğretmenlerin hediye kabul etmesiyle ilgili etik kural hangisidir?",
-"sik_a": "Maddi değeri olan hiçbir hediye kabul edilemez; ancak öğrenci veya velinin el emeğiyle yaptığı sembolik hatıralar kabul edilebilir.",
-"sik_b": "Sınıf annesi aracılığıyla toplanan parayla alınan tüm hediyeler kabul edilebilir.",
-"sik_c": "Elektronik eşyalar kabul edilebilir.",
-"sik_d": "Okul müdürünün onayıyla her türlü hediye kabul edilebilir.",
-"sik_e": "Hediye çekleri kabul edilebilir.",
-"dogru_cevap": "A",
-"aciklama": "MEB Mesleki Etik İlkeler Genelgesi'ne göre öğretmen maddi değeri olan hiçbir hediyeyi kabul etmez; öğrencinin el emeği sembolik hatıralar istisnadır."
-}
+    "ders": "Etik",
+    "soru": "Bir kamu görevlisinin sahip olduğu makamın nüfuzunu kötüye kullanarak, vatandaşı kendisine veya başkasına haksız menfaat sağlamaya zorlaması ya da ikna etmesi hangi etik dışı suçu oluşturur?",
+    "sik_a": "İrtikâp",
+    "sik_b": "Rüşvet",
+    "sik_c": "Nepotizm",
+    "sik_d": "Patronaj",
+    "sik_e": "Mobbing",
+    "dogru_cevap": "A",
+    "aciklama": "İrtikâp suçunda kamu görevlisi makam gücünü kullanarak vatandaşı menfaat vermeye zorlar veya ikna eder."
+  },
+  {
+    "id": 39,
+    "ders": "Etik",
+    "soru": "5176 sayılı Kanun'a göre aşağıdakilerden hangisi Kamu Görevlileri Etik Kurulu'nun görev ve yetki alanı dışında bırakılmıştır?",
+    "sik_a": "Bakanlıklardaki Genel Müdürler",
+    "sik_b": "İl Valileri",
+    "sik_c": "Üniversitelerdeki akademik personel",
+    "sik_d": "Büyükşehir Belediye Başkanları",
+    "sik_e": "Müsteşar ve eşiti yöneticiler",
+    "dogru_cevap": "C",
+    "aciklama": "Cumhurbaşkanı, TBMM üyeleri, Bakanlar, TSK, yargı mensupları ve üniversiteler (akademik personel) 5176 sayılı Kanun kapsamı dışındadır."
+  },
+  {
+    "id": 40,
+    "ders": "Etik",
+    "soru": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği'ne göre kamu görevlilerinin görevlerinden ayrıldıktan sonra ayrıldıkları kurumlara karşı belirli sürelerle iş takibi yapmamalarını düzenleyen ilke hangisidir?",
+    "sik_a": "Eski Kamu Görevlileriyle İlişkiler",
+    "sik_b": "Hizmet Standartlarına Uyma",
+    "sik_c": "Amaç ve Misyona Bağlılık",
+    "sik_d": "Nezaket ve Saygı",
+    "sik_e": "Halka Hizmet Bilinci",
+    "dogru_cevap": "A",
+    "aciklama": "Yönetmeliğin 21. maddesinde düzenlenen 'Eski Kamu Görevlileriyle İlişkiler' ilkesi, görevden ayrılan personele ayrıcalıklı işlem yapılmasını yasaklar."
+  }
 ]
+
+  
 
