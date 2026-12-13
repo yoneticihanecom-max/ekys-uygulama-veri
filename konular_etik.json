@@ -1,1 +1,45 @@
-[]
+[
+  {
+    "id": 1,
+    "ders": "Etik",
+    "unite": "Etik Kavramı ve Etik Kuramları",
+    "baslik": "1. Etik ve Ahlak Kavramları Arasındaki Temel Farklar",
+    "ozet": "📌 ETİK NEDİR?\n• Yunanca 'karakter, huy, alışkanlık' anlamına gelen 'Ethos' kelimesinden türemiştir.\n• Etik; ahlak üzerine sistemli düşünme, iyiyi ve kötüyü belirleyen evrensel ilkeleri araştırma ve belirli bir meslek grubunun uyması gereken yazılı kurallar bütünüdür (Ahlak felsefesidir).\n\n📌 ETİK VE AHLAK ARASINDAKİ 5 TEMEL FARK\n1. Evrensellik - Yerellik: Etik evrensel ilkelere dayanır (tüm dünyada hekimlik veya öğretmenlik etiği benzerdir); Ahlak ise toplumdan topluma, kültürden kültüre ve zamana göre değişen yerel kurallardır.\n2. Yazılı Olma: Meslek etikleri (Tıp etiği, Kamu görevlileri etiği) genellikle yazılıdır ve yaptırımı vardır; Ahlak kuralları yazısızdır ve vicdani/toplumsal yaptırıma dayanır.\n3. Teori - Uygulama: Etik, ahlakın felsefesini ve teorisini yapar; Ahlak ise günlük yaşamdaki fiilî davranışlardır.\n4. Kapsam: Etik daha dar ve belirli bir meslek/kamu alanına özgü kurallar koyarken; Ahlak hayatın her alanını kapsayan geniş bir normlar sistemidir.\n5. Sorgulama: Etik 'Neden bu davranış iyidir?' sorusunu akılla sorgular; Ahlak ise geleneklerle 'Bunu yapmalısın' der."
+  },
+  {
+    "id": 2,
+    "ders": "Etik",
+    "unite": "Etik Kavramı ve Etik Kuramları",
+    "baslik": "2. Temel Etik Kuramları (Deontolojik, Teleolojik ve Erdem Etiği)",
+    "ozet": "📌 1. DEONTOLOJİK (ÖDEV) ETİĞİ (IMMANUEL KANT)\n• Bir eylemin ahlaki değeri, doğurduğu SONUÇLARA değil, arkasındaki NİYETE ve 'Ödev Ahlakı'na uygunluğuna bağlıdır.\n• Koşulsuz Buyruk (Kategorik İmperatif): 'Öyle davran ki senin eyleminin ilkesi tüm insanlar için evrensel bir yasa olabilsin.'\n• Örnek: Yalan söylemek her koşulda yanlıştır; birinin hayatını kurtarmak için bile yalan söylenmemelidir (Sonuç değil ilke esastır).\n\n📌 2. TELEOLOJİK (SONUÇSALCI / FAYDACI) ETİK (BENTHAM & MILL)\n• Bir eylemin iyi veya kötü olduğunu belirleyen tek ölçüt o eylemin ortaya çıkardığı SONUÇTUR.\n• Faydacılık (Utilitarianism - Jeremy Bentham & John Stuart Mill): 'En çok sayıda insana en yüksek düzeyde fayda (mutluluk) sağlayan eylem en doğru eylemdir.'\n• Hazcılık (Hedonizm - Aristippos & Epiküros): Acıdan kaçıp hazza ulaşmayı en yüksek iyi kabul eder.\n• Bencillik (Egoizm - Thomas Hobbes): Kişinin kendi çıkarını korumasını temel alır.\n\n📌 3. ERDEM ETİĞİ (ARİSTOTELES)\n• Eylemlerden veya kurallardan ziyade eylemi yapan kişinin 'Karakterine ve Erdemlerine' odaklanır.\n• Altın Orta Kuralı: Her erdem iki aşırı ucun (eksiklik ve aşırılık) ortasıdır. Örneğin; 'Cesaret', korkaklık (eksiklik) ile delice atılganlık (aşırılık) arasındaki altın ortadır."
+  },
+  {
+    "id": 3,
+    "ders": "Etik",
+    "unite": "Kamu Görevlileri Etik Mevzuatı",
+    "baslik": "3. 5176 Sayılı Kanun ve Kamu Görevlileri Etik Kurulu",
+    "ozet": "📌 KAMU GÖREVLİLERİ ETİK KURULU (5176 SAYILI KANUN)\n• Amacı: Kamu görevlilerinin uymaları gereken saydamlık, tarafsızlık, dürüstlük, hesap verebilirlik, kamu yararını gözetme gibi etik davranış ilkelerini belirlemek ve uygulamayı gözetmektir.\n• Kurul Yapısı: Cumhurbaşkanı tarafından seçilen ve atanan 11 ÜYEDEN oluşur. Üyelerin görev süresi 4 YILDIR (Süresi dolan üyeler yeniden seçilebilir). Kurul en az 6 üye ile toplanır ve üye tam sayısının salt çoğunluğu (en az 6 oy) ile karar verir.\n• Kapsam Dışı Olanlar (Bu Kanun Uygulanmaz): Cumhurbaşkanı, TBMM üyeleri, Bakanlar Kurulu/Bakanlar, Türk Silahlı Kuvvetleri mensupları, Yargı mensupları ve Üniversiteler (Akademik personel kendi özel etik kurullarına tabidir).\n\n📌 BAŞVURU USULÜ VE İNCELEME SÜRESİ\n• Başvuru Şartı: Kurula en az Genel Müdür ve eşiti düzeyindeki kamu görevlileri hakkında başvurulabilir (Daha alt unvandaki memurlar ve okul yöneticileri/öğretmenler hakkındaki etik başvuruları ilgili kurumun kendi Disiplin Kurullarınca incelenir).\n• Başvuru Süresi: Etik ilkelere aykırı davranışın gerçekleştiği tarihten itibaren 2 YIL içinde başvuru yapılmalıdır.\n• İnceleme Süresi: Kurul incelemesini en geç 3 AY içinde sonuçlandırır."
+  },
+  {
+    "id": 4,
+    "ders": "Etik",
+    "unite": "Kamu Görevlileri Etik Mevzuatı",
+    "baslik": "4. Kamu Görevlileri Etik Davranış İlkeleri (Yönetmelik)",
+    "ozet": "📌 TEMEL ETİK DAVRANIŞ İLKELERİ (YÖNETMELİK MADDE 5-22)\n1. Görevin Yerine Getirilmesinde Kamu Hizmeti Bilinci: Hizmetlerin yerine getirilmesinde sürekli gelişimi, katılımcılığı, saydamlığı, tarafsızlığı, dürüstlüğü ve kamu yararını gözetme.\n2. Halka Hizmet Bilinci: Halkın günlük yaşamını kolaylaştırmak, ihtiyaçlarını en etkin, hızlı ve verimli biçimde karşılamak.\n3. Hizmet Standartlarına Uyma: Kamu hizmetlerini belirlenen standartlara ve süreçlere uygun yürütmek.\n4. Amaç ve Misyona Bağlılık: Çalıştıkları kurumun amaçlarına ve misyonuna uygun davranmak.\n5. Dürüstlük ve Tarafsızlık: Tüm eylem ve işlemlerinde yasallık, adalet, eşitlik ve dürüstlük ilkeleri doğrultusunda hareket etmek; dil, din, felsefi inanç, siyasi düşünce, ırk, cinsiyet ayrımı yapmamak.\n6. Saygınlık ve Güven: Kamu yönetimine güveni sağlayacak şekilde davranmak; görevin gerektirdiği itibar ve güvene layık olduğunu göstermek.\n7. Nezaket ve Saygı: Üstleri, meslektaşları, astları ve hizmetten yararlananlara karşı nazik ve saygılı davranmak.\n8. Yetkili Makamlara Bildirim: Etik davranış ilkeleriyle bağdaşmayan veya yasadışı iş ve eylemlerde bulunmalarının talep edilmesi halinde durumu yetkili makamlara bildirmek.\n9. Çıkar Çatışmasından Kaçınma: Görevlerini tarafsız ve objektif şekilde icra etmelerini etkileyen ya da etkiliyormuş gibi görünen her türlü şahsi veya maddi menfaatten uzak durmak.\n10. Görev ve Yetkilerin Menfaat Sağlamak Amacıyla Kullanılmaması.\n11. Hediye Alma ve Menfaat Sağlama Yasağı: Kamu görevlisinin tarafsızlığını, performansını, kararını veya görevini yapmasını etkileyen veya etkileme ihtimali bulunan ekonomik değeri olan ya da olmayan her türlü eşya ve menfaati kabul etmesi yasaktır (Kitap, dergi, makale, kaset, takvim, cd veya benzeri nitelikte olanlar ile sembolik değeri bulunan ödüller istisnadır).\n12. Kamu Malları ve Kaynaklarının Kullanımı, Savurganlıktan Kaçınma, Bağlayıcı Açıklamalar ve Gerçek Dışı Beyan, Bilgi Verme, Saydamlık ve Katılımcılık, Yöneticilerin Hesap Verme Sorumluluğu, Eski Kamu Görevlileriyle İlişkiler, Mal Bildiriminde Bulunma."
+  },
+  {
+    "id": 5,
+    "ders": "Etik",
+    "unite": "Eğitim ve Öğretimde Mesleki Etik",
+    "baslik": "5. Eğitim Yöneticileri ve Öğretmenler İçin Etik İlkeler (MEB Genelgesi)",
+    "ozet": "📌 ÖĞRETMENLER İÇİN MESLEKİ ETİK İLKELER (MEB 2015/21 GENELGESİ)\n1. Öğrencilerle İlişkilerde Etik İlkeler: Sevgi ve saygı, iyi örnek olma, anlayışlı ve hoşgörülü olma, adil ve eşit davranma, öğrencinin gelişimini gözetme, öğrenciye ait bilgileri saklama (gizlilik), menfaat sağlamama, özel ders vermeme (kendi öğrencisine ücret karşılığı özel ders veremez).\n2. Eğitim Mesleğine İlişkin Etik İlkeler: Mesleki yeterlilik, sağlıklı ve güvenli eğitim ortamı sağlama, mesai ve ders saatlerine uyma, hediye almama (Öğretmenler Günü gibi özel günler dâhil maddi değeri olan hediye kabul edilmez; öğrenci veya velinin el emeğiyle yaptığı sembolik hatıralar hariç), kişisel menfaat sağlamama.\n3. Eğitimcilerle İlişkilerde Etik İlkeler: Meslektaşlar arasında ayrımcılık yapmama, mesleki dayanışma, yöneticilere karşı saygı.\n4. Velilerle İlişkilerde Etik İlkeler: Velilerle etkili iletişim kurma, veliler arasında ayrım yapmama, veliden maddi menfaat/bağış talep etmeme.\n5. Okul Yönetimi ve Toplumla İlişkilerde Etik İlkeler: Kurum kaynaklarını etkili kullanma, topluma karşı sorumluluk.\n\n📌 EĞİTİM YÖNETİCİLERİNİN ETİK SORUMLULUKLARI\n• Ders programı dağıtımında, nöbet çizelgelerinde ve ödüllendirmede kayırmacılıktan (nepotizm/kronizm) kaçınmak.\n• Öğretmenler arasında zümre, sendika veya kişisel yakınlık ayrımı yapmadan adil ve şeffaf yönetim sergilemek."
+  },
+  {
+    "id": 6,
+    "ders": "Etik",
+    "unite": "Eğitim ve Öğretimde Mesleki Etik",
+    "baslik": "6. Okullarda Etik Dışı Davranışlar, Kayırmacılık ve Mobbing",
+    "ozet": "📌 ETİK DIŞI DAVRANIŞ TÜRLERİ\n1. Kayırmacılık Türleri:\n   • Nepotizm (Akraba Kayırmacılığı): Yöneticinin eş, dost ve akrabalarını liyakate bakmadan işe alması veya ayrıcalık tanıması.\n   • Kronizm (Eş-Dost / Hemşehri Kayırmacılığı): Okul arkadaşları, hemşehriler veya yakın çevrenin kayırılması.\n   • Patronaj (Siyasi Kayırmacılık): Siyasi parti veya ideolojik yakınlık nedeniyle ayrıcalık sağlanması.\n2. Rüşvet ve İrtikâp: Görevin yapılması veya yapılmaması karşılığında menfaat sağlama (Rüşvet iki taraflı anlaşma; İrtikâp ise kamu görevlisinin nüfuzunu kullanarak vatandaşı menfaat sağlamaya zorlamasıdır).\n3. Zimmet ve İhtilas: Kamu görevlisinin görevi gereği kendisine teslim edilen para veya malı kendi mülkiyetine geçirmesi (Zimmet); bunu hileli evraklarla gizleyerek yapması (İhtilas).\n4. Yıldırma (Mobbing): İşyerinde bir veya birkaç kişi tarafından diğer bir kişiye yönelik olarak SİSTEMATİK ve SÜREKLİ biçimde (en az 6 ay boyunca haftada en az bir kez) uygulanan duygusal saldırı, dışlama ve itibarsızlaştırma sürecidir.\n5. Çıkar Çatışması (Conflict of Interest): Kamu görevlisinin resmî göreviyle şahsi çıkarlarının kesişmesi durumudur."
+  }
+]
+
