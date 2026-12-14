@@ -1172,11 +1172,11 @@
 "dogru_cevap": "A",
 "aciklama": "Sistem düşüncesinin dört odağı: Sistemin farkında olma, Parçaları bilme, İlişkileri belirleme ve Amacı ve işlevi anlama'dır."
 }  
-  ,{
-    "id": 1011,
+ ,{
+    "id": 1101,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Türkiye Yüzyılı Maarif Modeli'nin nihai hedefi olan 'Yetkin ve Erdemli İnsan' profilini oluşturan dört tamamlayıcı temelden hangisi, öğrenci profilinin birleştirici ve tamamlayıcı boyutu olup Erdem-Değer-Eylem Çerçevesi'nin temelini oluşturur?",
     "sik_a": "Ontolojik Bütünlük",
     "sik_b": "Epistemolojik Bütünlük",
@@ -1187,10 +1187,10 @@
     "aciklama": "Maarif Modeli infografik notlarına göre Aksiyolojik Olgunluk (ahlaki bilinç ve estetik bakış açısı) öğrenci profilinin birleştirici ve tamamlayıcı boyutudur."
   },
   {
-    "id": 1012,
+    "id": 1102,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Türkiye Yüzyılı Maarif Modeli'nde insanı ruh ve bedenden oluşan bütüncül bir varlık olarak ele alan, bedensel, zihinsel, ruhsal ve sosyal yönlerin dengeli gelişimini hedefleyen tamamlayıcı temel hangisidir?",
     "sik_a": "Ontolojik Bütünlük",
     "sik_b": "Epistemolojik Bütünlük",
@@ -1201,10 +1201,10 @@
     "aciklama": "Ontolojik Bütünlük, insanın ruh ve beden bütünlüğü içinde akıl ve vicdanının birlikte hareket etmesini esas alır."
   },
   {
-    "id": 1013,
+    "id": 1103,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Türkiye Yüzyılı Maarif Modeli'nde 'Yetkin ve Erdemli İnsan' öğrenci profilinin 10 temel özelliği arasında aşağıdakilerden hangisi yer almaz?",
     "sik_a": "Ahlaklı ve Bilge",
     "sik_b": "Cesaretli ve Estetik",
@@ -1215,10 +1215,10 @@
     "aciklama": "Öğrenci profilinin 10 özelliği: Ahlaklı, Bilge, Cesaretli, Estetik, İradeli, Merhametli, Sağlıklı, Sorgulayıcı, Üretken ve Vatansever'dir."
   },
   {
-    "id": 1014,
+    "id": 1104,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Maarif Modeli'nde aynı kavramın programın farklı yerlerinde farklı işlevler üstlendiği belirtilmektedir. Buna göre 'Eleştirel Düşünme' zihinsel eylem olarak beceri iken; beceriyi tetikleyen eğilim olarak hangi kavramla ifade edilir?",
     "sik_a": "Eleştirel bakma",
     "sik_b": "Sorumluluk",
@@ -1229,10 +1229,10 @@
     "aciklama": "Maarif Modeli'nde 'Eleştirel düşünme' zihinsel eylem olarak beceriyi, 'Eleştirel bakma' ise bu beceriyi tetikleyen entelektüel eğilimi ifade eder."
   },
   {
-    "id": 1015,
+    "id": 1105,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Kavramsal Beceriler kapsamında karmaşık süreç gerektirmeden edinilen ve gözlenebilen 'saymak, okumak, yazmak, çizmek, bulmak, seçmek, ölçmek' gibi eylemler hangi beceri grubudur ve bu becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılır mı?",
     "sik_a": "Temel Beceriler (KB1) - Süreç bileşeni yazılmaz",
     "sik_b": "Bütünleşik Beceriler (KB2) - Süreç bileşeni yazılır",
@@ -1243,10 +1243,10 @@
     "aciklama": "KB1 Temel Beceriler doğrudan gözlenen eylemlerdir ve temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz."
   },
   {
-    "id": 1016,
+    "id": 1106,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Ortak metinde tanımlanan 20 bütünleşik beceriden 'Olay, konu veya durumlar arasındaki tutarsızlığı düzeltme çabası' olarak tanımlanan ve çelişkinin yerini belirleme, olası yolları araştırma süreçlerini içeren beceri hangisidir?",
     "sik_a": "KB2.1 Çelişki Giderme",
     "sik_b": "KB2.4 Çözümleme",
@@ -1257,10 +1257,10 @@
     "aciklama": "Olay, konu veya durumlar arasındaki tutarsızlığı fark edip düzeltme çabası 'KB2.1 Çelişki Giderme' bütünleşik becerisidir."
   },
   {
-    "id": 1017,
+    "id": 1107,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Bütünleşik beceriler arasındaki 'Yapılandırma' ile 'Sentezleme' becerilerini birbirinden ayıran en temel fark aşağıdakilerden hangisidir?",
     "sik_a": "Yapılandırma mevcut ilişkileri görerek uyumlu bir bütün oluştururken, sentezleme parçalar arasında ilişki kurarak özgün bir bütün oluşturur.",
     "sik_b": "Yapılandırma sadece fen bilimlerinde, sentezleme sadece sanatta kullanılır.",
@@ -1271,10 +1271,10 @@
     "aciklama": "Maarif Modeli ayırıcı noktalarına göre: Yapılandırma -> Uyumlu bütün oluşturma; Sentezleme -> Özgün bütün oluşturmadır."
   },
   {
-    "id": 1018,
+    "id": 1108,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Mevcut olayı, konuyu veya durumu 'bağlamından koparmadan, nesnel, doğru ve anlamı değiştirmeyecek biçimde kendi ifadeleriyle yeniden anlatma' hangi bütünleşik beceridir?",
     "sik_a": "KB2.14 Yorumlama",
     "sik_b": "KB2.9 Genelleme",
@@ -1285,10 +1285,10 @@
     "aciklama": "Bağlamı ve anlamı koruyarak kendi ifadeleriyle yeniden açıklama becerisi 'KB2.14 Yorumlama'dır."
   },
   {
-    "id": 1019,
+    "id": 1109,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Bütünleşik becerilerden en az ikisini içeren ve çok boyutlu zihinsel süreçler gerektiren 'Üst Düzey Düşünme Becerileri (KB3)' hangi üç beceriden oluşur?",
     "sik_a": "Karar Verme - Problem Çözme - Eleştirel Düşünme",
     "sik_b": "Gözlemleme - Özetleme - Sınıflandırma",
@@ -1299,10 +1299,10 @@
     "aciklama": "Üst Düzey Düşünme Becerileri (KB3): KB3.1 Karar Verme, KB3.2 Problem Çözme ve KB3.3 Eleştirel Düşünme becerilerinden oluşur."
   },
   {
-    "id": 1120,
+    "id": 1110,
     "kategori": "Eğitim Bilimleri",
     "test_no": 11,
-    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 1 (Temel Yaklaşım & Beceriler)",
+    "test_adi": "Test 11: Türkiye Yüzyılı Maarif Modeli - 4 (Temel Yaklaşım & Beceriler)",
     "soru": "Türkiye Yüzyılı Maarif Modeli'nde kaç adet 'Eğilim' tanımlanmıştır ve bunlar hangi üç ana kümede toplanmıştır?",
     "sik_a": "21 eğilim -> Benlik (6), Sosyal (5) ve Entelektüel (10) eğilimler",
     "sik_b": "15 eğilim -> Bilişsel (5), Duyuşsal (5) ve Fiziksel (5) eğilimler",
@@ -1311,7 +1311,7 @@
     "sik_e": "20 eğilim -> İnsan (6), Aile (8) ve Çevre (6) eğilimleri",
     "dogru_cevap": "A",
     "aciklama": "Maarif Modeli'nde toplam 21 eğilim vardır: 6 Benlik Eğilimi (E1), 5 Sosyal Eğilim (E2) ve 10 Entelektüel Eğilim (E3)."
-  },
+  }
 ]
 
 
